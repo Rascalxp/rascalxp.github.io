@@ -1,9 +1,25 @@
 {
-  "updated": "2026-11-29T03:55:48+08:00",
+  "updated": "2026-11-29T07:10:54+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "9ab02c86814fdc9d0507f3796ac360aebf697617",
+  "candidates_sig": "a33194a7f7565bf58b3311902e70426061f24fca",
   "items": [
+    {
+      "title": "後黃仁勳時代供應鏈大洗牌！5大台廠可望迎轉單- 財經",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93WXkzMjRWVDh4dVpjdUdxTFdjbWE3OVFZZlBzRzRrWkptZjh2RTVWcVY5ekN6Zk9kUDBGTXF1ZVoybFg2LUthSTZPc3lXLUJTdnhka3Nma2JyTDU3QUNFcnMtVF9IMGZzeDdTTXhR?oc=5",
+      "source": "中時新聞網",
+      "published": "2026-11-29T07:00+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "【多空續戰2-1】台股短線反彈上看44000點 未來四大關鍵出爐",
+      "url": "https://tw.news.yahoo.com/%E5%A4%9A%E7%A9%BA%E7%BA%8C%E6%88%B02-1-%E5%8F%B0%E8%82%A1%E7%9F%AD%E7%B7%9A%E5%8F%8D%E5%BD%88%E4%B8%8A%E7%9C%8B44000%E9%BB%9E-%E6%9C%AA%E4%BE%86%E5%9B%9B%E5%A4%A7%E9%97%9C%E9%8D%B5%E5%87%BA%E7%88%90-220000827.html",
+      "source": "Yahoo 股市",
+      "published": "2026-11-29T06:00+08:00",
+      "summary": "台股11月在AI股急殺震盪後，觀望氣氛濃， 27日量縮收在39,308.08 點，四萬關卡難收復。台股這此波修正近三成，但近期仍面臨AI股風險、新晶片禁令，加上301關稅訊息交雜，法人表示，關稅符合預",
+      "tags": []
+    },
     {
       "title": "Google第10代TPU傳採客製HBM5聯發科被點名為底層晶片設計候選",
       "url": "https://news.cnyes.com/news/id/6674598",
@@ -66,22 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-11-28T19:52+08:00",
       "summary": "本周【投資早知道】聚焦在台積電除息倒數， 12月9日截止買進；聯準會12月9日決議升息，市場押99%機率再升一碼 ；AI供應鏈雙法說！台達電和廣達12月9日同日出招 ；以及油價連11周凍漲！11月30",
-      "tags": []
-    },
-    {
-      "title": "景碩602億元ABF擴產案獲准既有產線近滿載、首波增量看2027年中",
-      "url": "https://news.cnyes.com/news/id/6674549",
-      "source": "鉅亨網",
-      "published": "2026-11-28T19:00+08:00",
-      "summary": "2026年11月28日（優分析／產業數據中心報導）⸺ 經濟部「投資台灣事務所」27日通過景碩(3189-TW)擴大投資案。景碩規劃投入新台幣601.7億元擴建北部廠區、添購設備，以增加高階ABF載板產能，預計增聘1,074人。 景碩24日在",
-      "tags": []
-    },
-    {
-      "title": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
-      "url": "https://news.cnyes.com/news/id/6674396",
-      "source": "鉅亨網",
-      "published": "2026-11-28T18:10+08:00",
-      "summary": "瑞銀稱美國收緊AI晶片出口管制，對全球AI GPU供應鏈直接衝擊有限。 東南亞資料中心僅占AI GPU運算量5%至10%，非美產能約3至4GW影響可控。 維持台積電、日月光投控、聯發科、台達電、鴻海、緯穎買進；看好AI需求續強。",
       "tags": []
     }
   ]
