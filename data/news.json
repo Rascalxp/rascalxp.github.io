@@ -1,87 +1,87 @@
 {
-  "updated": "2026-11-29T07:10:54+08:00",
+  "updated": "2026-11-29T11:40:49+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "a33194a7f7565bf58b3311902e70426061f24fca",
+  "candidates_sig": "fe2ff871732eeac298ec17a8b9333dd581b638dd",
   "items": [
+    {
+      "title": "神雲攜AMD開發Helion機櫃鎖定代理式AI、規劃2027年提方案",
+      "url": "https://news.cnyes.com/news/id/6674735",
+      "source": "鉅亨網",
+      "published": "2026-11-29T11:30+08:00",
+      "summary": "2026年11月29日（優分析／產業數據中心報導）⸺ 神達(3706-TW)旗下神雲科技在美國超級運算展SC26宣布，正與超微AMD(AMD-US)合作開發Helion機櫃，瞄準雲端資料中心與企業的代理式AI應用。神達在11月26日法說會表",
+      "tags": []
+    },
+    {
+      "title": "大選後「台股準備反攻？」 財經專家點出3考題：別急著算總分！",
+      "url": "https://tw.news.yahoo.com/%E5%A4%A7%E9%81%B8%E5%BE%8C-%E5%8F%B0%E8%82%A1%E6%BA%96%E5%82%99%E5%8F%8D%E6%94%BB-%E8%B2%A1%E7%B6%93%E5%B0%88%E5%AE%B6%E9%BB%9E%E5%87%BA3%E8%80%83%E9%A1%8C-%E5%88%A5%E6%80%A5%E8%91%97%E7%AE%97%E7%B8%BD%E5%88%86-023000819.html",
+      "source": "Yahoo 股市",
+      "published": "2026-11-29T10:30+08:00",
+      "summary": "九合一大選結束，台股行情備受關注。財經專家股海老牛指出，雖然歷史統計顯示選後兩月台股上漲機率約七成，但因近期已重挫萬點，接下來仍面臨黃仁勳國會問詢等三大考驗。專家建議套牢族檢視本業營運，空手族則可採分",
+      "tags": []
+    },
+    {
+      "title": "AI基建商機外溢 電源、液冷、高速互連成台廠新金礦",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LN0xvdExxcjhjSFBIdDhMSjdZdnZjeW1GOE11QkhNYWRRWG9IbTFtQmFxQmFEQzVVR3daaHdvRGZyVVFEbWJHMDM3V3RVYWpQRWdJNmZYSHE?oc=5",
+      "source": "自由時報",
+      "published": "2026-11-29T10:20+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%81%B8%E5%BE%8C%E5%8B%95%E5%90%91-%E6%8A%95%E9%A1%A7-%E8%81%9A%E7%84%A6%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83-%E7%BE%8E%E5%88%A9%E7%8E%87%E6%B1%BA%E7%AD%96-014914166.html",
+      "source": "Yahoo 股市",
+      "published": "2026-11-29T09:49+08:00",
+      "summary": "（中央社記者江明晏台北29日電）台股上週強勢反彈3274點，在選前觀望氣氛下指數未收復4萬關卡。感恩節後美股由AI科技股領漲，市場期待選後台股不確定因素消除，有助帶動資金回流。投顧分析，12月將觀察黃",
+      "tags": []
+    },
+    {
+      "title": "美選後 AI 創新與合規並重 法人看好台廠壁壘宜長線分批布局",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fbU5yN2V6ZUlBS1JsVDJLMmhfcWlDaTNDcnBZZlVZd0s4WXB3NDFKeWF6T3hNazlWRXZFU1o2LW9FYy1NVWV5bi1kVGc?oc=5",
+      "source": "聚財網",
+      "published": "2026-11-29T09:27+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "AI 散熱含金量飆升！2000W時代引爆水冷板「鍍金潮」，外包商機全面浮現",
+      "url": "https://news.cnyes.com/news/id/6673733",
+      "source": "鉅亨網",
+      "published": "2026-11-29T09:10+08:00",
+      "summary": "AI晶片功耗衝破2000瓦，TIM2改採石墨加銦金屬，水冷板表面鍍金成關鍵 鍍金水冷板面臨高溫脆化與化學反應，黃金可阻絕材料反應、維持導熱 電鍍環保執照門檻高，散熱廠轉向外包；匯鑽科、奇鋐、雙鴻受惠",
+      "tags": []
+    },
+    {
+      "title": "房價沒變、頭期款卻縮水 台股下跌打亂買房計畫",
+      "url": "https://tw.news.yahoo.com/%E6%88%BF%E5%83%B9%E6%B2%92%E8%AE%8A-%E9%A0%AD%E6%9C%9F%E6%AC%BE%E5%8D%BB%E7%B8%AE%E6%B0%B4-%E5%8F%B0%E8%82%A1%E4%B8%8B%E8%B7%8C%E6%89%93%E4%BA%82%E8%B2%B7%E6%88%BF%E8%A8%88%E7%95%AB-010000794.html",
+      "source": "Yahoo 股市",
+      "published": "2026-11-29T09:00+08:00",
+      "summary": "台股震盪，也牽動購屋計畫。中央大學台經中心執行長吳大任指出，這波股市下跌讓打算賣股買房的民眾頭期款可能縮水。台灣房屋趨勢中心資深經理陳定中也觀察，中古屋市場已有部分屋主願意小幅讓價。 市場對AI前景的",
+      "tags": []
+    },
+    {
+      "title": "別只看大世科、東捷！這檔「最純」資安股沒人注意 股價要發動了",
+      "url": "https://tw.stock.yahoo.com/news/%E5%88%A5%E5%8F%AA%E7%9C%8B%E5%A4%A7%E4%B8%96%E7%A7%91-%E6%9D%B1%E6%8D%B7-%E9%80%99%E6%AA%94-%E6%9C%80%E7%B4%94-%E8%B3%87%E5%AE%89%E8%82%A1%E6%B2%92%E4%BA%BA%E6%B3%A8%E6%84%8F-000530513.html",
+      "source": "Yahoo 股市",
+      "published": "2026-11-29T08:05+08:00",
+      "summary": "國內外資安事件頻傳，加上國際資安大廠CrowdStrike宣布以439億美元收購Zscaler創下產業最大併購案，AI時代資安攻防商機備受關注，資安族群吸引資金進駐。投資達人「股人阿勳」近期持續關注安",
+      "tags": []
+    },
+    {
+      "title": "跨海逾100趟、累計1,700公里！佳世達將秀無人機送藥驗證成果 17家企業同台亮相",
+      "url": "https://tw.stock.yahoo.com/news/%E8%B7%A8%E6%B5%B7%E9%80%BE100%E8%B6%9F-%E7%B4%AF%E8%A8%881-700%E5%85%AC%E9%87%8C-%E4%BD%B3%E4%B8%96%E9%81%94%E5%B0%87%E7%A7%80%E7%84%A1%E4%BA%BA%E6%A9%9F%E9%80%81%E8%97%A5%E9%A9%97%E8%AD%89%E6%88%90%E6%9E%9C-17%E5%AE%B6%E4%BC%81%E6%A5%AD%E5%90%8C%E5%8F%B0%E4%BA%AE%E7%9B%B8-234530050.html",
+      "source": "Yahoo 股市",
+      "published": "2026-11-29T07:45+08:00",
+      "summary": "2026台灣醫療科技展即將登場，佳世達（2352）集團 今年集結17家集團企業，以「AI醫療與健康照護」為主題，展現集團醫療艦隊的整合實力，聚焦AI科技落地應用與創新產品，呈現從院內醫療到院外健康照護",
+      "tags": []
+    },
     {
       "title": "後黃仁勳時代供應鏈大洗牌！5大台廠可望迎轉單- 財經",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93WXkzMjRWVDh4dVpjdUdxTFdjbWE3OVFZZlBzRzRrWkptZjh2RTVWcVY5ekN6Zk9kUDBGTXF1ZVoybFg2LUthSTZPc3lXLUJTdnhka3Nma2JyTDU3QUNFcnMtVF9IMGZzeDdTTXhR?oc=5",
       "source": "中時新聞網",
       "published": "2026-11-29T07:00+08:00",
       "summary": "",
-      "tags": []
-    },
-    {
-      "title": "【多空續戰2-1】台股短線反彈上看44000點 未來四大關鍵出爐",
-      "url": "https://tw.news.yahoo.com/%E5%A4%9A%E7%A9%BA%E7%BA%8C%E6%88%B02-1-%E5%8F%B0%E8%82%A1%E7%9F%AD%E7%B7%9A%E5%8F%8D%E5%BD%88%E4%B8%8A%E7%9C%8B44000%E9%BB%9E-%E6%9C%AA%E4%BE%86%E5%9B%9B%E5%A4%A7%E9%97%9C%E9%8D%B5%E5%87%BA%E7%88%90-220000827.html",
-      "source": "Yahoo 股市",
-      "published": "2026-11-29T06:00+08:00",
-      "summary": "台股11月在AI股急殺震盪後，觀望氣氛濃， 27日量縮收在39,308.08 點，四萬關卡難收復。台股這此波修正近三成，但近期仍面臨AI股風險、新晶片禁令，加上301關稅訊息交雜，法人表示，關稅符合預",
-      "tags": []
-    },
-    {
-      "title": "Google第10代TPU傳採客製HBM5聯發科被點名為底層晶片設計候選",
-      "url": "https://news.cnyes.com/news/id/6674598",
-      "source": "鉅亨網",
-      "published": "2026-11-28T23:30+08:00",
-      "summary": "2026年11月28日（優分析／產業數據中心報導）⸺ Google傳出正為第10代AI加速器TPU規劃客製化高頻寬記憶體（HBM5）。韓國《Economy Tribune》引述業界消息指出，聯發科(2454-TW)是HBM底層邏輯晶片（ba",
-      "tags": []
-    },
-    {
-      "title": "台股周漲逾9% 0050、00878等24檔台股 ETF 受益人數續飆新高",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8%E6%BC%B2%E9%80%BE9-0050-00878%E7%AD%8924%E6%AA%94%E5%8F%B0%E8%82%A1-etf-%E5%8F%97%E7%9B%8A%E4%BA%BA%E6%95%B8%E7%BA%8C%E9%A3%86%E6%96%B0%E9%AB%98-151529063.html",
-      "source": "Yahoo 股市",
-      "published": "2026-11-28T23:15+08:00",
-      "summary": "美股反彈、黃仁勳回鍋輝達（NVIDIA）執行長暫時化解市場對AI科技產業的疑慮、國安基金護盤效應下，台股單周反彈3,274點或9.09%，改寫史上單周第二大漲點，由黑翻紅。",
-      "tags": []
-    },
-    {
-      "title": "台達電跌破千、萬金股慘遭腰斬！基本面失靈真相曝光？老先覺杜金龍：股價領先4個月，長多只剩這3檔資優生！",
-      "url": "https://news.cnyes.com/news/id/6674568",
-      "source": "鉅亨網",
-      "published": "2026-11-28T20:30+08:00",
-      "summary": "在過去短短一個月內，台股經歷了一場宛如雲霄飛車般的屠殺與奇蹟。指數從歷史高點暴跌逾 14,000 點、無情摜破年線，隨後又在輝達（NVIDIA）執行長黃仁勳重掌兵符、政策全力護盤下，寫下單日狂噴 3,300 點的史詩級 V 轉。 然而，在這",
-      "tags": []
-    },
-    {
-      "title": "「大家笑我套牢，反彈換我大賺！」杜金龍買到99.9%持股曝光：上漲後我會「這樣」狠賣！",
-      "url": "https://news.cnyes.com/news/id/6674567",
-      "source": "鉅亨網",
-      "published": "2026-11-28T20:30+08:00",
-      "summary": "「前幾天一堆記者打電話來笑我：『杜老師，你通通套牢了！』我說對，我套牢一天。但今天大漲 3,300 點，對不起了，輪到我開始大賺！」 在台股經歷短短一個月內狂瀉 14,000 點、摔破年線引爆斷頭潮的恐慌之際，資深證券分析師、人稱「股市老先",
-      "tags": []
-    },
-    {
-      "title": "民主黨卡位AI、黃仁勳一度遭撤換…這檔落難千金浮現絕佳買點？杜大師點名「這5類股」獲利翻倍",
-      "url": "https://news.cnyes.com/news/id/6674566",
-      "source": "鉅亨網",
-      "published": "2026-11-28T20:30+08:00",
-      "summary": "過去這一個月，全球科技界與金融市場經歷了一場前所未見的「AI 完美風暴」。 一邊是美國期中選舉後政治局勢動盪，民主黨主政的藍州對 AI 資料中心的高耗能、高碳排祭出嚴格審查；另一邊，輝達（NVIDIA）精神領袖黃仁勳竟爆出遭董事會撤換、下台",
-      "tags": []
-    },
-    {
-      "title": "萬金股腰斬、一棟房子跌沒了！信驊、川湖、創意砍到見骨！杜金龍：股價領先4個月，小心「這隱憂」！",
-      "url": "https://news.cnyes.com/news/id/6674565",
-      "source": "鉅亨網",
-      "published": "2026-11-28T20:30+08:00",
-      "summary": "在台股這波狂瀉逾 14,000 點的史詩級震盪中，最讓市場怵目驚心的，不是指數跌破年線，而是曾經高不可攀、象徵台股財富天花板的「萬金股」族群，竟然在一夕之間集體走下神壇，甚至落得「全軍覆沒」的慘烈下場！ 「現在台股已經沒有萬金股了！」主持人",
-      "tags": []
-    },
-    {
-      "title": "現在只能買台積電？杜金龍低檔首選「它」：股性更活、空間更大！欣興、台達電暴跌腰斬，現在能撿嗎？",
-      "url": "https://news.cnyes.com/news/id/6674562",
-      "source": "鉅亨網",
-      "published": "2026-11-28T20:00+08:00",
-      "summary": "經歷了短短一個月內指數自高點暴跌逾 14,000 點、跌破年線的「震撼教育」，隨後又在輝達（NVIDIA）執行長黃仁勳強勢回歸、金管會限空令與國安基金多重防線下，台股上演單日狂飆 3,300 點的史詩級「V型大反轉」。 面對這波來得又快又急",
-      "tags": []
-    },
-    {
-      "title": "台積電除息倒數 聯準會12月9日決議升息",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%99%A4%E6%81%AF%E5%80%92%E6%95%B8-%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%889%E6%97%A5%E6%B1%BA%E8%AD%B0%E5%8D%87%E6%81%AF-%E5%B8%82%E5%A0%B4%E6%8A%BC99%E6%A9%9F%E7%8E%87%E5%86%8D%E5%8D%87%E4%B8%80%E7%A2%BC-ai%E4%BE%9B%E6%87%89%E9%8F%88%E9%9B%99%E6%B3%95%E8%AA%AA%EF%BC%81%E5%8F%B0%E9%81%94%E9%9B%BB%E5%92%8C%E5%BB%A3%E9%81%9412%E6%9C%889%E6%97%A5%E5%90%8C%E6%97%A5%E5%87%BA%E6%8B%9B-%E4%B8%AD%E6%B2%B9%E6%B2%B9%E5%83%B9%E9%80%A311%E5%91%A8%E5%87%8D%E6%BC%B2%EF%BD%9C%E6%8A%95%E8%B3%87%E6%97%A9%E7%9F%A5%E9%81%93-115216227.html",
-      "source": "Yahoo 股市",
-      "published": "2026-11-28T19:52+08:00",
-      "summary": "本周【投資早知道】聚焦在台積電除息倒數， 12月9日截止買進；聯準會12月9日決議升息，市場押99%機率再升一碼 ；AI供應鏈雙法說！台達電和廣達12月9日同日出招 ；以及油價連11周凍漲！11月30",
       "tags": []
     }
   ]
