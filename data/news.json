@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-01T05:13:05+08:00",
+  "updated": "2026-12-01T07:10:59+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "a0679dca13dcbca15f9499d004ce8ac99fd4b416",
+  "candidates_sig": "bab470a2937f166a0f6bfac3c6c43163bd49087a",
   "items": [
+    {
+      "title": "面臨納斯達克100指數剔除風險 AI雲端概念股逆勢強彈",
+      "url": "https://tw.stock.yahoo.com/news/%E9%9D%A2%E8%87%A8%E7%B4%8D%E6%96%AF%E9%81%94%E5%85%8B100%E6%8C%87%E6%95%B8%E5%89%94%E9%99%A4%E9%A2%A8%E9%9A%AA-ai%E9%9B%B2%E7%AB%AF%E6%A6%82%E5%BF%B5%E8%82%A1%E9%80%86%E5%8B%A2%E5%BC%B7%E5%BD%88-224340956.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-01T06:43+08:00",
+      "summary": "圖／示意圖商傳媒｜吳承岳／台北報導儘管面臨指數成分股調整的潛在拋售壓力，AI 雲端基礎架構概念股週一仍迎來強勁反彈。Nebius Group 與 CoreWeave 盤中雙雙上漲約 6%，澳洲資料中心",
+      "tags": []
+    },
+    {
+      "title": "馬斯克合成AI巨獸 SpaceX合併特斯拉快了 鴻海、緯創等利多",
+      "url": "https://tw.news.yahoo.com/%E9%A6%AC%E6%96%AF%E5%85%8B%E5%90%88%E6%88%90ai%E5%B7%A8%E7%8D%B8-spacex%E5%90%88%E4%BD%B5%E7%89%B9%E6%96%AF%E6%8B%89%E5%BF%AB%E4%BA%86-%E9%B4%BB%E6%B5%B7-%E7%B7%AF%E5%89%B5%E7%AD%89%E5%88%A9%E5%A4%9A-224249010.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-01T06:42+08:00",
+      "summary": "億萬富豪馬斯克旗下SpaceX和特斯拉合併案，傳最快有望今年底前定案，若成局，將是史上最大規模企業合併案。新公司是全球第一個同時具備AI基建、算力、低軌衛星與火箭、機器人、電動／自駕車，涵蓋上游AI基",
+      "tags": []
+    },
+    {
+      "title": "台股新兵》半導體先進封裝洗出45億身價！佳宸「千金」今登興櫃",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%96%B0%E5%85%B5-%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%85%88%E9%80%B2%E5%B0%81%E8%A3%9D%E6%B4%97%E5%87%BA45%E5%84%84%E8%BA%AB%E5%83%B9-%E4%BD%B3%E5%AE%B8-%E5%8D%83%E9%87%91-%E4%BB%8A%E7%99%BB%E8%88%88%E6%AB%83-212540758.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-01T05:25+08:00",
+      "summary": "半導體大廠想換一台清洗設備，可能得冒著高價AI晶片報廢的風險！深耕這門生意超過20年、總部位於新北三峽的佳宸科技，今（1日）以參考價每股1,000元掛牌，創興櫃股最高價紀錄，推算市值高達181億元。進",
+      "tags": []
+    },
     {
       "title": "〈台股盤前要聞〉中信金現金股利配發率有望超越65%、MSCI季度調整生效台股收漲1811點",
       "url": "https://news.cnyes.com/news/id/6674179",
@@ -58,30 +82,6 @@
       "source": "鉅亨網",
       "published": "2026-11-30T22:19+08:00",
       "summary": "鴻海(2317-TW)持續擴大越南布局，今(30)日代子公司FULIAN PRECISION TECHNOLOGY COMPONENT COMPANY LIMITED公告，董事會通過以不超過7800萬美元(約新台幣25.7億元)，取得越南北",
-      "tags": []
-    },
-    {
-      "title": "AI從雲端走向實體 台新009837卡位日本機器人供應鏈商機",
-      "url": "https://news.cnyes.com/news/id/6676112",
-      "source": "鉅亨網",
-      "published": "2026-11-30T21:18+08:00",
-      "summary": "生成式AI應用逐步從雲端走向實體，機器人產業成為AI下一階段發展的重要戰場。看好日本在精密製造、關鍵零組件及工廠自動化領域的產業優勢，台新投信推出台新日本AI機器人ETF(009837-TW)，鎖定日本機器人產業鏈，從AI半導體、精密零組件",
-      "tags": []
-    },
-    {
-      "title": "〈中信金法說〉AI重點筆記 2026/11/30",
-      "url": "https://news.cnyes.com/news/id/6676111",
-      "source": "鉅亨網",
-      "published": "2026-11-30T21:08+08:00",
-      "summary": "一、 財務表現、股利政策與總經展望 財務表現與獲利創高： 中信金控(2891-TW)2026 年前 3 季合併稅後淨利達 632.37 億元、年增 4.1%，每股稅後盈餘（EPS）3.18 元，續創歷史同期新高；累計前 10 月稅後盈餘進一",
-      "tags": []
-    },
-    {
-      "title": "美股期指回穩走揚！AI概念股跌深反彈帶動市場信心",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XUkVQMG9COXhxaHlzX3E4ampxNVE4QWRlYTBLYjdFajJyRHNIdTVsWmg2ZHdEbG1SUFl2bG5IS3ZGU2R2bDFIV25rdG85V1hnSF93dlh5aFJabjFCaFBZM1NrODdGQQ?oc=5",
-      "source": "民視財經網",
-      "published": "2026-11-30T20:48+08:00",
-      "summary": "",
       "tags": []
     }
   ]
