@@ -1,9 +1,73 @@
 {
-  "updated": "2026-11-30T20:10:56+08:00",
+  "updated": "2026-11-30T23:13:42+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "fadb52489cd642c80101adfeb16c7c2b53d98947",
+  "candidates_sig": "76bc8f258cabb7758e9e45bfc8c565eb3abfb615",
   "items": [
+    {
+      "title": "市場聚焦黃仁勳聽證！美股四指仍開高「費半漲近3%」 記憶體股持續回溫、台積電ADR漲逾4%",
+      "url": "https://tw.stock.yahoo.com/news/%E5%B8%82%E5%A0%B4%E8%81%9A%E7%84%A6%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89-%E7%BE%8E%E8%82%A1%E5%9B%9B%E6%8C%87%E4%BB%8D%E9%96%8B%E9%AB%98-%E8%B2%BB%E5%8D%8A%E6%BC%B2%E8%BF%913-%E8%A8%98%E6%86%B6%E9%AB%94%E8%82%A1%E6%8C%81%E7%BA%8C%E5%9B%9E%E7%A5%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B2%E9%80%BE4-145600367.html",
+      "source": "Yahoo 股市",
+      "published": "2026-11-30T22:56+08:00",
+      "summary": "[FTNN新聞網]記者王凱暄／綜合報導美股市場本周聚焦於輝達（NVDA）執行長黃仁勳將分別出席眾議院閉門問詢及參議院聽證會，輝達股價因此開低跌1%，但美股四大...",
+      "tags": []
+    },
+    {
+      "title": "鴻海擴大越南布局 擬斥25.7億元取得北寧土地使用權",
+      "url": "https://news.cnyes.com/news/id/6676169",
+      "source": "鉅亨網",
+      "published": "2026-11-30T22:19+08:00",
+      "summary": "鴻海(2317-TW)持續擴大越南布局，今(30)日代子公司FULIAN PRECISION TECHNOLOGY COMPONENT COMPANY LIMITED公告，董事會通過以不超過7800萬美元(約新台幣25.7億元)，取得越南北",
+      "tags": []
+    },
+    {
+      "title": "【公告】基亞代重要子公司Medic Vision AI Limited公告簽署眼科藥品製造合作暨技術移轉條件書",
+      "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%9F%BA%E4%BA%9E%E4%BB%A3%E9%87%8D%E8%A6%81%E5%AD%90%E5%85%AC%E5%8F%B8medic-vision-ai-limited%E5%85%AC%E5%91%8A%E7%B0%BD%E7%BD%B2%E7%9C%BC%E7%A7%91%E8%97%A5%E5%93%81%E8%A3%BD%E9%80%A0%E5%90%88%E4%BD%9C%E6%9A%A8%E6%8A%80%E8%A1%93%E7%A7%BB%E8%BD%89%E6%A2%9D%E4%BB%B6%E6%9B%B8-141520850.html",
+      "source": "Yahoo 股市",
+      "published": "2026-11-30T22:15+08:00",
+      "summary": "日 期：2026年11月30日公司名稱：基亞(3176)主 旨：代重要子公司Medic Vision AI Limited公告簽署眼科藥品製造合作暨技術移轉條件書發言人：江雅鈴說 明：1.事實發生日:",
+      "tags": []
+    },
+    {
+      "title": "AI從雲端走向實體 台新009837卡位日本機器人供應鏈商機",
+      "url": "https://news.cnyes.com/news/id/6676112",
+      "source": "鉅亨網",
+      "published": "2026-11-30T21:18+08:00",
+      "summary": "生成式AI應用逐步從雲端走向實體，機器人產業成為AI下一階段發展的重要戰場。看好日本在精密製造、關鍵零組件及工廠自動化領域的產業優勢，台新投信推出台新日本AI機器人ETF(009837-TW)，鎖定日本機器人產業鏈，從AI半導體、精密零組件",
+      "tags": []
+    },
+    {
+      "title": "〈中信金法說〉AI重點筆記 2026/11/30",
+      "url": "https://news.cnyes.com/news/id/6676111",
+      "source": "鉅亨網",
+      "published": "2026-11-30T21:08+08:00",
+      "summary": "一、 財務表現、股利政策與總經展望 財務表現與獲利創高： 中信金控(2891-TW)2026 年前 3 季合併稅後淨利達 632.37 億元、年增 4.1%，每股稅後盈餘（EPS）3.18 元，續創歷史同期新高；累計前 10 月稅後盈餘進一",
+      "tags": []
+    },
+    {
+      "title": "美股期指回穩走揚！AI概念股跌深反彈帶動市場信心",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XUkVQMG9COXhxaHlzX3E4ampxNVE4QWRlYTBLYjdFajJyRHNIdTVsWmg2ZHdEbG1SUFl2bG5IS3ZGU2R2bDFIV25rdG85V1hnSF93dlh5aFJabjFCaFBZM1NrODdGQQ?oc=5",
+      "source": "民視財經網",
+      "published": "2026-11-30T20:48+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "外資連10賣終結轉買 掃貨3檔主被動ETF、大砍3檔金控股",
+      "url": "https://news.cnyes.com/news/id/6676089",
+      "source": "鉅亨網",
+      "published": "2026-11-30T20:32+08:00",
+      "summary": "台股今大漲1,811點、收復4萬1千點，成交量增至9,956億元，三大法人合計買超528.81億元。 外資終結連10賣，買超342.87億元，買超主動式ETF與台積電3,664張，卻賣超永豐金、第一金、兆豐金。 法人指後續聚焦AI、美國經濟",
+      "tags": []
+    },
+    {
+      "title": "台達電東莞擴產 斥14億元興建廠房",
+      "url": "https://news.cnyes.com/news/id/6675993",
+      "source": "鉅亨網",
+      "published": "2026-11-30T20:22+08:00",
+      "summary": "台達電(2308-TW)持續擴充全球產能，代子公司台達電子(東莞)公告，董事會已通過興建廠房案，暫估工程總價款約人民幣2.86億元(約新台幣14億元)，因應未來業務發展所需。 台達電董事長鄭平先前於法說會指出，受惠AI資料中心大量建置，帶動",
+      "tags": []
+    },
     {
       "title": "引爆2.8兆美元商機！渣打：中印領軍採購製造 亞洲5大市場牽動台灣AI供應鏈",
       "url": "https://news.cnyes.com/news/id/6675867",
@@ -18,70 +82,6 @@
       "source": "鉅亨網",
       "published": "2026-11-30T19:16+08:00",
       "summary": "國科會推動成立的「台灣臨床前試驗聯盟」(T.CROSS)，與衛生福利部促成的「台灣臨床試驗中心聯盟」(TACTC)，今(30)日舉行策略合作簽約儀式。國科會主委吳誠文表示，國科會積極推動AI驅動藥物研發，未來將發揮台灣半導體及AI技術優勢，",
-      "tags": []
-    },
-    {
-      "title": "上銀設大馬孫公司攻AI晶片測試設備 拚明年出貨",
-      "url": "https://tw.stock.yahoo.com/news/%E4%B8%8A%E9%8A%80%E8%A8%AD%E5%A4%A7%E9%A6%AC%E5%AD%AB%E5%85%AC%E5%8F%B8%E6%94%BBai%E6%99%B6%E7%89%87%E6%B8%AC%E8%A9%A6%E8%A8%AD%E5%82%99-%E6%8B%9A%E6%98%8E%E5%B9%B4%E5%87%BA%E8%B2%A8-111318010.html",
-      "source": "Yahoo 股市",
-      "published": "2026-11-30T19:13+08:00",
-      "summary": "（中央社記者鍾榮峰台北2026年11月30日電）傳動元件廠上銀(2049)今天發布新聞稿表示，成立馬來西亞孫公司HIWIN MALAYSIA SDN. BHD.，並在檳城設立營運據點，積極拓展東南亞市",
-      "tags": []
-    },
-    {
-      "title": "〈中信金法說〉高麗雪看台灣明年經濟審慎樂觀、AI長線趨勢不變 升息在所難免",
-      "url": "https://news.cnyes.com/news/id/6675506",
-      "source": "鉅亨網",
-      "published": "2026-11-30T18:41+08:00",
-      "summary": "中信金法說：台灣今年前三季GDP成長14.22%，明年估維持5%至6%，對經濟前景審慎樂觀。 AI與半導體需求未見轉弱，部分訂單能見度延伸至2028年；傳產續受中國產能過剩與價格競爭壓力。 中信金認為台灣央行長期升息趨勢不變，若12月未升息",
-      "tags": []
-    },
-    {
-      "title": "資料中心融資｜中信金授信約122億元放款先看供電與還款能力",
-      "url": "https://news.cnyes.com/news/id/6675720",
-      "source": "鉅亨網",
-      "published": "2026-11-30T18:30+08:00",
-      "summary": "2026年11月30日（優分析／產業數據中心報導）⸺ 中信金(2891-TW)總經理高麗雪30日在第3季法說會表示，集團對資料中心的授信曝險約新台幣122億元，占整體授信不到0.25%。她指出，銀行會逐案評估供電條件及客戶的還款能力，目前未",
-      "tags": []
-    },
-    {
-      "title": "00881今年配息3次合計8.6元！預估配息率近20% 看好AI訂單旺到明後年",
-      "url": "https://news.cnyes.com/news/id/6675708",
-      "source": "鉅亨網",
-      "published": "2026-11-30T18:15+08:00",
-      "summary": "台股選後重返4萬點大關，AI投資熱潮持續延燒，台灣科技供應鏈訂單能見度更上看明、後年。國泰台灣科技龍頭ETF(00881-TW)除了掌握AI產業成長商機，今年內因機制調整多配息一次，1月、8月已分別配發2.65元、4.6元，12月16日預計",
-      "tags": []
-    },
-    {
-      "title": "技嘉捲AI伺服器輸中疑雲吳誠文：台灣將配合美方加嚴管制| 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tOGU1aWM1TDROZXB5SHRFM29FU1ptcFgxeE9HOWlqOTZWSWQyTHlTUzV2NHJqTm1CczdrWTlqSVF1TzlSbVNmYVota2U4aGFjajNfam9B?oc=5",
-      "source": "LINE TODAY",
-      "published": "2026-11-30T17:54+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "〈合庫金法說〉首席徐千婷估央行12月7成升息半碼！台股Q4飆5萬點明年衝5.5萬",
-      "url": "https://news.cnyes.com/news/id/6675674",
-      "source": "鉅亨網",
-      "published": "2026-11-30T17:51+08:00",
-      "summary": "合庫金法說：因核心通膨高、實質利率負，估央行12月升息半碼機率7成。 合庫投顧看台股第4季35224至49968點，明年樂觀上看55000點；AI長線仍是主軸。 徐千婷稱新台幣短期受外資匯出等壓抑，但中長期有出口競爭力與經常帳順差支撐。",
-      "tags": []
-    },
-    {
-      "title": "宏達電高層人事異動 任命法務長盧佳德為新任營運長",
-      "url": "https://news.cnyes.com/news/id/6675665",
-      "source": "鉅亨網",
-      "published": "2026-11-30T17:50+08:00",
-      "summary": "智慧型手機與虛擬實境大廠宏達電(2498-TW)今(30)日發布重大訊息，宣布董事會通過重要營運主管任命案，由現任法務長暨公司治理主管盧佳德為新任營運長；宏達電積極擴大個人AI裝置版圖，將於近期正式發表全新隨身AI陪伴裝置VIVEE。 AI",
-      "tags": []
-    },
-    {
-      "title": "【合庫金法說】台股明年怎麼走？ 樂觀上看5萬5千點、AI行情恐走向個股分化",
-      "url": "https://tw.news.yahoo.com/%E5%90%88%E5%BA%AB%E9%87%91%E6%B3%95%E8%AA%AA-%E5%8F%B0%E8%82%A1%E6%98%8E%E5%B9%B4%E6%80%8E%E9%BA%BC%E8%B5%B0-%E6%A8%82%E8%A7%80%E4%B8%8A%E7%9C%8B5%E8%90%AC5%E5%8D%83%E9%BB%9E-ai%E8%A1%8C%E6%83%85%E6%81%90%E8%B5%B0%E5%90%91%E5%80%8B%E8%82%A1%E5%88%86%E5%8C%96-094652193.html",
-      "source": "Yahoo 股市",
-      "published": "2026-11-30T17:46+08:00",
-      "summary": "台股近期歷經劇烈震盪，明年行情怎麼走？合庫金控（5880）今日（11/30）舉行第3季線上法人說明會，合庫證券總經理吳春敏表示，隨著AI投資熱潮進入修正，後續行情可能由全面上漲轉向產業及個股分化，對股",
       "tags": []
     }
   ]
