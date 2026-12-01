@@ -1,28 +1,22 @@
 {
   "chips": {
-    "time": "2026-12-01T12:10:44+08:00",
+    "time": "2026-12-01T15:00:54+08:00",
     "ok": true,
-    "errors": [
-      "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
-      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261130\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"5424\"', 'TradingValue(Long)(Thousands):\"44140691\"', 'TradingVolume(Short):\"5810\"', 'TradingValue(Short)(Thousands):\"47119891\"', 'TradingVolume(Net):\"-386\"', 'TradingValue(Net)(Thousands):\"-2979200\"', 'OpenInterest(Long):\"2262\"', 'ContractValueofOpenInterest(Long)(Thousands):\"18674626\"', 'OpenInterest(Short):\"6209\"', 'ContractValueofOpenInterest(Short)(Thousands):\"51252379\"', 'OpenInterest(Net):\"-3947\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-32577753\"}', '']",
-      "散戶微台：找不到資料"
-    ]
+    "errors": []
   },
   "news": {
-    "time": "2026-12-01T12:12:18+08:00",
+    "time": "2026-12-01T15:01:23+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-01T12:12:16+08:00",
+    "time": "2026-12-01T15:01:20+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-01T12:12:11+08:00",
+    "time": "2026-12-01T15:01:15+08:00",
     "ok": true,
-    "errors": [
-      "上市公司基本資料抓取失敗，改用快取：HTTPSConnectionPool(host='openapi.twse.com.tw', port=443): Max retries exceeded with url: /v1/opendata/t187ap03_L (Caused by NameResolutionError(\"HTTPSConnection(host='openapi.twse.com.tw', port=443): Failed to resolve 'openapi.twse.com.tw' ([Errno -2] Name or service not known)\"))"
-    ]
+    "errors": []
   }
 }
