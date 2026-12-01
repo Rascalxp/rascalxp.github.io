@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-01T16:46:18+08:00",
+  "updated": "2026-12-01T19:43:05+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "6f0b0c48c10fd7a13b981252817fe95cc220d46f",
+  "candidates_sig": "6578e8ee41f5564aa6862bbd6d7e28a6f4bde43a",
   "items": [
     {
-      "title": "台股操盤人筆記--當評價來到AI行情低點，保留參與行情回升的機會",
-      "url": "https://news.cnyes.com/news/id/6673686",
+      "title": "亞洲準譯12月8日登興櫃 鎖定台灣與日本市場",
+      "url": "https://news.cnyes.com/news/id/6677303",
       "source": "鉅亨網",
-      "published": "2026-12-01T16:31+08:00",
-      "summary": "BIS擬限制中國海外算力租賃，市場估中國占全球AI算力需求10-15%、租賃市場約40%。 若嚴格執行，最糟恐使近2成算力需求消失，AI供應鏈成長預估與評價都將受影響。 不過AI規格升級仍明確，散熱、滑軌、Power、高速傳輸等零組件平均售",
+      "published": "2026-12-01T19:12+08:00",
+      "summary": "亞洲準譯今舉行興櫃前法說會，鎖定台灣與日本市場，並以日本作為海外布局首站，盼2029年納入日本健保。 公司以在地病原體資料庫與自研AI判讀模型發展感染症基因定序檢測，檢體送達後24至48小時可出具報告。 台灣已累計50家醫院簽約或導入、13",
       "tags": []
     },
     {
-      "title": "外資小幅加碼17億元連2買 敲進熱門主動式台股ETF",
-      "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%87%E5%B0%8F%E5%B9%85%E5%8A%A0%E7%A2%BC17%E5%84%84%E5%85%83%E9%80%A32%E8%B2%B7-%E6%95%B2%E9%80%B2%E7%86%B1%E9%96%80%E4%B8%BB%E5%8B%95%E5%BC%8F%E5%8F%B0%E8%82%A1etf-082919328.html",
+      "title": "台股連4紅 新台幣微升0.3分收32.943元",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%80%A34%E7%B4%85-%E6%96%B0%E5%8F%B0%E5%B9%A3%E5%BE%AE%E5%8D%870-3%E5%88%86%E6%94%B632-943%E5%85%83-105333904.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-01T16:29+08:00",
-      "summary": "（中央社記者曾仁凱台北2026年12月1日電）AI市場信心重振，台股今天終場上漲420.49點或1.02%，收在41540.04點，連續第4個交易日收紅，成交值新台幣1兆131億元。根據台灣證券交易所",
+      "published": "2026-12-01T18:53+08:00",
+      "summary": "（中央社記者潘姿羽台北2026年12月1日電）市場重振對於AI題材的信心，台股延續反彈氣勢，震盪收紅，帶動新台幣匯率盤中重返32.8元價位，終場收在32.943元，微升0.3分，台北及元太外匯市場總成",
       "tags": []
     },
     {
-      "title": "外資小幅加碼16.9億連2買 敲進熱門主動式台股ETF",
-      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E5%B0%8F%E5%B9%85%E5%8A%A0%E7%A2%BC16-9%E5%84%84%E9%80%A32%E8%B2%B7-%E6%95%B2%E9%80%B2%E7%86%B1%E9%96%80%E4%B8%BB%E5%8B%95%E5%BC%8F%E5%8F%B0%E8%82%A1etf-082840807.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-01T16:28+08:00",
-      "summary": "（中央社記者曾仁凱台北1日電）AI市場信心重振，台股今天終場上漲420.49點或1.02%，收在41540.04點，連續第4個交易日收紅，成交值新台幣1兆131億元。根據台灣證券交易所統計，今天三大法",
-      "tags": []
-    },
-    {
-      "title": "有望接棒hTC手機？宏達電推「AI新產品」VIVEE 周四起在台上市",
-      "url": "https://tw.stock.yahoo.com/news/%E6%9C%89%E6%9C%9B%E6%8E%A5%E6%A3%92htc%E6%89%8B%E6%A9%9F%EF%BC%9F%E5%AE%8F%E9%81%94%E9%9B%BB%E6%8E%A8%E3%80%8Cai%E6%96%B0%E7%94%A2%E5%93%81%E3%80%8Dvivee-%E5%91%A8%E5%9B%9B%E8%B5%B7%E5%9C%A8%E5%8F%B0%E4%B8%8A%E5%B8%82-084112102.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-01T16:28+08:00",
-      "summary": "全球智慧型手機與虛擬實境平台廠商宏達電hTC（2498）今（1）日宣布，個人AI互動裝置VIVEE 將於3日正式在台上市，也是繼AI眼鏡VIVE EAGLE後，再度推出AI相關消費性電子產品，搶食AI",
-      "tags": []
-    },
-    {
-      "title": "統一期貨：記憶體、PCB族群點火，惟尾盤賣壓湧現，終場漲幅收斂",
-      "url": "https://tw.stock.yahoo.com/news/%E7%B5%B1-%E6%9C%9F%E8%B2%A8-%E8%A8%98%E6%86%B6%E9%AB%94-pcb%E6%97%8F%E7%BE%A4%E9%BB%9E%E7%81%AB-%E6%83%9F%E5%B0%BE%E7%9B%A4%E8%B3%A3%E5%A3%93%E6%B9%A7%E7%8F%BE-081032939.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-01T16:10+08:00",
-      "summary": "【財訊快報／編輯部】美股Alphabet與記憶體股領漲，帶動台股選後資金回流，記憶體、被動元件、伺服器、PCB與低軌衛星族群強勢，華通、欣興等個股漲停，惟尾盤賣壓湧現，台積電遇壓收平盤，終場漲幅收斂。",
-      "tags": []
-    },
-    {
-      "title": "AI交易情緒回穩、台股續彈，新台幣週二小升0.3分，以32.943元作收",
-      "url": "https://tw.stock.yahoo.com/news/ai%E4%BA%A4%E6%98%93%E6%83%85%E7%B7%92%E5%9B%9E%E7%A9%A9-%E5%8F%B0%E8%82%A1%E7%BA%8C%E5%BD%88-%E6%96%B0%E5%8F%B0%E5%B9%A3%E9%80%B1%E4%BA%8C%E5%B0%8F%E5%8D%870-3%E5%88%86-%E4%BB%A532-080955782.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-01T16:09+08:00",
-      "summary": "【財訊快報／劉敏夫】台北外匯市場週二新台幣兌美元匯價走升，因隨著人工智能(AI)交易情緒持續回穩，台股週二延續反彈走勢，加權指數收漲1.02%，外資小幅淨買超上市股票16.98億元，支撐台幣走強。新台",
-      "tags": []
-    },
-    {
-      "title": "凌航營收季減逾兩成、本業獲利反增高價庫存第四季考驗毛利率",
-      "url": "https://news.cnyes.com/news/id/6676983",
+      "title": "鴻海成輝達DSX POD首家製造商 劉揚偉：已做好規模化量產準備",
+      "url": "https://news.cnyes.com/news/id/6677254",
       "source": "鉅亨網",
-      "published": "2026-12-01T16:00+08:00",
-      "summary": "2026年12月01日（優分析／產業數據中心報導）⸺ 記憶體模組廠凌航(3135-TW)第三季營收較前一季減少逾兩成，營業利益卻增加近一成。凌航6月在法說會上預期，工控與AI運算將提高非消費性產品比重；11月再指出，第三季工控與AI伺服器的",
+      "published": "2026-12-01T18:47+08:00",
+      "summary": "輝達攜手供應鏈擴大美國運算基礎設施生產，鴻海成首家採用NVIDIA DSX POD參考設計的業者。 鴻海將在德州休士頓生產模組化AI工廠貨櫃，整合Vera Rubin架構，預計2027年初推出。 DSX POD可讓客戶場地就緒後最快14天部",
       "tags": []
     },
     {
-      "title": "錼創高層職務異動 兩位高階主管轉任顧問",
-      "url": "https://news.cnyes.com/news/id/6676980",
+      "title": "台灣11月製造業PMI降至8個月低 未來半年展望更創今年新低",
+      "url": "https://news.cnyes.com/news/id/6677251",
       "source": "鉅亨網",
-      "published": "2026-12-01T16:00+08:00",
-      "summary": "Micro LED廠錼創科技-KY創(6854-TW)今(1)日發布重大訊息，宣布公司高階主管職務異動，原副總經理王俊雄及原協理兼子公司錼創顯示科技營運副總經理盧韋至，因職務調整雙雙轉任公司顧問，並自今日起正式生效。公司並未派任新任人選接替",
+      "published": "2026-12-01T18:38+08:00",
+      "summary": "11月台灣製造業PMI降3.9個百分點至58.6%，連14月擴張但創4月來低點。 未來六個月展望跌至55.2%新低；升息預期、金融波動、期中選舉與NVIDIA人事變動使經理人轉趨審慎。 新增訂單跌至56.6%，交期與原物料價格仍高；交通工具",
       "tags": []
     },
     {
-      "title": "信驊雙重結盟鞏固產能 與日月光集團簽長約、攜矽格建專屬產線",
-      "url": "https://news.cnyes.com/news/id/6676939",
-      "source": "鉅亨網",
-      "published": "2026-12-01T15:51+08:00",
-      "summary": "信驊與日月光簽署先進封裝產能長約，並強化與矽格高階測試合作，確保新世代晶片穩定供貨。 AST2700系列效能與資安升級，製造、封裝、測試複雜度提高，供應鏈協同與良率管理成競爭關鍵。 信驊看好2027年AI資料中心需求穩健成長，產品由BMC擴",
-      "tags": []
-    },
-    {
-      "title": "股王信驊攜矽格祭備料產能協議備戰2027年AI伺服器需求| 財經焦點",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycFdCRDVNVzdObEU3U0x5MkF3a3U1WGpKRFNuQjJXb1ZnTy1WVTBjWDFpUkVfb3hLZENlRHlycWNidVYxa0k4bmROb3lFd19peEIwUFV6bWpTMlRP?oc=5",
-      "source": "太報 TaiSounds",
-      "published": "2026-12-01T15:39+08:00",
+      "title": "【即時新聞】輝達(NVDA)捲入地緣政治風暴！執行長赴華盛頓聽證牽動AI概念股走勢",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbUQtbThmUTlOYlRLWWEwcU5RTEw3cVhaTEQyVUd4VUhpaE11eHBqS2lSREptaXlSZWtXcEJpZE4yZkVOeVdkSE5Xa0Z5alpnVmFUN0lUM3ZDNFlRT3ItZVZ0RzdkU3NaeGtUaGpMbXhpa29kUUQ4RmtGYVJ1X2J6aXZHSzJsTmFVanFseFltajI?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-01T18:32+08:00",
       "summary": "",
+      "tags": []
+    },
+    {
+      "title": "蕭美琴重申推動半導體產業創新 盼台日深化合作",
+      "url": "https://news.cnyes.com/news/id/6677239",
+      "source": "鉅亨網",
+      "published": "2026-12-01T18:24+08:00",
+      "summary": "副總統蕭美琴今(1)日出席「台灣富士電子材料公司新竹新廠竣工開幕典禮」時表示，全球處於人工智慧發展最重要的浪潮中，面對國際市場需求不斷變化，政府持續推動五大信賴產業及AI新十大建設，做產業最堅強的後盾，期盼未來台日持續發揮互補優勢、深化合作",
+      "tags": []
+    },
+    {
+      "title": "輝達攜供應鏈擴大美國投資拼30萬人就業！台廠台積電緯創入列",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%94%9C%E4%BE%9B%E6%87%89%E9%8F%88%E6%93%B4%E5%A4%A7%E7%BE%8E%E5%9C%8B%E6%8A%95%E8%B3%87%E6%8B%BC30%E8%90%AC%E4%BA%BA%E5%B0%B1%E6%A5%AD-%E5%8F%B0%E5%BB%A0%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%B7%AF%E5%89%B5%E5%85%A5%E5%88%97-102019522.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-01T18:20+08:00",
+      "summary": "輝達執行長黃仁勳國會作證前夕，輝達宣布攜供擴大美國製造！輝達將協助建構AI運算基礎設施，預計帶動30萬個美國製造業職位，同時也將提供課程和項目。",
+      "tags": []
+    },
+    {
+      "title": "輝達GTC登場！00952早卡位AI工廠商機！鴻海、緯創、光寶科供應鏈全面備戰",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94gtc%E7%99%BB%E5%A0%B4-00952%E6%97%A9%E5%8D%A1%E4%BD%8Dai%E5%B7%A5%E5%BB%A0%E5%95%86%E6%A9%9F-%E9%B4%BB%E6%B5%B7-%E7%B7%AF%E5%89%B5-%E5%85%89%E5%AF%B6%E7%A7%91%E4%BE%9B%E6%87%89%E9%8F%88%E5%85%A8%E9%9D%A2%E5%82%99%E6%88%B0-093819639.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-01T17:38+08:00",
+      "summary": "輝達年度科技盛會GTC Washington DC於美東時間11月30日至12月3日登場，AI產業競賽也從過去 […]",
+      "tags": []
+    },
+    {
+      "title": "宏達電「隨身AI夥伴 VIVEE」12月3日在台開賣 三大電信、電商平台與VIVEE官網同步上市",
+      "url": "https://news.cnyes.com/news/id/6677101",
+      "source": "鉅亨網",
+      "published": "2026-12-01T17:30+08:00",
+      "summary": "宏達電宣布隨身 AI 夥伴 VIVEE 將於12月3日正式在台上市。 VIVEE主打AI對話、長期記憶、個性養成、語言翻譯與實體互動，支援中文等7種語音回應。 上市優惠至12月31日，售價2,990元；搭配VIVEE Suit組合價3,49",
+      "tags": []
+    },
+    {
+      "title": "台積電加碼台南! 市府超前布局 擴大南科產業腹地",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8A%A0%E7%A2%BC%E5%8F%B0%E5%8D%97-%E5%B8%82%E5%BA%9C%E8%B6%85%E5%89%8D%E5%B8%83%E5%B1%80-%E6%93%B4%E5%A4%A7%E5%8D%97%E7%A7%91%E7%94%A2%E6%A5%AD%E8%85%B9%E5%9C%B0-092839598.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-01T17:28+08:00",
+      "summary": "民視新聞／綜合報導人工智慧帶動半導體產業發展，台積電持續加碼台南，南科周邊土地需求也跟著增加。為了因應產業擴張，台南市政府提前布局，從產業用地取得到周邊區段徵收，透過土地開發與公共建設，擴大產業發展腹",
       "tags": []
     }
   ]
