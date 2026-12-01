@@ -1,9 +1,41 @@
 {
-  "updated": "2026-12-01T16:01:46+08:00",
+  "updated": "2026-12-01T16:32:37+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "99ccf566dda6c901aeb0029464b4281a4a6be2ef",
+  "candidates_sig": "7339402cbbab807ef49bb7d860dd501fc08dcc52",
   "items": [
+    {
+      "title": "台股操盤人筆記--當評價來到AI行情低點，保留參與行情回升的機會",
+      "url": "https://news.cnyes.com/news/id/6673686",
+      "source": "鉅亨網",
+      "published": "2026-12-01T16:31+08:00",
+      "summary": "BIS擬限制中國海外算力租賃，市場估中國占全球AI算力需求10-15%、租賃市場約40%。 若嚴格執行，最糟恐使近2成算力需求消失，AI供應鏈成長預估與評價都將受影響。 不過AI規格升級仍明確，散熱、滑軌、Power、高速傳輸等零組件平均售",
+      "tags": []
+    },
+    {
+      "title": "接棒hTC手機？宏達電推「AI新產品」VIVEE 周四起在台上市",
+      "url": "https://tw.stock.yahoo.com/news/%E6%8E%A5%E6%A3%92htc%E6%89%8B%E6%A9%9F%EF%BC%9F%E5%AE%8F%E9%81%94%E9%9B%BB%E6%8E%A8%E3%80%8Cai%E6%96%B0%E7%94%A2%E5%93%81%E3%80%8Dvivee-%E5%91%A8%E5%9B%9B%E8%B5%B7%E5%9C%A8%E5%8F%B0%E4%B8%8A%E5%B8%82-082931542.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-01T16:28+08:00",
+      "summary": "全球智慧型手機與虛擬實境平台廠商宏達電hTC（2498）今（1）日宣布，個人AI互動裝置VIVEE 將於3日正式在台上市，也是繼AI眼鏡VIVE EAGLE後，再度推出AI相關消費性電子產品，搶食AI",
+      "tags": []
+    },
+    {
+      "title": "統一期貨：記憶體、PCB族群點火，惟尾盤賣壓湧現，終場漲幅收斂",
+      "url": "https://tw.stock.yahoo.com/news/%E7%B5%B1-%E6%9C%9F%E8%B2%A8-%E8%A8%98%E6%86%B6%E9%AB%94-pcb%E6%97%8F%E7%BE%A4%E9%BB%9E%E7%81%AB-%E6%83%9F%E5%B0%BE%E7%9B%A4%E8%B3%A3%E5%A3%93%E6%B9%A7%E7%8F%BE-081032939.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-01T16:10+08:00",
+      "summary": "【財訊快報／編輯部】美股Alphabet與記憶體股領漲，帶動台股選後資金回流，記憶體、被動元件、伺服器、PCB與低軌衛星族群強勢，華通、欣興等個股漲停，惟尾盤賣壓湧現，台積電遇壓收平盤，終場漲幅收斂。",
+      "tags": []
+    },
+    {
+      "title": "AI交易情緒回穩、台股續彈，新台幣週二小升0.3分，以32.943元作收",
+      "url": "https://tw.stock.yahoo.com/news/ai%E4%BA%A4%E6%98%93%E6%83%85%E7%B7%92%E5%9B%9E%E7%A9%A9-%E5%8F%B0%E8%82%A1%E7%BA%8C%E5%BD%88-%E6%96%B0%E5%8F%B0%E5%B9%A3%E9%80%B1%E4%BA%8C%E5%B0%8F%E5%8D%870-3%E5%88%86-%E4%BB%A532-080955782.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-01T16:09+08:00",
+      "summary": "【財訊快報／劉敏夫】台北外匯市場週二新台幣兌美元匯價走升，因隨著人工智能(AI)交易情緒持續回穩，台股週二延續反彈走勢，加權指數收漲1.02%，外資小幅淨買超上市股票16.98億元，支撐台幣走強。新台",
+      "tags": []
+    },
     {
       "title": "凌航營收季減逾兩成、本業獲利反增高價庫存第四季考驗毛利率",
       "url": "https://news.cnyes.com/news/id/6676983",
@@ -29,35 +61,11 @@
       "tags": []
     },
     {
-      "title": "公平會第33屆「競爭政策與公平交易法學術研討會」聚焦3大競爭議題",
-      "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%B9%B3%E6%9C%83%E7%AC%AC33%E5%B1%86-%E7%AB%B6%E7%88%AD%E6%94%BF%E7%AD%96%E8%88%87%E5%85%AC%E5%B9%B3%E4%BA%A4%E6%98%93%E6%B3%95%E5%AD%B8%E8%A1%93%E7%A0%94%E8%A8%8E%E6%9C%83-%E8%81%9A%E7%84%A63%E5%A4%A7%E7%AB%B6%E7%88%AD%E8%AD%B0%E9%A1%8C-073313067.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-01T15:33+08:00",
-      "summary": "公平會代理主委陳志民表示，AI快速發展重塑產業供應鏈與市場競爭樣貌，台灣在半導體製造及晶片設計等領域具有重要的產業地位，如何從產業特性及市場實際運作情形出發，掌握新興科技所衍生的競爭問題，並在維護市場",
-      "tags": []
-    },
-    {
-      "title": "名師操盤》SpaceX太空算力點火！AI新商機爆發 3檔CCL法人搶買",
-      "url": "https://tw.stock.yahoo.com/news/%E5%90%8D%E5%B8%AB%E6%93%8D%E7%9B%A4-spacex%E5%A4%AA%E7%A9%BA%E7%AE%97%E5%8A%9B%E9%BB%9E%E7%81%AB-ai%E6%96%B0%E5%95%86%E6%A9%9F%E7%88%86%E7%99%BC-3%E6%AA%94ccl%E6%B3%95%E4%BA%BA%E6%90%B6%E8%B2%B7-072853376.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-01T15:28+08:00",
-      "summary": "受惠美股四大指數動能轉強及AI族群領軍反彈，台股近期技術面明顯轉佳，不僅順利收復月線關卡，日KD與RSI等技術指標亦同步翻揚，短線大盤可望維持在十日線與月線之間區間震盪。相較之下，櫃買指數尚未站回月線",
-      "tags": []
-    },
-    {
-      "title": "宏碁佈局智慧醫療再進階，旗下宏碁智醫攜手新加坡5家機構展開策略合作",
-      "url": "https://tw.stock.yahoo.com/news/%E5%AE%8F%E7%A2%81%E4%BD%88%E5%B1%80%E6%99%BA%E6%85%A7%E9%86%AB%E7%99%82%E5%86%8D%E9%80%B2%E9%9A%8E-%E6%97%97%E4%B8%8B%E5%AE%8F%E7%A2%81%E6%99%BA%E9%86%AB%E6%94%9C%E6%89%8B%E6%96%B0%E5%8A%A0%E5%9D%A15%E5%AE%B6%E6%A9%9F%E6%A7%8B%E5%B1%95%E9%96%8B%E7%AD%96%E7%95%A5%E5%90%88%E4%BD%9C-072816557.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-01T15:28+08:00",
-      "summary": "【財訊快報／記者王宜弘報導】PC品牌大廠宏碁(2353)佈局智慧醫療再進階，宣布旗下宏碁智醫於今年攜手新加坡五家頂尖醫療、學術及研究機構展開為期兩年的策略性合作。此合作旨在運用其AI軟​體VeriOs",
-      "tags": []
-    },
-    {
-      "title": "信驊攜日月光集團和矽格 打造穩定供應鏈韌性",
-      "url": "https://tw.stock.yahoo.com/news/%E4%BF%A1%E9%A9%8A%E6%94%9C%E6%97%A5%E6%9C%88%E5%85%89%E9%9B%86%E5%9C%98%E5%92%8C%E7%9F%BD%E6%A0%BC-%E6%89%93%E9%80%A0%E7%A9%A9%E5%AE%9A%E4%BE%9B%E6%87%89%E9%8F%88%E9%9F%8C%E6%80%A7-072600317.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-01T15:26+08:00",
-      "summary": "（中央社記者張建中台北2026年12月1日電）遠端伺服器管理晶片廠信驊科技(5274)今天宣布，為精進供應鏈管理策略，從產能預訂進一步深化為技術產能雙重結盟，與日月光集團和矽格等供應商建立更密切的合作",
+      "title": "股王信驊攜矽格祭備料產能協議備戰2027年AI伺服器需求| 財經焦點",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycFdCRDVNVzdObEU3U0x5MkF3a3U1WGpKRFNuQjJXb1ZnTy1WVTBjWDFpUkVfb3hLZENlRHlycWNidVYxa0k4bmROb3lFd19peEIwUFV6bWpTMlRP?oc=5",
+      "source": "太報 TaiSounds",
+      "published": "2026-12-01T15:39+08:00",
+      "summary": "",
       "tags": []
     },
     {
@@ -74,14 +82,6 @@
       "source": "鉅亨網",
       "published": "2026-12-01T15:13+08:00",
       "summary": "永豐金控(2890-TW)今(1)日舉行2027投資展望說明會，永豐投顧總經理黃柏棠定調明年台股為「AI推論運算、聚焦升級，評價重估的一年」，如同一隻活潑的山羊「GOAT」，預估2027年台股企業EPS將達2,650元、年增28%，指數區間",
-      "tags": []
-    },
-    {
-      "title": "台股爆量上攻！郭哲榮喊「一萬份雞排加珍奶還沒認輸」點名5檔潛力股",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%88%86%E9%87%8F%E4%B8%8A%E6%94%BB-%E9%83%AD%E5%93%B2%E6%A6%AE%E5%96%8A-%E8%90%AC%E4%BB%BD%E9%9B%9E%E6%8E%92%E5%8A%A0%E7%8F%8D%E5%A5%B6%E9%82%84%E6%B2%92%E8%AA%8D%E8%BC%B8-%E9%BB%9E%E5%90%8D5%E6%AA%94%E6%BD%9B%E5%8A%9B%E8%82%A1-071200015.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-01T15:12+08:00",
-      "summary": "台股今（1）日大漲420.49點收41,540.04點，成交量突破1兆元。摩爾投顧投資長郭哲榮看好國際利多與AI資安需求帶動大盤，霸氣喊出「一萬份雞排加珍奶還沒認輸」，並點名欣興（3037）、健鼎（3",
       "tags": []
     }
   ]
