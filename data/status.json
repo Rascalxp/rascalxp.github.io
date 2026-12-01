@@ -1,6 +1,6 @@
 {
   "chips": {
-    "time": "2026-12-01T09:50:19+08:00",
+    "time": "2026-12-01T12:10:44+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
@@ -9,18 +9,20 @@
     ]
   },
   "news": {
-    "time": "2026-12-01T09:50:47+08:00",
+    "time": "2026-12-01T12:12:18+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-01T09:50:41+08:00",
+    "time": "2026-12-01T12:12:16+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-01T09:50:36+08:00",
+    "time": "2026-12-01T12:12:11+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "上市公司基本資料抓取失敗，改用快取：HTTPSConnectionPool(host='openapi.twse.com.tw', port=443): Max retries exceeded with url: /v1/opendata/t187ap03_L (Caused by NameResolutionError(\"HTTPSConnection(host='openapi.twse.com.tw', port=443): Failed to resolve 'openapi.twse.com.tw' ([Errno -2] Name or service not known)\"))"
+    ]
   }
 }
