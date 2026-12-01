@@ -1,0 +1,2233 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>班寵小島</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%235fb7d9'/%3E%3Cellipse cx='32' cy='42' rx='18' ry='8' fill='%237fc99a'/%3E%3C/svg%3E">
+<style>:root{
+  --bg:#f5f2ea; --panel:#fffdf8; --line:#e7e1d4; --ink:#26332d; --ink2:#5f6b64; --ink3:#93a097;
+  --pri:#2f7a62; --pri2:#e3f1ea; --pri3:#bfe0d0; --add:#2f9a63; --addbg:#e6f6ec; --minus:#d0533f; --minusbg:#fdeae6;
+  --gold:#e8a923; --violet:#7a5cff; --radius:18px; --shadow:0 6px 22px rgba(60,52,30,.08); --shadow2:0 16px 50px rgba(40,35,20,.18);
+  font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.hidden{display:none!important}
+.app{display:grid;grid-template-columns:232px 1fr;min-height:100vh}
+.app.collapsed{grid-template-columns:72px 1fr}
+
+/* 側欄 */
+.side{position:sticky;top:0;height:100vh;padding:16px 12px;display:flex;flex-direction:column;gap:6px;background:linear-gradient(180deg,#fffdf8,#f7f3ea);border-right:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;padding:4px 8px 12px}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{font-size:19px;letter-spacing:.5px;color:#23513f}
+.brand small{display:block;font-size:11px;color:var(--ink3);font-weight:500}
+.classbtn{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:#fff;text-align:left;margin-bottom:8px}
+.classbtn .ico{width:30px;height:30px;border-radius:10px;background:var(--pri2);display:grid;place-items:center}
+.classbtn small{display:block;font-size:11px;color:var(--ink3)}
+.classbtn span{font-weight:700;font-size:14px;display:block;max-width:130px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.nav{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:12px;color:var(--ink2);font-weight:600;font-size:15px}
+.nav:hover{background:#f0ece2}
+.nav.on{background:var(--pri2);color:var(--pri);box-shadow:inset 3px 0 0 var(--pri)}
+.nav i{font-style:normal;width:22px;text-align:center}
+.side .spacer{flex:1}
+.collapsed .side .lbl,.collapsed .brand div,.collapsed .classbtn div{display:none}
+.collapsed .nav{justify-content:center;padding:11px 0}
+
+/* 主區 */
+.main{min-width:0;padding:14px 22px 90px}
+.topbar{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.search{flex:1;max-width:420px;position:relative}
+.search input{width:100%;padding:10px 14px 10px 38px;border-radius:999px;border:1px solid var(--line);background:#fff;outline:none}
+.search::before{content:"🔍";position:absolute;left:13px;top:9px;font-size:14px;opacity:.6}
+.topbar .grow{flex:1}
+.iconbtn{width:40px;height:40px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:17px}
+.iconbtn:hover{background:#f3efe6}
+
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:16px 18px}
+.eyebrow{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink3);font-weight:700}
+h1.title{margin:2px 0 4px;font-size:26px}
+h2{margin:0;font-size:19px}
+.muted{color:var(--ink2);font-size:13px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.between{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:14px;white-space:nowrap}
+.btn:hover{background:#f6f2e9}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+.btn.pri:hover{background:#286b55}
+.btn.danger{color:var(--minus);border-color:#f1c8bf;background:#fff8f6}
+.btn.ghost{border-color:transparent;background:transparent}
+.btn.sm{padding:6px 11px;font-size:13px;border-radius:10px}
+.btn.lg{padding:13px 22px;font-size:16px;border-radius:14px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.on{background:var(--pri2);border-color:var(--pri3);color:var(--pri)}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;background:#f1ede4;font-size:12px;font-weight:600;color:var(--ink2);white-space:nowrap}
+.chip.add{background:var(--addbg);color:var(--add)}
+.chip.minus{background:var(--minusbg);color:var(--minus)}
+.chip.pri{background:var(--pri2);color:var(--pri)}
+.chip.violet{background:#efe9ff;color:var(--violet)}
+.chip.gold{background:#fff3d6;color:#a8740a}
+.chip.click{cursor:pointer;border:1px solid transparent}
+.chip.click.on{background:var(--pri2);color:var(--pri);border-color:var(--pri3)}
+
+/* 看板工具列 */
+.toolbar{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.statbox{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.stat{padding:8px 14px;border-radius:14px;background:#f6f3ec;font-size:13px;color:var(--ink2);font-weight:600}
+.stat b{font-size:17px;margin-left:6px;color:var(--ink)}
+.stat.add b{color:var(--add)} .stat.minus b{color:var(--minus)}
+.tgroup{display:flex;gap:6px;align-items:center}
+.tgroup>small{font-size:11px;color:var(--ink3);font-weight:700;margin-right:2px}
+.tbtn{padding:9px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center}
+.tbtn:hover{background:#f6f2e9}
+.tbtn.on{background:var(--pri2);border-color:var(--pri3);color:var(--pri)}
+.tbtn.rc{background:#fff0f4;border-color:#f8d2dd;color:#c2456b}
+.tbtn.fish{background:#eef8fb;border-color:#cfe8ef;color:#2f7d93}
+
+/* 寵物卡 */
+.board-head{display:flex;justify-content:space-between;align-items:center;margin:20px 2px 12px;gap:10px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:16px}
+.grid.mini{grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px}
+.pcard{position:relative;border-radius:22px;overflow:hidden;background:#fff;box-shadow:var(--shadow);cursor:pointer;transition:transform .15s,box-shadow .15s;aspect-ratio:3/4;user-select:none;border:3px solid #fff}
+.pcard:hover{transform:translateY(-3px);box-shadow:var(--shadow2)}
+.pcard .art{position:absolute;inset:0}
+.pcard .art svg{width:100%;height:100%;display:block;object-fit:cover}
+.pcard .art svg{height:78%}
+.pcard .art{background:linear-gradient(#0000,#0000)}
+.pcard .tl{position:absolute;top:9px;left:9px;display:flex;flex-direction:column;gap:4px;align-items:flex-start;z-index:2}
+.pcard .tr{position:absolute;top:9px;right:9px;z-index:2}
+.pcard .badge{background:rgba(255,255,255,.88);backdrop-filter:blur(4px);border-radius:999px;padding:3px 9px;font-size:11px;font-weight:700;color:#3b4a43}
+.pcard .info{position:absolute;left:0;right:0;bottom:0;padding:10px 12px 11px;background:linear-gradient(180deg,rgba(255,255,255,.75),#fff 40%);z-index:2}
+.pcard .nm{display:flex;align-items:center;gap:6px;font-weight:800;font-size:16px;line-height:1.2}
+.pcard .nm span.g{font-size:11px;font-weight:600;color:var(--ink3);background:#f1ede4;border-radius:999px;padding:2px 7px;white-space:nowrap}
+.pcard .petn{font-size:12px;color:var(--ink2);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:7px;border-radius:999px;background:#ebe6db;overflow:hidden;margin:6px 0 5px}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#7fd1a8,#2f9a63);border-radius:999px;transition:width .4s}
+.pcard .meta{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2);font-weight:600}
+.pcard .meta b{color:var(--ink);font-size:13px}
+.pcard .title-badge{display:inline-block;margin-top:3px;background:linear-gradient(90deg,#ffe27a,#ffb86b);color:#6a3d00;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:800}
+.pcard .check{position:absolute;top:9px;right:9px;width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid var(--pri3);z-index:3;display:none;place-items:center;font-weight:900;color:#fff}
+.batch .pcard .check{display:grid}
+.batch .pcard .tr{display:none}
+.pcard.sel{border-color:var(--pri);box-shadow:0 0 0 3px var(--pri3)}
+.pcard.sel .check{background:var(--pri);border-color:var(--pri)}
+.pcard.unadopted .art{filter:saturate(.7)}
+.pcard.flash{animation:flash .7s}
+@keyframes flash{0%{transform:scale(1)}30%{transform:scale(1.05)}100%{transform:scale(1)}}
+.pcard.bump .art svg{animation:bump .6s}
+@keyframes bump{0%,100%{transform:translateY(0)}35%{transform:translateY(-10px)}65%{transform:translateY(2px)}}
+.float{position:absolute;left:50%;top:35%;transform:translateX(-50%);font-weight:900;font-size:30px;z-index:5;pointer-events:none;animation:floatup 1.1s forwards;text-shadow:0 2px 0 #fff,0 0 10px #fff}
+@keyframes floatup{0%{opacity:0;transform:translate(-50%,10px)}20%{opacity:1}100%{opacity:0;transform:translate(-50%,-50px)}}
+.grid.mini .pcard{border-radius:16px;border-width:2px}
+.grid.mini .pcard .info{padding:6px 8px}
+.grid.mini .pcard .nm{font-size:13px}
+.grid.mini .pcard .petn,.grid.mini .pcard .meta .md,.grid.mini .pcard .nm span.g{display:none}
+.grid.mini .pcard .badge{font-size:10px;padding:2px 6px}
+.leader{position:absolute;top:40px;left:9px;z-index:2;font-size:18px}
+/* 卡框 */
+.pcard.fr-gold{border-color:#ffd24d;box-shadow:0 0 0 3px #ffe9a3,0 0 22px #ffd24d88}
+.pcard.fr-rainbow{border:4px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#ff7eb6,#ffd24d,#7ad3ff,#a27cf0) border-box}
+.pcard.fr-mist{border-color:#cfe0ff;box-shadow:0 0 0 3px #e9f0ff,0 0 24px #9fbfff88}
+.pcard.fr-sakura{border-color:#ffb3c9;box-shadow:0 0 0 3px #ffe3ec,0 0 20px #ff8fb188}
+
+.groupsec{margin-bottom:22px}
+.groupsec h3{display:flex;gap:10px;align-items:center;margin:4px 4px 10px;font-size:16px}
+
+.spot{display:flex;gap:14px;align-items:center;background:linear-gradient(90deg,#fff4d6,#ffe9f0);border:1px solid #f6dcb0;border-radius:20px;padding:10px 16px;margin-top:14px}
+.spot .pp{width:64px;height:64px;border-radius:16px;overflow:hidden;flex:none}
+.spot .pp svg{width:100%;height:100%}
+
+.batchbar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#24342d;color:#fff;border-radius:18px;padding:10px 12px 10px 18px;display:flex;gap:8px;align-items:center;box-shadow:var(--shadow2);z-index:40}
+.batchbar .btn{border-color:#ffffff30;background:#ffffff14;color:#fff}
+.batchbar .btn.add{background:#2f9a63;border-color:#2f9a63}
+.batchbar .btn.minus{background:#d0533f;border-color:#d0533f}
+
+.empty{text-align:center;padding:50px 20px}
+.empty h1{font-size:34px;margin:0 0 10px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px auto 0;max-width:760px;text-align:left}
+.steps div{background:#f7f4ec;border-radius:14px;padding:12px}
+.steps b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--pri);color:#fff;font-size:13px;margin-bottom:6px}
+.steps div.done b{background:#9bbfae}
+
+/* 彈窗 */
+.overlay{position:fixed;inset:0;background:rgba(30,32,28,.42);backdrop-filter:blur(3px);display:grid;place-items:center;z-index:100;padding:18px;animation:fade .15s}
+@keyframes fade{from{opacity:0}}
+.modal{background:#fffdf9;border-radius:24px;box-shadow:var(--shadow2);width:min(720px,100%);max-height:calc(100vh - 36px);display:flex;flex-direction:column;overflow:hidden;animation:pop .18s}
+.modal.wide{width:min(1040px,100%)}
+.modal.sm{width:min(440px,100%)}
+@keyframes pop{from{transform:scale(.96);opacity:.5}}
+.mhead{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.mhead h2{flex:1}
+.mbody{padding:16px 20px;overflow:auto;flex:1}
+.mfoot{padding:12px 20px;border-top:1px solid var(--line);display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:16px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.field label{font-size:13px;font-weight:700;color:var(--ink2)}
+.input,textarea.input,select.input{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:#fff;outline:none}
+.input:focus{border-color:var(--pri);box-shadow:0 0 0 3px var(--pri2)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);padding:0 16px;overflow-x:auto}
+.tab{padding:12px 14px;font-weight:700;color:var(--ink3);border-bottom:3px solid transparent;white-space:nowrap}
+.tab.on{color:var(--pri);border-color:var(--pri)}
+
+/* 加分視窗 */
+.shead{display:flex;gap:14px;align-items:center;flex:1}
+.shead .av{width:64px;height:64px;border-radius:16px;overflow:hidden;flex:none;box-shadow:var(--shadow)}
+.shead .av svg{width:100%;height:100%}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:8px 0 16px}
+.sitem{display:flex;gap:8px;align-items:center;padding:11px 12px;border-radius:14px;text-align:left;font-weight:600;font-size:14px;border:1px solid}
+.sitem.add{background:var(--addbg);border-color:#cdebd8}
+.sitem.minus{background:var(--minusbg);border-color:#f5d2ca}
+.sitem:hover{filter:brightness(.97);transform:translateY(-1px)}
+.sitem .ic{font-size:20px}
+.sitem .sc{margin-left:auto;font-weight:900;font-size:16px}
+.sitem.add .sc{color:var(--add)} .sitem.minus .sc{color:var(--minus)}
+.sec-t{font-size:13px;font-weight:800;color:var(--ink2);display:flex;align-items:center;gap:6px}
+.sec-t::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.sec-t.add{color:var(--add)} .sec-t.minus{color:var(--minus)} .sec-t.v{color:var(--violet)}
+
+/* 認領 */
+.adoptgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.acard{border-radius:16px;overflow:hidden;border:3px solid transparent;background:#fff;box-shadow:var(--shadow);text-align:left}
+.acard svg{width:100%;aspect-ratio:1;display:block}
+.acard div{padding:6px 9px;font-weight:700;font-size:13px;display:flex;justify-content:space-between}
+.acard div small{color:var(--ink3);font-weight:600}
+.acard.on{border-color:var(--pri);box-shadow:0 0 0 3px var(--pri3)}
+
+/* 演化 */
+.celebrate{text-align:center;padding:10px 10px 4px}
+.celebrate .big{width:220px;height:220px;margin:6px auto;border-radius:28px;overflow:hidden;box-shadow:var(--shadow2);animation:evo 1.2s}
+.celebrate .big svg{width:100%;height:100%}
+@keyframes evo{0%{transform:scale(.6) rotate(-6deg);filter:brightness(3)}60%{transform:scale(1.06);filter:brightness(1.3)}100%{transform:scale(1)}}
+.celebrate h1{margin:10px 0 2px;font-size:28px}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:200;overflow:hidden}
+.confetti i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+
+/* toast */
+.toasts{position:fixed;top:16px;right:16px;z-index:300;display:flex;flex-direction:column;gap:8px}
+.toast{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow2);padding:11px 16px;min-width:240px;display:flex;gap:10px;align-items:center;animation:slidein .2s;font-size:14px}
+.toast b{margin-left:auto;font-size:16px}
+.toast.add b{color:var(--add)} .toast.minus b{color:var(--minus)}
+@keyframes slidein{from{transform:translateX(40px);opacity:0}}
+
+/* 點名 */
+.rc-stage{text-align:center;padding:20px 10px}
+.rc-card{width:220px;height:220px;margin:0 auto;border-radius:30px;overflow:hidden;background:#fff;box-shadow:var(--shadow2)}
+.rc-card svg{width:100%;height:100%}
+.rc-name{font-size:52px;font-weight:900;margin:16px 0 4px;min-height:64px}
+.rc-card.spin{animation:wob .14s infinite}
+@keyframes wob{50%{transform:scale(.96) rotate(2deg)}}
+.fs .modal{width:100%!important;max-height:100vh;height:100vh;border-radius:0}
+
+/* 釣魚池 */
+.fishwrap{display:grid;grid-template-columns:1fr 340px;height:min(640px,calc(100vh - 60px))}
+.pond{position:relative;overflow:hidden;background:linear-gradient(#fdf6dc 0%,#d7efe9 28%,#7cc7d4 30%,#3f97b5 70%,#2b6f8f 100%)}
+.pond .sky{position:absolute;left:0;right:0;top:0;height:31%}
+.pond .sky svg{width:100%;height:100%;display:block}
+.pond .dock{position:absolute;left:0;top:18%;width:42%;height:9%;background:repeating-linear-gradient(90deg,#b98652 0 30px,#a87442 30px 32px);border-radius:0 8px 8px 0;box-shadow:0 6px 0 #7a5230}
+.pond .rod{position:absolute;left:30%;top:21%;width:36%;height:4px;border-radius:4px;background:linear-gradient(90deg,#6b4423,#b98652);transform-origin:left;transform:rotate(-24deg);z-index:3}
+.pond .line{position:absolute;left:62.5%;top:5.5%;width:1px;height:26%;background:#ffffffcc;z-index:3}
+.pond .bob{position:absolute;left:calc(62% - 9px);top:calc(31% - 6px);width:18px;height:22px;border-radius:50%;background:linear-gradient(#ff5b5b 50%,#fff 50%);animation:bob 2s ease-in-out infinite;z-index:4}
+.pond .bob.dip{animation:dip .8s}
+@keyframes bob{50%{transform:translateY(3px)}}
+@keyframes dip{40%{transform:translateY(16px)}}
+.pond .weed{position:absolute;bottom:0;width:14px;border-radius:14px 14px 0 0;background:#2f8f6a;opacity:.7;transform-origin:bottom;animation:sway 4s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(6deg)}}
+.pond .sand{position:absolute;bottom:0;left:0;right:0;height:9%;background:#d9c89a;opacity:.55}
+.pond .fishl{position:absolute;inset:30% 0 9% 0}
+.pond .fishl .f{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;transition:opacity .6s;will-change:transform,left,top}
+.pond .fishl .f svg{width:100%;height:100%}
+.pond .fishl .f.t2{width:76px;height:76px}
+.pond .fishl .f.t3{width:92px;height:92px;filter:drop-shadow(0 0 10px #fff8)}
+.pond .meter{position:absolute;left:16px;top:16px;background:#ffffffd9;border-radius:16px;padding:10px 14px;min-width:170px;z-index:6}
+.pond .meter .num{font-size:38px;font-weight:900;line-height:1}
+.pond .timer{position:absolute;right:16px;top:16px;background:#ffffffd9;border-radius:16px;padding:10px 16px;font-size:30px;font-weight:900;z-index:6}
+.pond .bucket{position:absolute;left:16px;bottom:16px;background:#ffffffd9;border-radius:16px;padding:8px 12px;z-index:6;font-weight:700;font-size:14px}
+.pond .catch{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);background:#fff;border-radius:20px;padding:10px 18px;text-align:center;box-shadow:var(--shadow2);z-index:7;animation:pop .25s}
+.pond .catch svg{width:90px;height:90px}
+.fpanel{padding:18px;overflow:auto;background:#fffdf9;border-left:1px solid var(--line)}
+.fpanel h2{font-size:24px}
+.picklist{display:flex;flex-wrap:wrap;gap:6px;max-height:160px;overflow:auto}
+.pick{display:flex;gap:6px;align-items:center;padding:5px 10px 5px 5px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13px;font-weight:600}
+.pick .mini{width:24px;height:24px;border-radius:50%;overflow:hidden}
+.pick .mini svg{width:100%;height:100%}
+.pick.on{border-color:var(--pri);background:var(--pri2);color:var(--pri)}
+.seg{display:flex;background:#f1ede4;border-radius:12px;padding:3px;gap:3px}
+.seg button{flex:1;padding:8px 6px;border-radius:9px;font-weight:700;font-size:13px;color:var(--ink2)}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px #0001}
+.seg button:disabled{opacity:.4}
+.qstate{font-weight:800;font-size:13px}
+
+/* 光榮榜 */
+.podium{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;margin-top:16px}
+.pod{background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px;text-align:center;box-shadow:var(--shadow);position:relative}
+.pod .av{width:90px;height:90px;border-radius:22px;overflow:hidden;margin:0 auto 8px}
+.pod .av svg{width:100%;height:100%}
+.pod .rank{position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff}
+.pod.r1{padding-top:26px;border-color:#f6dc8f;background:linear-gradient(#fffaf0,#fff)}
+.pod.r1 .rank{background:#e8a923} .pod.r2 .rank{background:#a3adb8} .pod.r3 .rank{background:#c98a55}
+.list{display:flex;flex-direction:column;gap:6px}
+.lrow{display:flex;align-items:center;gap:12px;padding:9px 12px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.lrow .av{width:40px;height:40px;border-radius:12px;overflow:hidden;flex:none}
+.lrow .av svg{width:100%;height:100%}
+.lrow .rk{width:28px;text-align:center;font-weight:900;color:var(--ink3)}
+.lrow .nm{font-weight:700;flex:1;min-width:0}
+.lrow .nm small{display:block;font-weight:500;color:var(--ink3);font-size:12px}
+
+/* 福利社 */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.prod{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:6px;position:relative}
+.prod .pic{font-size:46px;text-align:center;padding:10px 0;background:#f8f5ee;border-radius:14px}
+.prod .nm{font-weight:800;font-size:15px}
+.prod .cost{position:absolute;top:14px;right:14px;background:#fff3d6;color:#9a6a06;border-radius:999px;padding:3px 9px;font-weight:800;font-size:13px}
+.prod .desc{font-size:12px;color:var(--ink2);flex:1}
+.prod .ck{position:absolute;top:10px;left:10px}
+
+/* 圖鑑 */
+.egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.ecard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.ecard svg{width:100%;aspect-ratio:1;display:block}
+.ecard .t{padding:7px 10px;font-size:13px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.ecard .s{padding:0 10px 9px}
+
+/* 紀錄 */
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.kpi small{color:var(--ink3);font-weight:700;font-size:12px}
+.kpi b{display:block;font-size:22px;margin-top:4px}
+.rec{display:flex;align-items:center;gap:12px;padding:10px 12px;border-bottom:1px solid #f0ebe0}
+.rec .av{width:38px;height:38px;border-radius:11px;overflow:hidden;flex:none}
+.rec .av svg{width:100%;height:100%}
+.rec .d{font-weight:900;font-size:17px;min-width:48px;text-align:right}
+.rec.revoked{opacity:.45}
+.rec.revoked .why{text-decoration:line-through}
+
+/* 學生檔案 */
+.pf-top{display:flex;gap:18px;align-items:center}
+.pf-top .av{width:140px;height:140px;border-radius:26px;overflow:hidden;flex:none;box-shadow:var(--shadow)}
+.pf-top .av svg{width:100%;height:100%}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.kv div{background:#f7f4ec;border-radius:12px;padding:8px 10px}
+.kv small{font-size:11px;color:var(--ink3);font-weight:700}
+.kv b{display:block;font-size:19px}
+.minigrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.minigrid .it{background:#fff;border:1px solid var(--line);border-radius:12px;text-align:center;font-size:11px;font-weight:700;padding-bottom:4px}
+.minigrid .it svg{width:100%;aspect-ratio:1;display:block}
+.minigrid .it .em{font-size:36px;padding:8px 0 2px}
+
+/* 鎖屏 */
+.lock{position:fixed;inset:0;z-index:500;background:linear-gradient(135deg,#1f3a31,#2f7a62);color:#fff;display:grid;place-items:center;text-align:center}
+.lock .clock{font-size:72px;font-weight:900;letter-spacing:2px}
+.pad{display:grid;grid-template-columns:repeat(3,72px);gap:12px;justify-content:center;margin-top:18px}
+.pad button{height:72px;border-radius:50%;background:#ffffff1f;color:#fff;font-size:26px;font-weight:700}
+.pad button:hover{background:#ffffff33}
+.dots{display:flex;gap:12px;justify-content:center;margin-top:16px}
+.dots i{width:14px;height:14px;border-radius:50%;border:2px solid #fff}
+.dots i.f{background:#fff}
+
+.slist .srow{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:6px}
+.srow .av{width:40px;height:40px;border-radius:12px;overflow:hidden;flex:none}
+.srow .av svg{width:100%;height:100%}
+.srow .nm{flex:1;font-weight:700;min-width:0}
+.srow .nm small{display:block;color:var(--ink3);font-weight:500;font-size:12px}
+.manual h3{margin:20px 0 6px}
+.manual p,.manual li{color:var(--ink2);line-height:1.75}
+kbd{background:#fff;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:0 6px;font-size:12px}
+
+@media (max-width:900px){
+  .app{grid-template-columns:1fr}
+  .side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;padding:8px}
+  .side .spacer,.brand small{display:none}
+  .fishwrap{grid-template-columns:1fr;height:auto}
+  .pond{height:380px}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media print{
+  body *{visibility:hidden}
+  .printable,.printable *{visibility:visible}
+  .printable{position:absolute;left:0;top:0;width:100%}
+  .overlay{background:none;backdrop-filter:none;position:absolute}
+  .no-print{display:none!important}
+}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="side" id="side"></aside>
+  <main class="main">
+    <div class="topbar">
+      <div class="search"><input id="search" placeholder="搜尋學生或寵物…" autocomplete="off"></div>
+      <div class="grow"></div>
+      <button class="iconbtn" data-act="manual" title="使用手冊">📘</button>
+      <button class="iconbtn" data-act="fullscreen" title="全螢幕">⛶</button>
+      <button class="iconbtn" data-act="lock" title="鎖屏">🔒</button>
+    </div>
+    <div id="view"></div>
+  </main>
+</div>
+<script>/* 原創寵物與魚的 SVG 產生器（不使用任何外部圖檔） */
+const ART = (() => {
+  let gid = 0;
+  const nid = (p) => `${p}${++gid}`;
+
+  const CATEGORIES = {
+    star:   { name: '星空系', bg: ['#2b2a6b', '#6b4fc8', '#c7a8ff'], chip: '#7a5cff' },
+    forest: { name: '森林系', bg: ['#cdeccc', '#7fc99a', '#3f8f6a'], chip: '#3f9a63' },
+    mech:   { name: '機械系', bg: ['#dfe9f3', '#8fb4d6', '#40698f'], chip: '#3f78a8' },
+    cloud:  { name: '雲海系', bg: ['#fff0dc', '#ffc4a8', '#e98a7a'], chip: '#d9664f' }
+  };
+
+  // ears / tail / extra / pattern 組合出 24 種原創寵物
+  const SPECIES = [
+    { id: 1,  name: '月牙兔',   cat: 'star',   ears: 'bunny',  tail: 'round', extra: 'moon',     pat: 'stars', c1: '#f4f0ff', c2: '#ffffff', c3: '#8a6cff' },
+    { id: 2,  name: '星砂貓',   cat: 'star',   ears: 'cat',    tail: 'long',  extra: 'startip',  pat: 'dots',  c1: '#b9c4ff', c2: '#eef1ff', c3: '#5562d6' },
+    { id: 3,  name: '銀河鯨',   cat: 'star',   ears: 'fin',    tail: 'fluke', extra: 'spout',    pat: 'belly', c1: '#7891ff', c2: '#e2e8ff', c3: '#2d3fa0' },
+    { id: 4,  name: '流星狐',   cat: 'star',   ears: 'fox',    tail: 'bushy', extra: 'comet',    pat: 'belly', c1: '#ffb46e', c2: '#fff4e6', c3: '#df6d2b' },
+    { id: 5,  name: '極光鹿',   cat: 'star',   ears: 'antler', tail: 'round', extra: 'aurora',   pat: 'spots', c1: '#a4ecdc', c2: '#f2fffb', c3: '#33a58f' },
+    { id: 6,  name: '彗星龍',   cat: 'star',   ears: 'horn',   tail: 'lizard',extra: 'wings',    pat: 'belly', c1: '#b996ff', c2: '#f4ecff', c3: '#6a3fd1' },
+    { id: 7,  name: '苔苔熊',   cat: 'forest', ears: 'round',  tail: 'round', extra: 'sprout',   pat: 'belly', c1: '#97c574', c2: '#eaf4dc', c3: '#4f7d34' },
+    { id: 8,  name: '蘑菇鼠',   cat: 'forest', ears: 'mouse',  tail: 'long',  extra: 'mushroom', pat: 'belly', c1: '#ead8c2', c2: '#fff8ee', c3: '#b48552' },
+    { id: 9,  name: '橡果松鼠', cat: 'forest', ears: 'cat',    tail: 'bushy', extra: 'acorn',    pat: 'belly', c1: '#cf9058', c2: '#fbe8d3', c3: '#8a5428' },
+    { id: 10, name: '花瓣狗',   cat: 'forest', ears: 'floppy', tail: 'round', extra: 'flower',   pat: 'dots',  c1: '#ffd3de', c2: '#fff5f8', c3: '#de7896' },
+    { id: 11, name: '葉尾蜥',   cat: 'forest', ears: 'crest',  tail: 'leaf',  extra: 'none',     pat: 'spots', c1: '#86d6a6', c2: '#ecfff3', c3: '#2c9a5c' },
+    { id: 12, name: '露珠蛙',   cat: 'forest', ears: 'frog',   tail: 'none',  extra: 'dew',      pat: 'belly', c1: '#a2e283', c2: '#f4ffe9', c3: '#4ea332' },
+    { id: 13, name: '齒輪犬',   cat: 'mech',   ears: 'floppy', tail: 'round', extra: 'gear',     pat: 'plates',c1: '#bfcadb', c2: '#f0f4f9', c3: '#566a86' },
+    { id: 14, name: '電池熊',   cat: 'mech',   ears: 'round',  tail: 'none',  extra: 'bolt',     pat: 'belly', c1: '#ffd560', c2: '#fff6d6', c3: '#c39410' },
+    { id: 15, name: '螺絲貓',   cat: 'mech',   ears: 'cat',    tail: 'long',  extra: 'antenna',  pat: 'plates',c1: '#9fd3ea', c2: '#ecf8fd', c3: '#3389b0' },
+    { id: 16, name: '雷達兔',   cat: 'mech',   ears: 'bunny',  tail: 'round', extra: 'radar',    pat: 'plates',c1: '#d9e0ea', c2: '#ffffff', c3: '#66758e' },
+    { id: 17, name: '鐵甲龜',   cat: 'mech',   ears: 'none',   tail: 'none',  extra: 'shell',    pat: 'belly', c1: '#93d4bc', c2: '#ecfaf4', c3: '#3a8a70' },
+    { id: 18, name: '火箭龍',   cat: 'mech',   ears: 'horn',   tail: 'lizard',extra: 'jet',      pat: 'plates',c1: '#ff9380', c2: '#ffece7', c3: '#c5442d' },
+    { id: 19, name: '雲朵羊',   cat: 'cloud',  ears: 'sheep',  tail: 'round', extra: 'wool',     pat: 'none',  c1: '#fffaf4', c2: '#ffffff', c3: '#c4ad96' },
+    { id: 20, name: '福氣獅',   cat: 'cloud',  ears: 'round',  tail: 'long',  extra: 'mane',     pat: 'belly', c1: '#ffcb70', c2: '#fff5dd', c3: '#dd8526' },
+    { id: 21, name: '竹葉熊貓', cat: 'cloud',  ears: 'panda',  tail: 'round', extra: 'bamboo',   pat: 'panda', c1: '#ffffff', c2: '#ffffff', c3: '#3a3a46' },
+    { id: 22, name: '錦鯉龍',   cat: 'cloud',  ears: 'horn',   tail: 'fish',  extra: 'whiskers', pat: 'spots', c1: '#ffa08e', c2: '#fff2ec', c3: '#e0503a' },
+    { id: 23, name: '靈芝鹿',   cat: 'cloud',  ears: 'antler', tail: 'round', extra: 'swirl',    pat: 'spots', c1: '#f3c8a3', c2: '#fff4e9', c3: '#b26d3c' },
+    { id: 24, name: '燈籠狐',   cat: 'cloud',  ears: 'fox',    tail: 'bushy', extra: 'lantern',  pat: 'belly', c1: '#ff7a72', c2: '#fff1e8', c3: '#c63a3a' }
+  ];
+
+  const STAGES = [
+    { key: 'egg', name: '蛋期' },
+    { key: 'baby', name: '嬰兒期' },
+    { key: 'child', name: '幼年期' },
+    { key: 'adult', name: '成熟期' },
+    { key: 'ultimate', name: '究極期' }
+  ];
+
+  function mix(a, b, t) {
+    const h = (x) => [1, 3, 5].map(i => parseInt(x.slice(i, i + 2), 16));
+    const A = h(a), B = h(b);
+    return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join('');
+  }
+
+  const species = (id) => SPECIES.find(s => s.id === Number(id)) || SPECIES[0];
+
+  // ---------- 小零件 ----------
+  const star = (x, y, r, fill, op = 1) => {
+    let d = '';
+    for (let i = 0; i < 10; i++) {
+      const a = Math.PI / 5 * i - Math.PI / 2;
+      const rr = i % 2 ? r * 0.45 : r;
+      d += (i ? 'L' : 'M') + (x + Math.cos(a) * rr).toFixed(1) + ' ' + (y + Math.sin(a) * rr).toFixed(1);
+    }
+    return `<path d="${d}Z" fill="${fill}" opacity="${op}"/>`;
+  };
+  const sparkle = (x, y, r, fill) =>
+    `<path d="M${x} ${y - r}Q${x} ${y} ${x + r} ${y}Q${x} ${y} ${x} ${y + r}Q${x} ${y} ${x - r} ${y}Q${x} ${y} ${x} ${y - r}Z" fill="${fill}"/>`;
+
+  function bgLayer(sp, id) {
+    const c = CATEGORIES[sp.cat].bg;
+    const sc = { star: ['#1d1b4f', '#4b3aa8', '#b79cff', '#ffe9b0'], forest: ['#eaf7e4', '#a9dcb5', '#4f9e78', '#fff6c8'],
+                 mech: ['#eef4fb', '#a9c6e2', '#4d7aa6', '#d9f3ff'], cloud: ['#fff5e6', '#ffd2b8', '#ef9a86', '#fff1c4'] }[sp.cat];
+    const glow = id + 'g', ped = id + 'p', blur = id + 'b', ray = id + 'r';
+    let bokeh = '';
+    for (let i = 0; i < 12; i++) {
+      const x = (i * 61 + 23) % 200, y = (i * 43 + 17) % 150, r = 3 + (i * 7) % 9;
+      bokeh += `<circle cx="${x}" cy="${y}" r="${r}" fill="${i % 3 ? '#fff' : sc[3]}" opacity="${0.12 + (i % 4) * 0.08}"/>`;
+    }
+    let deco = '';
+    if (sp.cat === 'star') {
+      for (let i = 0; i < 22; i++) { const x = (i * 53 + 17) % 200, y = (i * 37 + 11) % 130; deco += `<circle cx="${x}" cy="${y}" r="${(i % 3) * 0.5 + 0.5}" fill="#fff" opacity="${0.5 + (i % 4) * 0.12}"/>`; }
+      deco += `<path d="M-10 70 Q100 20 210 60" stroke="#c8b4ff" stroke-width="26" fill="none" opacity=".18" filter="url(#${blur})"/>`;
+      deco += sparkle(30, 34, 5, '#fff') + sparkle(172, 22, 4, '#ffe9b0');
+    } else if (sp.cat === 'forest') {
+      deco = `<g filter="url(#${blur})" opacity=".55"><ellipse cx="20" cy="70" rx="40" ry="60" fill="#7cc68f"/><ellipse cx="190" cy="80" rx="40" ry="66" fill="#6dba84"/></g>
+        <g opacity=".9"><path d="M8 150 q10 -26 22 0Z" fill="#59b27a"/><path d="M168 152 q12 -30 26 0Z" fill="#4fa56f"/>
+        <circle cx="26" cy="160" r="3" fill="#ff9fbf"/><circle cx="178" cy="156" r="3" fill="#ffe27a"/><circle cx="40" cy="166" r="2.5" fill="#fff"/></g>`;
+    } else if (sp.cat === 'mech') {
+      for (let i = 0; i < 7; i++) deco += `<line x1="0" y1="${20 + i * 24}" x2="200" y2="${20 + i * 24}" stroke="#fff" stroke-opacity=".22"/>`;
+      for (let i = 0; i < 7; i++) deco += `<line x1="${14 + i * 30}" y1="0" x2="${14 + i * 30}" y2="150" stroke="#fff" stroke-opacity=".16"/>`;
+      deco += `<circle cx="100" cy="70" r="62" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 6"/>
+        <circle cx="100" cy="70" r="80" fill="none" stroke="#bfe6ff" stroke-opacity=".3" stroke-width="1"/>`;
+    } else {
+      deco = `<g fill="#fff" opacity=".7" filter="url(#${blur})"><ellipse cx="40" cy="62" rx="34" ry="12"/><ellipse cx="165" cy="44" rx="30" ry="10"/></g>
+        <g fill="#fff" opacity=".85"><ellipse cx="45" cy="60" rx="24" ry="8"/><ellipse cx="58" cy="54" rx="13" ry="9"/><ellipse cx="160" cy="44" rx="20" ry="7"/><ellipse cx="150" cy="39" rx="11" ry="8"/></g>
+        <circle cx="166" cy="96" r="12" fill="#ffe9a8" opacity=".55"/>`;
+    }
+    return `<defs>
+      <linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sc[0]}"/><stop offset=".55" stop-color="${sc[1]}"/><stop offset="1" stop-color="${sc[2]}"/></linearGradient>
+      <radialGradient id="${glow}" cx=".5" cy=".55" r=".55"><stop offset="0" stop-color="${sc[3]}" stop-opacity=".9"/><stop offset="1" stop-color="${sc[3]}" stop-opacity="0"/></radialGradient>
+      <linearGradient id="${ray}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <radialGradient id="${ped}" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="${sc[3]}"/><stop offset="1" stop-color="${sc[2]}"/></radialGradient>
+      <filter id="${blur}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+      <rect width="200" height="200" fill="url(#${id})"/>
+      <path d="M70 0 L40 200 L80 200 L95 0Z M120 0 L130 200 L160 200 L135 0Z" fill="url(#${ray})" opacity=".55"/>
+      ${deco}<g filter="url(#${blur})">${bokeh}</g>
+      <ellipse cx="100" cy="118" rx="95" ry="80" fill="url(#${glow})"/>
+      <ellipse cx="100" cy="184" rx="82" ry="18" fill="url(#${ped})" opacity=".95"/>
+      <ellipse cx="100" cy="181" rx="70" ry="11" fill="#fff" opacity=".35"/>`;
+  }
+
+  // ---------- 蛋 ----------
+  function eggSVG(sp, crack) {
+    const g = nid('eg');
+    let pat = '';
+    if (sp.pat === 'stars' || sp.cat === 'star') pat = star(84, 100, 7, sp.c3, .8) + star(118, 132, 5, sp.c3, .7) + star(104, 82, 4, sp.c3, .6);
+    else if (sp.cat === 'forest') pat = `<path d="M60 120 q10 -14 20 0 t20 0 t20 0 t20 0" stroke="${sp.c3}" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/>
+      <circle cx="86" cy="96" r="6" fill="${sp.c3}" opacity=".45"/><circle cx="118" cy="146" r="5" fill="${sp.c3}" opacity=".45"/>`;
+    else if (sp.cat === 'mech') pat = `<rect x="58" y="112" width="84" height="12" rx="4" fill="${sp.c3}" opacity=".55"/>
+      <circle cx="72" cy="118" r="2.5" fill="#fff"/><circle cx="128" cy="118" r="2.5" fill="#fff"/><circle cx="100" cy="92" r="7" fill="none" stroke="${sp.c3}" stroke-width="3" opacity=".6"/>`;
+    else pat = `<path d="M80 96 q8 -10 16 0 q8 10 16 0" stroke="${sp.c3}" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/>
+      <path d="M88 140 q8 -10 16 0 q8 10 16 0" stroke="${sp.c3}" stroke-width="5" fill="none" stroke-linecap="round" opacity=".5"/>`;
+    const crackPath = crack ? `<path d="M74 104 l10 8 l8 -9 l9 10 l8 -8 l10 9 l9 -7" stroke="#5b4a3a" stroke-width="2.6" fill="none" stroke-linejoin="round" opacity=".7"/>` : '';
+    return `<defs><radialGradient id="${g}" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="${sp.c1}"/><stop offset="1" stop-color="${sp.c3}" stop-opacity=".55"/></radialGradient>
+      <clipPath id="${g}c"><ellipse cx="100" cy="118" rx="46" ry="58"/></clipPath></defs>
+      <ellipse cx="100" cy="182" rx="44" ry="8" fill="#000" opacity=".16"/>
+      <ellipse cx="100" cy="118" rx="46" ry="58" fill="url(#${g})" stroke="${sp.c3}" stroke-opacity=".35" stroke-width="2"/>
+      <g clip-path="url(#${g}c)">${pat}</g>${crackPath}
+      <ellipse cx="82" cy="88" rx="10" ry="16" fill="#fff" opacity=".55" transform="rotate(-20 82 88)"/>`;
+  }
+
+  // ---------- 耳朵 ----------
+  function ears(sp, cx, top, rx, st) {
+    const { c1, c3 } = sp, k = rx / 50, s = st;
+    const inner = '#ffc9d4';
+    switch (sp.ears) {
+      case 'cat': return `
+        <path d="M${cx - 34 * k} ${top + 16 * k} L${cx - 30 * k} ${top - 22 * k} L${cx - 8 * k} ${top + 4 * k}Z" fill="${c1}" stroke="${c3}" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M${cx + 34 * k} ${top + 16 * k} L${cx + 30 * k} ${top - 22 * k} L${cx + 8 * k} ${top + 4 * k}Z" fill="${c1}" stroke="${c3}" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M${cx - 28 * k} ${top + 10 * k} L${cx - 27 * k} ${top - 10 * k} L${cx - 15 * k} ${top + 4 * k}Z" fill="${inner}"/>
+        <path d="M${cx + 28 * k} ${top + 10 * k} L${cx + 27 * k} ${top - 10 * k} L${cx + 15 * k} ${top + 4 * k}Z" fill="${inner}"/>`;
+      case 'fox': return `
+        <path d="M${cx - 40 * k} ${top + 20 * k} L${cx - 34 * k} ${top - 34 * k} L${cx - 6 * k} ${top + 4 * k}Z" fill="${c1}" stroke="${c3}" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M${cx + 40 * k} ${top + 20 * k} L${cx + 34 * k} ${top - 34 * k} L${cx + 6 * k} ${top + 4 * k}Z" fill="${c1}" stroke="${c3}" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M${cx - 31 * k} ${top + 8 * k} L${cx - 31 * k} ${top - 20 * k} L${cx - 16 * k} ${top + 2 * k}Z" fill="${sp.c2}"/>
+        <path d="M${cx + 31 * k} ${top + 8 * k} L${cx + 31 * k} ${top - 20 * k} L${cx + 16 * k} ${top + 2 * k}Z" fill="${sp.c2}"/>`;
+      case 'bunny': {
+        const h = (s === 'baby' ? 26 : 40) * k;
+        return `
+        <ellipse cx="${cx - 18 * k}" cy="${top - h * 0.55}" rx="${10 * k}" ry="${h}" fill="${c1}" stroke="${c3}" stroke-width="2" transform="rotate(-12 ${cx - 18 * k} ${top})"/>
+        <ellipse cx="${cx + 18 * k}" cy="${top - h * 0.55}" rx="${10 * k}" ry="${h}" fill="${c1}" stroke="${c3}" stroke-width="2" transform="rotate(12 ${cx + 18 * k} ${top})"/>
+        <ellipse cx="${cx - 18 * k}" cy="${top - h * 0.5}" rx="${5 * k}" ry="${h * 0.7}" fill="${inner}" transform="rotate(-12 ${cx - 18 * k} ${top})"/>
+        <ellipse cx="${cx + 18 * k}" cy="${top - h * 0.5}" rx="${5 * k}" ry="${h * 0.7}" fill="${inner}" transform="rotate(12 ${cx + 18 * k} ${top})"/>`;
+      }
+      case 'round': case 'panda': {
+        const ec = sp.ears === 'panda' ? c3 : c1;
+        return `
+        <circle cx="${cx - 32 * k}" cy="${top + 6 * k}" r="${13 * k}" fill="${ec}" stroke="${c3}" stroke-width="2"/>
+        <circle cx="${cx + 32 * k}" cy="${top + 6 * k}" r="${13 * k}" fill="${ec}" stroke="${c3}" stroke-width="2"/>
+        ${sp.ears === 'panda' ? '' : `<circle cx="${cx - 32 * k}" cy="${top + 7 * k}" r="${6.5 * k}" fill="${inner}"/><circle cx="${cx + 32 * k}" cy="${top + 7 * k}" r="${6.5 * k}" fill="${inner}"/>`}`;
+      }
+      case 'mouse': return `
+        <circle cx="${cx - 36 * k}" cy="${top + 2 * k}" r="${20 * k}" fill="${c1}" stroke="${c3}" stroke-width="2"/>
+        <circle cx="${cx + 36 * k}" cy="${top + 2 * k}" r="${20 * k}" fill="${c1}" stroke="${c3}" stroke-width="2"/>
+        <circle cx="${cx - 36 * k}" cy="${top + 3 * k}" r="${11 * k}" fill="${inner}"/><circle cx="${cx + 36 * k}" cy="${top + 3 * k}" r="${11 * k}" fill="${inner}"/>`;
+      case 'floppy': return `
+        <ellipse cx="${cx - 42 * k}" cy="${top + 30 * k}" rx="${12 * k}" ry="${24 * k}" fill="${c3}" opacity=".85" transform="rotate(18 ${cx - 42 * k} ${top + 30 * k})"/>
+        <ellipse cx="${cx + 42 * k}" cy="${top + 30 * k}" rx="${12 * k}" ry="${24 * k}" fill="${c3}" opacity=".85" transform="rotate(-18 ${cx + 42 * k} ${top + 30 * k})"/>`;
+      case 'antler': {
+        if (s === 'baby') return `<circle cx="${cx - 18 * k}" cy="${top + 2}" r="${5 * k}" fill="${c3}"/><circle cx="${cx + 18 * k}" cy="${top + 2}" r="${5 * k}" fill="${c3}"/>`;
+        const a = s === 'child' ? 0.7 : 1;
+        return `<g stroke="${c3}" stroke-width="${5 * k}" stroke-linecap="round" fill="none">
+          <path d="M${cx - 18 * k} ${top + 4} l${-6 * k * a} ${-26 * k * a} m${3 * k * a} ${12 * k * a} l${-12 * k * a} ${-6 * k * a} m${9 * k * a} ${-12 * k * a} l${-6 * k * a} ${-10 * k * a}"/>
+          <path d="M${cx + 18 * k} ${top + 4} l${6 * k * a} ${-26 * k * a} m${-3 * k * a} ${12 * k * a} l${12 * k * a} ${-6 * k * a} m${-9 * k * a} ${-12 * k * a} l${6 * k * a} ${-10 * k * a}"/></g>`;
+      }
+      case 'horn': {
+        const h = (s === 'baby' ? 10 : s === 'child' ? 16 : 24) * k;
+        return `<path d="M${cx - 24 * k} ${top + 8 * k} q${-2 * k} ${-h} ${-10 * k} ${-h - 4}" stroke="${sp.c2}" stroke-width="${8 * k}" stroke-linecap="round" fill="none"/>
+          <path d="M${cx + 24 * k} ${top + 8 * k} q${2 * k} ${-h} ${10 * k} ${-h - 4}" stroke="${sp.c2}" stroke-width="${8 * k}" stroke-linecap="round" fill="none"/>
+          <path d="M${cx - 24 * k} ${top + 8 * k} q${-2 * k} ${-h} ${-10 * k} ${-h - 4}" stroke="${c3}" stroke-width="2" fill="none" opacity=".5"/>
+          <path d="M${cx + 24 * k} ${top + 8 * k} q${2 * k} ${-h} ${10 * k} ${-h - 4}" stroke="${c3}" stroke-width="2" fill="none" opacity=".5"/>`;
+      }
+      case 'fin': return `<path d="M${cx - 6 * k} ${top + 4} q${10 * k} ${-26 * k} ${22 * k} ${-18 * k} q${-6 * k} ${10 * k} ${-4 * k} ${22 * k}Z" fill="${c3}" opacity=".85"/>`;
+      case 'crest': return `<path d="M${cx - 18 * k} ${top + 8} l${6 * k} ${-14 * k} l${6 * k} ${10 * k} l${6 * k} ${-16 * k} l${6 * k} ${16 * k} l${6 * k} ${-12 * k} l${6 * k} ${16 * k}Z" fill="${c3}" opacity=".9"/>`;
+      case 'frog': return `
+        <circle cx="${cx - 26 * k}" cy="${top + 4 * k}" r="${16 * k}" fill="${c1}" stroke="${c3}" stroke-width="2"/>
+        <circle cx="${cx + 26 * k}" cy="${top + 4 * k}" r="${16 * k}" fill="${c1}" stroke="${c3}" stroke-width="2"/>`;
+      case 'sheep': return `
+        <ellipse cx="${cx - 44 * k}" cy="${top + 28 * k}" rx="${14 * k}" ry="${7 * k}" fill="${c3}" transform="rotate(20 ${cx - 44 * k} ${top + 28 * k})"/>
+        <ellipse cx="${cx + 44 * k}" cy="${top + 28 * k}" rx="${14 * k}" ry="${7 * k}" fill="${c3}" transform="rotate(-20 ${cx + 44 * k} ${top + 28 * k})"/>`;
+      default: return '';
+    }
+  }
+
+  // ---------- 尾巴 ----------
+  function tail(sp, cx, cy, rx, ry) {
+    const { c1, c2, c3 } = sp, x = cx + rx * 0.82, y = cy + ry * 0.35;
+    switch (sp.tail) {
+      case 'round': return `<circle cx="${x + 4}" cy="${y}" r="${rx * 0.18}" fill="${c2}" stroke="${c3}" stroke-width="2"/>`;
+      case 'long': return `<path d="M${x - 4} ${y} q${rx * 0.6} ${-ry * 0.1} ${rx * 0.45} ${-ry * 0.8}" stroke="${c3}" stroke-width="${rx * 0.12}" stroke-linecap="round" fill="none"/>`
+        + (sp.extra === 'startip' ? star(x + rx * 0.45, y - ry * 0.85, rx * 0.16, '#ffe27a') : '');
+      case 'bushy': return `<path d="M${x - 12} ${y + 8} C${x + rx * 0.95} ${y + 12} ${x + rx * 0.95} ${y - ry * 1.15} ${x + rx * 0.38} ${y - ry * 1.1} C${x + rx * 0.6} ${y - ry * 0.6} ${x + rx * 0.2} ${y - ry * 0.12} ${x - 12} ${y - 6}Z" fill="${c1}" stroke="${c3}" stroke-width="2"/>
+        <path d="M${x + rx * 0.38} ${y - ry * 1.1} C${x + rx * 0.62} ${y - ry * 1.08} ${x + rx * 0.72} ${y - ry * 0.85} ${x + rx * 0.66} ${y - ry * 0.68} C${x + rx * 0.55} ${y - ry * 0.8} ${x + rx * 0.45} ${y - ry * 0.9} ${x + rx * 0.38} ${y - ry * 1.1}Z" fill="${c2}"/>`;
+      case 'fluke': return `<path d="M${x - 6} ${y} q${rx * 0.4} ${-ry * 0.1} ${rx * 0.5} ${-ry * 0.5} l${rx * 0.2} ${-ry * 0.1} l${-rx * 0.12} ${ry * 0.2} l${rx * 0.05} ${ry * 0.25}Z" fill="${c3}" opacity=".9"/>`;
+      case 'lizard': case 'leaf': return `<path d="M${x - 6} ${y - 6} q${rx * 0.5} ${ry * 0.2} ${rx * 0.7} ${-ry * 0.25} q${-rx * 0.1} ${ry * 0.35} ${-rx * 0.65} ${ry * 0.5}Z" fill="${c1}" stroke="${c3}" stroke-width="2"/>`
+        + (sp.tail === 'leaf' ? `<path d="M${x + rx * 0.62} ${y - ry * 0.26} q${rx * 0.3} ${-ry * 0.25} ${rx * 0.35} ${-ry * 0.05} q${-rx * 0.1} ${ry * 0.25} ${-rx * 0.35} ${ry * 0.05}Z" fill="#3fae5f"/>` : '');
+      case 'fish': return `<path d="M${x - 6} ${y} q${rx * 0.35} 0 ${rx * 0.45} ${-ry * 0.3} q${rx * 0.12} ${ry * 0.3} ${rx * 0.02} ${ry * 0.6} q${-rx * 0.15} ${-ry * 0.05} ${-rx * 0.47} ${-ry * 0.3}Z" fill="${c3}" opacity=".85"/>`;
+      default: return '';
+    }
+  }
+
+  // ---------- 身上的花紋 ----------
+  function pattern(sp, cx, cy, rx, ry) {
+    const { c2, c3 } = sp;
+    switch (sp.pat) {
+      case 'belly': return `<ellipse cx="${cx}" cy="${cy + ry * 0.35}" rx="${rx * 0.55}" ry="${ry * 0.48}" fill="${c2}"/>`;
+      case 'stars': return star(cx - rx * 0.5, cy + ry * 0.45, rx * 0.1, c3, .5) + star(cx + rx * 0.55, cy + ry * 0.3, rx * 0.08, c3, .45) + `<ellipse cx="${cx}" cy="${cy + ry * 0.4}" rx="${rx * 0.5}" ry="${ry * 0.42}" fill="${c2}" opacity=".7"/>`;
+      case 'dots': return `<ellipse cx="${cx}" cy="${cy + ry * 0.38}" rx="${rx * 0.52}" ry="${ry * 0.44}" fill="${c2}"/>
+        <circle cx="${cx - rx * 0.72}" cy="${cy + ry * 0.15}" r="${rx * 0.08}" fill="${c3}" opacity=".45"/><circle cx="${cx + rx * 0.7}" cy="${cy + ry * 0.05}" r="${rx * 0.07}" fill="${c3}" opacity=".45"/>`;
+      case 'spots': return `<ellipse cx="${cx}" cy="${cy + ry * 0.38}" rx="${rx * 0.5}" ry="${ry * 0.42}" fill="${c2}"/>
+        <circle cx="${cx - rx * 0.7}" cy="${cy - ry * 0.05}" r="${rx * 0.11}" fill="${c3}" opacity=".5"/><circle cx="${cx + rx * 0.66}" cy="${cy + ry * 0.2}" r="${rx * 0.09}" fill="${c3}" opacity=".5"/>
+        <circle cx="${cx + rx * 0.45}" cy="${cy - ry * 0.62}" r="${rx * 0.07}" fill="${c3}" opacity=".5"/>`;
+      case 'plates': return `<rect x="${cx - rx * 0.45}" y="${cy + ry * 0.05}" width="${rx * 0.9}" height="${ry * 0.6}" rx="${rx * 0.15}" fill="${c2}" stroke="${c3}" stroke-width="2" opacity=".95"/>
+        <circle cx="${cx - rx * 0.32}" cy="${cy + ry * 0.17}" r="2.4" fill="${c3}"/><circle cx="${cx + rx * 0.32}" cy="${cy + ry * 0.17}" r="2.4" fill="${c3}"/>
+        <circle cx="${cx - rx * 0.32}" cy="${cy + ry * 0.53}" r="2.4" fill="${c3}"/><circle cx="${cx + rx * 0.32}" cy="${cy + ry * 0.53}" r="2.4" fill="${c3}"/>`;
+      case 'panda': return `<ellipse cx="${cx - rx * 0.36}" cy="${cy - ry * 0.12}" rx="${rx * 0.2}" ry="${ry * 0.17}" fill="${c3}" transform="rotate(-20 ${cx - rx * 0.36} ${cy - ry * 0.12})"/>
+        <ellipse cx="${cx + rx * 0.36}" cy="${cy - ry * 0.12}" rx="${rx * 0.2}" ry="${ry * 0.17}" fill="${c3}" transform="rotate(20 ${cx + rx * 0.36} ${cy - ry * 0.12})"/>`;
+      default: return '';
+    }
+  }
+
+  // ---------- 特色配件（依階段增加） ----------
+  function extra(sp, cx, cy, rx, ry, top, st) {
+    const big = st === 'adult' || st === 'ultimate', k = rx / 50;
+    const { c2, c3 } = sp;
+    switch (sp.extra) {
+      case 'moon': return `<path d="M${cx + 2} ${top + ry * 0.22} a${9 * k} ${9 * k} 0 1 0 ${10 * k} ${12 * k} a${7 * k} ${7 * k} 0 1 1 ${-10 * k} ${-12 * k}Z" fill="#ffd84d"/>`;
+      case 'spout': return big ? `<path d="M${cx} ${top - 2} q-6 -16 -16 -18 M${cx} ${top - 2} q0 -18 0 -24 M${cx} ${top - 2} q6 -16 16 -18" stroke="#bfe6ff" stroke-width="4" stroke-linecap="round" fill="none"/>` : '';
+      case 'comet': return big ? star(cx, top + ry * 0.18, 7 * k, '#ffe27a') : '';
+      case 'aurora': return big ? `<path d="M${cx - rx} ${top - 6} q${rx} -24 ${rx * 2} 0" stroke="#7df0c8" stroke-width="5" fill="none" opacity=".7" stroke-linecap="round"/><path d="M${cx - rx * 0.8} ${top - 14} q${rx * 0.8} -18 ${rx * 1.6} 0" stroke="#c8a6ff" stroke-width="4" fill="none" opacity=".6" stroke-linecap="round"/>` : '';
+      case 'sprout': return `<path d="M${cx} ${top + 4} q0 -10 0 -14" stroke="#3f8f3a" stroke-width="3" fill="none"/>
+        <path d="M${cx} ${top - 10} q-14 -8 -18 4 q12 4 18 -4Z" fill="#5cbf4a"/>${big ? `<path d="M${cx} ${top - 10} q14 -8 18 4 q-12 4 -18 -4Z" fill="#7ad263"/>` : ''}`;
+      case 'mushroom': return `<path d="M${cx - 22 * k} ${top + 10 * k} q${22 * k} ${-38 * k} ${44 * k} 0Z" fill="#e8584f"/>
+        <circle cx="${cx - 8 * k}" cy="${top - 2 * k}" r="${4 * k}" fill="#fff"/><circle cx="${cx + 9 * k}" cy="${top + 1 * k}" r="${3 * k}" fill="#fff"/>`;
+      case 'acorn': return big ? `<ellipse cx="${cx - rx * 0.95}" cy="${cy + ry * 0.35}" rx="${8 * k}" ry="${10 * k}" fill="#b8762f"/><path d="M${cx - rx * 0.95 - 9 * k} ${cy + ry * 0.25} q${9 * k} ${-10 * k} ${18 * k} 0Z" fill="#6e4a22"/>` : '';
+      case 'flower': return `<g transform="translate(${cx + rx * 0.45} ${top + ry * 0.15})">${[0, 72, 144, 216, 288].map(a => `<ellipse cx="0" cy="-6" rx="4.5" ry="7" fill="#ff8fb1" transform="rotate(${a})"/>`).join('')}<circle r="4" fill="#ffd84d"/></g>`;
+      case 'dew': return big ? `<path d="M${cx + rx * 0.6} ${top + ry * 0.3} q6 10 0 14 q-6 -4 0 -14Z" fill="#9fdcff" stroke="#5aaee0"/>` : '';
+      case 'gear': return `<g transform="translate(${cx} ${top - 4})"><circle r="${10 * k}" fill="none" stroke="${c3}" stroke-width="${5 * k}" stroke-dasharray="${4 * k} ${3 * k}"/><circle r="${5 * k}" fill="${c3}"/></g>`;
+      case 'bolt': return `<path d="M${cx + 3} ${cy + ry * 0.1} l-10 ${ry * 0.28} h8 l-4 ${ry * 0.26} l12 ${-ry * 0.32} h-8 l4 ${-ry * 0.22}Z" fill="#fff" stroke="${c3}" stroke-width="2" stroke-linejoin="round"/>`;
+      case 'antenna': return `<path d="M${cx} ${top + 4} v-16" stroke="${c3}" stroke-width="3"/><circle cx="${cx}" cy="${top - 14}" r="${5 * k}" fill="#ff6b6b"/>`;
+      case 'radar': return big ? `<path d="M${cx + rx * 0.5} ${top + 6} l8 -12" stroke="${c3}" stroke-width="3"/><path d="M${cx + rx * 0.5} ${top - 18} a14 14 0 0 0 20 14Z" fill="#fff" stroke="${c3}" stroke-width="2"/>` : '';
+      case 'shell': return `<ellipse cx="${cx}" cy="${cy + ry * 0.12}" rx="${rx * 1.2}" ry="${ry * 0.82}" fill="${c3}" stroke="#2a5f4e" stroke-width="2"/>
+        <g stroke="${c2}" stroke-width="3" fill="none" opacity=".75"><path d="M${cx - rx * 1.1} ${cy + ry * 0.1} h${rx * 0.25}"/><path d="M${cx + rx * 1.1} ${cy + ry * 0.1} h${-rx * 0.25}"/>
+        <path d="M${cx - rx * 0.95} ${cy - ry * 0.35} l${rx * 0.2} ${ry * 0.15}"/><path d="M${cx + rx * 0.95} ${cy - ry * 0.35} l${-rx * 0.2} ${ry * 0.15}"/></g>`;
+      case 'jet': return big ? `<path d="M${cx - rx * 0.3} ${cy + ry} q8 22 16 0 M${cx + rx * 0.1} ${cy + ry} q8 26 16 0" fill="#ffb347" stroke="#ff6a3d" stroke-width="2"/>` : '';
+      case 'wool': return `<g fill="#fff" stroke="${c3}" stroke-width="1.5">${[-0.6, -0.2, 0.2, 0.6].map(o => `<circle cx="${cx + rx * o}" cy="${top + 6}" r="${11 * k}"/>`).join('')}</g>`;
+      case 'mane': return '';
+      case 'bamboo': return big ? `<g transform="translate(${cx - rx * 1.05} ${cy - ry * 0.1})"><rect x="-3" y="0" width="6" height="${ry * 1.1}" rx="3" fill="#6cbf4f"/><line x1="-3" y1="${ry * 0.4}" x2="3" y2="${ry * 0.4}" stroke="#3f8f3a" stroke-width="2"/><path d="M3 ${ry * 0.2} q12 -6 16 2 q-10 4 -16 -2Z" fill="#7ad263"/></g>` : '';
+      case 'whiskers': return st === 'baby' ? '' : `<path d="M${cx - rx * 0.3} ${cy + ry * 0.08} q${-rx * 0.6} ${-2} ${-rx * 0.8} ${ry * 0.3} M${cx + rx * 0.3} ${cy + ry * 0.08} q${rx * 0.6} ${-2} ${rx * 0.8} ${ry * 0.3}" stroke="#ffd25e" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+      case 'swirl': return big ? `<path d="M${cx - rx * 0.9} ${top + 8} q-10 -6 -4 -14 q8 -4 10 4 q0 6 -6 6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>` : '';
+      case 'lantern': return big ? `<g transform="translate(${cx + rx * 1.05} ${cy - ry * 0.25})"><line x1="0" y1="-12" x2="0" y2="-2" stroke="#7a4a2a" stroke-width="2"/><ellipse cx="0" cy="8" rx="9" ry="11" fill="#ff5252" stroke="#ffd25e" stroke-width="2"/><rect x="-5" y="17" width="10" height="4" fill="#ffd25e"/></g>` : '';
+      default: return '';
+    }
+  }
+
+  function wings(sp, cx, cy, rx, ry, st) {
+    const s = st === 'ultimate' ? 1.25 : 1;
+    const col = sp.cat === 'mech' ? '#e6eef7' : sp.cat === 'star' ? '#efe6ff' : '#fff';
+    const L = `M${cx - rx * 0.6} ${cy - ry * 0.1} q${-rx * 1.1 * s} ${-ry * 1.0 * s} ${-rx * 1.2 * s} ${ry * 0.1} q${rx * 0.4} ${-ry * 0.05} ${rx * 0.5} ${ry * 0.25} q${rx * 0.2} ${-ry * 0.2} ${rx * 0.7} ${-ry * 0.25}Z`;
+    const R = `M${cx + rx * 0.6} ${cy - ry * 0.1} q${rx * 1.1 * s} ${-ry * 1.0 * s} ${rx * 1.2 * s} ${ry * 0.1} q${-rx * 0.4} ${-ry * 0.05} ${-rx * 0.5} ${ry * 0.25} q${-rx * 0.2} ${-ry * 0.2} ${-rx * 0.7} ${-ry * 0.25}Z`;
+    return `<path d="${L}" fill="${col}" stroke="${sp.c3}" stroke-width="2" opacity=".95"/><path d="${R}" fill="${col}" stroke="${sp.c3}" stroke-width="2" opacity=".95"/>`;
+  }
+
+  // ---------- 寵物本體 ----------
+  const DIM = {
+    baby:     { rx: 40, ry: 36, cy: 134, eye: 1.25 },
+    child:    { rx: 46, ry: 43, cy: 126, eye: 1.1 },
+    adult:    { rx: 50, ry: 52, cy: 118, eye: 1.0 },
+    ultimate: { rx: 52, ry: 54, cy: 116, eye: 1.0 }
+  };
+
+  function creature(sp, st) {
+    const d = DIM[st], cx = 100, cy = d.cy, rx = d.rx, ry = d.ry, top = cy - ry, k = rx / 50;
+    const bodyG = nid('bd');
+    const shade = mix(sp.c1, sp.c3, 0.55), deep = mix(sp.c1, sp.c3, 0.85);
+    const bellyG = nid('bl'), irisG = nid('ir'), soft = nid('sf'), rim = nid('rm');
+    let out = `<defs>
+      <radialGradient id="${bodyG}" cx=".36" cy=".28" r=".9"><stop offset="0" stop-color="${mix(sp.c1, '#ffffff', 0.75)}"/><stop offset=".32" stop-color="${sp.c1}"/><stop offset=".78" stop-color="${shade}"/><stop offset="1" stop-color="${deep}"/></radialGradient>
+      <radialGradient id="${bellyG}" cx=".45" cy=".3" r=".85"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="${sp.c2}"/><stop offset="1" stop-color="${mix(sp.c2, sp.c3, 0.25)}"/></radialGradient>
+      <radialGradient id="${irisG}" cx=".5" cy=".7" r=".7"><stop offset="0" stop-color="${mix(sp.c3, '#ffffff', 0.35)}"/><stop offset=".55" stop-color="${mix(sp.c3, '#1b1530', 0.55)}"/><stop offset="1" stop-color="#16112a"/></radialGradient>
+      <linearGradient id="${rim}" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <filter id="${soft}" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter></defs>`;
+    const groundY = cy + ry + 6;
+    out += `<ellipse cx="${cx}" cy="${groundY}" rx="${rx * 0.95}" ry="9" fill="#2a1d10" opacity=".28" filter="url(#${soft})"/>`;
+
+    if (st === 'ultimate') {
+      const au = nid('au');
+      out += `<defs><radialGradient id="${au}"><stop offset="0" stop-color="#fff6c2" stop-opacity=".95"/><stop offset=".6" stop-color="#ffe27a" stop-opacity=".35"/><stop offset="1" stop-color="#ffe27a" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="${cx}" cy="${cy - 6}" r="${rx * 1.75}" fill="url(#${au})"/>`;
+    }
+    const hasWings = (sp.extra === 'wings' && (st === 'adult' || st === 'ultimate')) || (st === 'ultimate' && sp.cat === 'star' && sp.ears !== 'fin');
+    if (hasWings) out += wings(sp, cx, cy, rx, ry, st);
+    if (sp.extra === 'mane' && st !== 'baby') {
+      const n = 14, R = rx * (st === 'child' ? 1.12 : 1.22);
+      let m = '';
+      for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2; m += `<circle cx="${cx + Math.cos(a) * R * 0.95}" cy="${cy - ry * 0.18 + Math.sin(a) * R * 0.85}" r="${rx * 0.25}" fill="${sp.c3}"/>`; }
+      out += m;
+    }
+    if (st !== 'baby') out += tail(sp, cx, cy, rx, ry);
+    out += ears(sp, cx, top, rx, st);
+    if (sp.extra === 'shell') out += extra(sp, cx, cy, rx, ry, top, st);
+
+    // 腳
+    if (st !== 'baby') out += `<ellipse cx="${cx - rx * 0.42}" cy="${cy + ry * 0.95}" rx="${rx * 0.22}" ry="${ry * 0.13}" fill="${sp.c1}" stroke="${sp.c3}" stroke-width="2"/>
+      <ellipse cx="${cx + rx * 0.42}" cy="${cy + ry * 0.95}" rx="${rx * 0.22}" ry="${ry * 0.13}" fill="${sp.c1}" stroke="${sp.c3}" stroke-width="2"/>`;
+    // 身體
+    out += `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="url(#${bodyG})" stroke="${deep}" stroke-opacity=".35" stroke-width="1.6"/>`;
+    out += pattern(sp, cx, cy, rx, ry).split(`fill="${sp.c2}"`).join(`fill="url(#${bellyG})"`);
+    out += `<ellipse cx="${cx}" cy="${cy}" rx="${rx - 1}" ry="${ry - 1}" fill="url(#${rim})" opacity=".5"/>
+      <ellipse cx="${cx - rx * 0.32}" cy="${cy - ry * 0.55}" rx="${rx * 0.3}" ry="${ry * 0.16}" fill="#fff" opacity=".55" transform="rotate(-24 ${cx - rx * 0.32} ${cy - ry * 0.55})" filter="url(#${soft})"/>`;
+    // 手
+    if (st === 'adult' || st === 'ultimate') out += `<ellipse cx="${cx - rx * 0.86}" cy="${cy + ry * 0.25}" rx="${rx * 0.14}" ry="${ry * 0.2}" fill="${sp.c1}" stroke="${sp.c3}" stroke-width="2" transform="rotate(25 ${cx - rx * 0.86} ${cy + ry * 0.25})"/>
+      <ellipse cx="${cx + rx * 0.86}" cy="${cy + ry * 0.25}" rx="${rx * 0.14}" ry="${ry * 0.2}" fill="${sp.c1}" stroke="${sp.c3}" stroke-width="2" transform="rotate(-25 ${cx + rx * 0.86} ${cy + ry * 0.25})"/>`;
+    // 臉
+    const ey = cy - ry * 0.16, ex = rx * 0.37, er = 8.6 * k * d.eye;
+    const eyeCol = '#1f1830';
+    out += `<ellipse cx="${cx - ex}" cy="${ey}" rx="${er}" ry="${er * 1.2}" fill="url(#${irisG})" stroke="#16112a" stroke-width="1.2"/><ellipse cx="${cx + ex}" cy="${ey}" rx="${er}" ry="${er * 1.2}" fill="url(#${irisG})" stroke="#16112a" stroke-width="1.2"/>
+      <ellipse cx="${cx - ex + er * 0.3}" cy="${ey - er * 0.45}" rx="${er * 0.42}" ry="${er * 0.36}" fill="#fff"/><ellipse cx="${cx + ex + er * 0.3}" cy="${ey - er * 0.45}" rx="${er * 0.42}" ry="${er * 0.36}" fill="#fff"/>
+      <circle cx="${cx - ex - er * 0.35}" cy="${ey + er * 0.45}" r="${er * 0.18}" fill="#fff" opacity=".85"/><circle cx="${cx + ex - er * 0.35}" cy="${ey + er * 0.45}" r="${er * 0.18}" fill="#fff" opacity=".85"/>
+      <path d="M${cx - ex - er * 0.8} ${ey + er * 0.55} a${er} ${er * 1.2} 0 0 0 ${er * 1.6} 0" stroke="${mix(sp.c3, '#ffffff', 0.4)}" stroke-width="1.4" fill="none" opacity=".6"/>
+      <path d="M${cx + ex - er * 0.8} ${ey + er * 0.55} a${er} ${er * 1.2} 0 0 0 ${er * 1.6} 0" stroke="${mix(sp.c3, '#ffffff', 0.4)}" stroke-width="1.4" fill="none" opacity=".6"/>
+      <ellipse cx="${cx - rx * 0.62}" cy="${ey + er * 1.65}" rx="${rx * 0.15}" ry="${rx * 0.08}" fill="#ff7f9f" opacity=".45" filter="url(#${soft})"/><ellipse cx="${cx + rx * 0.62}" cy="${ey + er * 1.65}" rx="${rx * 0.15}" ry="${rx * 0.08}" fill="#ff7f9f" opacity=".45" filter="url(#${soft})"/>
+      <ellipse cx="${cx}" cy="${ey + er * 1.0}" rx="${2.6 * k}" ry="${1.8 * k}" fill="${mix(sp.c3, '#2a1a1a', 0.5)}"/>
+      <path d="M${cx - 5.5 * k} ${ey + er * 1.35} q${2.75 * k} ${3.6 * k} ${5.5 * k} 0 q${2.75 * k} ${3.6 * k} ${5.5 * k} 0" stroke="${eyeCol}" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+    if (sp.extra !== 'shell') out += extra(sp, cx, cy, rx, ry, top, st);
+
+    if (st === 'baby') {
+      // 蛋殼下半部
+      out += `<path d="M${cx - rx * 1.08} ${cy + ry * 0.52} l${rx * 0.27} ${-ry * 0.25} l${rx * 0.27} ${ry * 0.22} l${rx * 0.27} ${-ry * 0.25} l${rx * 0.27} ${ry * 0.22} l${rx * 0.27} ${-ry * 0.25} l${rx * 0.27} ${ry * 0.22} l${rx * 0.27} ${-ry * 0.22}
+        q${0} ${ry * 0.75} ${-rx * 1.08} ${ry * 0.78} q${-rx * 1.08} ${-ry * 0.03} ${-rx * 1.08} ${-ry * 0.75}Z" fill="#fffdf7" stroke="${sp.c3}" stroke-opacity=".4" stroke-width="2"/>`;
+    }
+    if (st === 'ultimate') {
+      // 皇冠＋星光
+      const ty = top - (sp.ears === 'bunny' ? 34 : sp.ears === 'antler' || sp.ears === 'fox' ? 30 : 14);
+      out += `<path d="M${cx - 16} ${ty + 12} l-3 -16 l10 8 l9 -12 l9 12 l10 -8 l-3 16Z" fill="#ffd84d" stroke="#d99a00" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="${cx}" cy="${ty + 5}" r="2.6" fill="#ff5b8a"/>`;
+      out += sparkle(36, 60, 7, '#fff') + sparkle(166, 48, 9, '#fff') + sparkle(160, 150, 6, '#fff7c2') + sparkle(40, 150, 5, '#fff7c2');
+    }
+    if (st === 'adult') out += sparkle(160, 56, 5, '#fff');
+    return out.split(`fill="${sp.c1}"`).join(`fill="url(#${bodyG})"`).split(`stroke="${sp.c3}" stroke-width="2"`).join(`stroke="${deep}" stroke-opacity=".4" stroke-width="1.6"`);
+  }
+
+  /**
+   * 產生寵物 SVG
+   * @param {number} speciesId
+   * @param {string} stageKey egg|baby|child|adult|ultimate
+   * @param {object} o { bg:boolean, crack:boolean, mystery:boolean, gray:boolean }
+   */
+  function pet(speciesId, stageKey = 'egg', o = {}) {
+    const sp = species(speciesId);
+    const bg = o.bg ? bgLayer(sp, nid('bg')) : '';
+    let body;
+    if (o.mystery) body = mysteryEgg();
+    else if (stageKey === 'egg') body = eggSVG(sp, o.crack);
+    else body = creature(sp, stageKey);
+    const filter = o.gray ? ' style="filter:grayscale(1) brightness(1.15) opacity(.55)"' : '';
+    return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="pet-svg"${filter}>${bg}${body}</svg>`;
+  }
+
+  function mysteryEgg() {
+    const g = nid('me');
+    return `<defs><radialGradient id="${g}" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f4efe6"/><stop offset="1" stop-color="#d9cdb8"/></radialGradient></defs>
+      <ellipse cx="100" cy="182" rx="44" ry="8" fill="#000" opacity=".14"/>
+      <ellipse cx="100" cy="118" rx="46" ry="58" fill="url(#${g})" stroke="#cdbb9a" stroke-width="2"/>
+      <text x="100" y="138" text-anchor="middle" font-size="58" font-weight="800" fill="#c9a96a" font-family="system-ui,sans-serif">?</text>
+      <ellipse cx="82" cy="88" rx="10" ry="16" fill="#fff" opacity=".6" transform="rotate(-20 82 88)"/>`;
+  }
+
+  function mysterySVG(bg = true) {
+    const b = bg ? `<defs><linearGradient id="${nid('mb')}x" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f1ff"/><stop offset="1" stop-color="#e4dccd"/></linearGradient></defs>` : '';
+    const id = nid('mbg');
+    const bgRect = bg ? `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f3ea"/><stop offset="1" stop-color="#e6dccb"/></linearGradient></defs><rect width="200" height="200" fill="url(#${id})"/>` : '';
+    return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="pet-svg">${bgRect}${mysteryEgg()}</svg>`;
+  }
+
+  // ---------- 魚 ----------
+  const FISH = [
+    // 1 星
+    { id: 'f1', name: '小圓仔', tier: 1, c1: '#ffb86b', c2: '#ffe2bf' },
+    { id: 'f2', name: '泡泡丁', tier: 1, c1: '#7cc7ff', c2: '#d6eeff' },
+    { id: 'f3', name: '米粒魚', tier: 1, c1: '#f5e3a8', c2: '#fff6d8' },
+    { id: 'f4', name: '青蘋果', tier: 1, c1: '#9be07a', c2: '#e4f9d6' },
+    { id: 'f5', name: '紅豆仔', tier: 1, c1: '#ff8a8a', c2: '#ffd8d8' },
+    { id: 'f6', name: '灰小鰭', tier: 1, c1: '#b9c3cf', c2: '#eef2f6' },
+    { id: 'f7', name: '橘子瓣', tier: 1, c1: '#ff9f43', c2: '#ffe0b8' },
+    { id: 'f8', name: '小藍點', tier: 1, c1: '#5aa9e6', c2: '#cfe7fa' },
+    // 2 星
+    { id: 'f9',  name: '彩虹條', tier: 2, c1: '#ff7eb6', c2: '#7ad3ff', stripe: '#ffe27a' },
+    { id: 'f10', name: '薄荷斑', tier: 2, c1: '#5fd4b4', c2: '#e2fff6', stripe: '#2c9a80' },
+    { id: 'f11', name: '葡萄泡', tier: 2, c1: '#a27cf0', c2: '#ece2ff', stripe: '#6a46c8' },
+    { id: 'f12', name: '珊瑚扇', tier: 2, c1: '#ff7a5c', c2: '#ffe3d9', stripe: '#fff' },
+    { id: 'f13', name: '雲紋魚', tier: 2, c1: '#8fb7ff', c2: '#ffffff', stripe: '#ffffff' },
+    { id: 'f14', name: '櫻花鰭', tier: 2, c1: '#ffb3c9', c2: '#fff0f5', stripe: '#ff6f9c' },
+    // 3 星
+    { id: 'f15', name: '月光鯛', tier: 3, c1: '#e9eeff', c2: '#ffffff', stripe: '#b8c4ff', glow: '#cfd8ff' },
+    { id: 'f16', name: '金龍尾', tier: 3, c1: '#ffd24d', c2: '#fff6cc', stripe: '#e09a00', glow: '#ffe27a' },
+    { id: 'f17', name: '星河鰻', tier: 3, c1: '#5b4fd6', c2: '#b9b0ff', stripe: '#ffe27a', glow: '#a99cff' },
+    { id: 'f18', name: '翡翠王', tier: 3, c1: '#2fcf8f', c2: '#c9ffe7', stripe: '#ffffff', glow: '#7dffc7' }
+  ];
+  const FISH_POINTS = { 1: 1, 2: 3, 3: 8 };
+
+  function fish(fid, o = {}) {
+    const f = FISH.find(x => x.id === fid) || FISH[0];
+    const g = nid('fs');
+    let stripes = '';
+    if (f.tier >= 2) stripes = `<path d="M92 72 q6 28 0 56 M112 70 q6 30 0 60" stroke="${f.stripe}" stroke-width="7" fill="none" opacity=".8" stroke-linecap="round"/>`;
+    const glow = f.tier === 3 ? `<ellipse cx="100" cy="100" rx="88" ry="56" fill="${f.glow}" opacity=".35"/>` + sparkle(150, 52, 7, '#fff') + sparkle(48, 140, 5, '#fff') : '';
+    return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="fish-svg">
+      <defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${f.c1}"/><stop offset="1" stop-color="${f.c2}"/></linearGradient></defs>
+      ${glow}
+      <path d="M40 100 L10 72 Q16 100 10 128Z" fill="${f.c1}" stroke="#00000022" stroke-width="2"/>
+      <path d="M90 62 q18 -26 44 -6 q-20 2 -26 14Z" fill="${f.c1}" opacity=".9"/>
+      <ellipse cx="100" cy="100" rx="64" ry="40" fill="url(#${g})" stroke="#00000022" stroke-width="2"/>
+      ${stripes}
+      <path d="M96 118 q14 16 28 4" fill="${f.c1}" opacity=".8"/>
+      <circle cx="138" cy="92" r="9" fill="#fff"/><circle cx="140" cy="92" r="5.5" fill="#2b2340"/><circle cx="142" cy="89.5" r="2" fill="#fff"/>
+      <path d="M156 108 q5 3 8 -1" stroke="#2b2340" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <ellipse cx="148" cy="104" rx="5" ry="3" fill="#ff8fa8" opacity=".55"/>
+    </svg>`;
+  }
+
+  return { CATEGORIES, SPECIES, STAGES, FISH, FISH_POINTS, species, pet, mysterySVG, fish, star, sparkle };
+})();
+
+/* ===== 資料、工具、共用 UI ===== */
+const STORE_KEY = 'banchong-island-v1';
+const DEFAULT_THRESHOLDS = [5, 13, 23, 36, 51, 69, 90, 114, 140, 168]; // 前 9 個：升到 Lv2~Lv10；第 10 個：滿級畢業
+const STAGE_NAME = { egg: '蛋期', baby: '嬰兒期', child: '幼年期', adult: '成熟期', ultimate: '究極期' };
+const STAGE_ORDER = ['egg', 'baby', 'child', 'adult', 'ultimate'];
+const stageOfLevel = (lv) => lv >= 9 ? 'ultimate' : lv >= 7 ? 'adult' : lv >= 5 ? 'child' : lv >= 3 ? 'baby' : 'egg';
+
+const DEFAULT_ITEMS = [
+  ['add', '📝', '準時完成作業', 3], ['add', '✅', '作業訂正完整', 2], ['add', '📘', '專心完成學習時段', 3], ['add', '🌱', '主動複習 / 預習', 4],
+  ['add', '📈', '小測進步', 5], ['add', '🤝', '遵守班級約定', 3], ['add', '💚', '主動幫助同學', 4], ['add', '⭐', '擔任小幫手完成任務', 5],
+  ['minus', '📝', '作業未完成', -3], ['minus', '⏳', '作業多次拖延', -2], ['minus', '📘', '學習時段分心', -2], ['minus', '🤫', '干擾他人學習', -3],
+  ['minus', '📌', '未遵守班級規則', -2], ['minus', '🙅', '不尊重同學或老師', -4]
+];
+const DEFAULT_PRODUCTS = [
+  ['🖼️', '酷酷卡框', 30, '讓寵物卡片換上 24 小時限定卡框。', 'frame'],
+  ['🌟', '今日小明星', 30, '獲得一個今日限定稱號。', 'title'],
+  ['🎴', '幸運貼紙卡', 35, '抽一張今日幸運貼紙。', 'sticker'],
+  ['💺', '座位優先選擇卡', 18, '可在一次活動中優先選擇座位。', 'manual'],
+  ['🚶', '優先排隊卡', 20, '可在一次排隊或活動中優先排隊。', 'manual'],
+  ['🙋', '小幫手體驗卡', 25, '可擔任一次老師小幫手。', 'manual'],
+  ['👑', '成為小組長兌換券', 120, '兌換後可指定成為一個小組的小組長。', 'leader'],
+  ['🎲', '今日小遊戲選擇卡', 35, '可從老師預設的小遊戲中選一個。', 'manual'],
+  ['📖', '5 分鐘自由閱讀卡', 40, '可獲得 5 分鐘自由閱讀時間。', 'manual'],
+  ['👫', '好朋友同組卡', 50, '可在一次活動中和好朋友同組，老師保留最終調整權。', 'manual'],
+  ['✏️', '作業優先批改卡', 60, '可讓老師優先批改一次作業。', 'manual'],
+  ['🏆', '本週寵物明星展示', 180, '在班級看板展示為本週寵物明星 7 天。', 'spotlight']
+];
+const REWARD_TYPES = { manual: '老師執行', frame: '卡框', title: '今日稱號', sticker: '幸運貼紙', leader: '小組長', spotlight: '本週明星' };
+const FRAMES = [{ k: 'gold', n: '金光閃閃' }, { k: 'rainbow', n: '彩虹漸層' }, { k: 'mist', n: '星霧藍光' }, { k: 'sakura', n: '櫻花粉嫩' }];
+const DAILY_TITLES = ['專注王', '熱心小天使', '進步之星', '作業達人', '整潔小幫手', '閱讀小博士', '笑容大使', '勇氣小勇士'];
+const STICKERS = [['🌈', '彩虹'], ['🍀', '幸運草'], ['🦄', '獨角獸'], ['🍓', '草莓'], ['🚀', '火箭'], ['🌻', '向日葵'], ['🐳', '小鯨魚'], ['🎈', '氣球'], ['🍩', '甜甜圈'], ['⭐', '星星'], ['🎵', '音符'], ['🧁', '杯子蛋糕'], ['🐣', '小雞'], ['🍉', '西瓜'], ['🌙', '月亮'], ['🎀', '蝴蝶結']];
+const ICON_CHOICES = ['📝', '✅', '📘', '🌱', '📈', '🤝', '💚', '⭐', '🏅', '🎯', '🧹', '🙋', '📚', '🎨', '🏃', '🎵', '💡', '👏', '⏳', '🤫', '📌', '🙅', '⚠️', '😴', '📵', '🗣️', '🍎', '🧠'];
+const PRODUCT_ICONS = ['🎁', '🖼️', '🌟', '🎴', '💺', '🚶', '🙋', '👑', '🎲', '📖', '👫', '✏️', '🏆', '🍬', '🧸', '🎮', '🎧', '🪁', '🖍️', '⏰', '🍪', '🎟️'];
+
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const $ = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+const sign = (n) => (n > 0 ? '+' : '') + n;
+const pad2 = (n) => String(n).padStart(2, '0');
+const dayKey = (t) => { const d = new Date(t); return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`; };
+const fmtTime = (t) => { const d = new Date(t); return `${d.getMonth() + 1}/${d.getDate()} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`; };
+const startOfDay = (t = Date.now()) => { const d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); };
+const endOfDay = (t = Date.now()) => startOfDay(t) + 86400000 - 1;
+const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+/* ---------- 狀態 ---------- */
+function newClass(name) {
+  return {
+    id: uid(), name, createdAt: Date.now(),
+    items: DEFAULT_ITEMS.map(([type, icon, title, score]) => ({ id: uid(), type, icon, title, score })),
+    products: DEFAULT_PRODUCTS.map(([icon, name, cost, desc, type]) => ({ id: uid(), icon, name, cost, desc, type, stock: null })),
+    groups: [], students: [], records: [], redemptions: [], rollcalled: []
+  };
+}
+function newStudent(name, order) {
+  return { id: uid(), name, order, groupId: null, species: null, petName: '', points: 0, exp: 0, total: 0, medals: 0, archived: false, cycle: 1,
+    collection: [], stickers: [], fish: {}, frame: null, title: null, spotUntil: 0, createdAt: Date.now() };
+}
+function defaultState() {
+  const c = newClass('我的第一個班級');
+  return { v: 1, settings: { thresholds: DEFAULT_THRESHOLDS.slice(), sound: true, volume: 0.75, pin: null }, prefs: { mini: false, groupView: false, sort: 'default', collapsed: false }, currentClassId: c.id, classes: [c] };
+}
+let S;
+function load() {
+  try { S = JSON.parse(localStorage.getItem(STORE_KEY)); } catch (e) { S = null; }
+  if (!S || !Array.isArray(S.classes) || !S.classes.length) S = defaultState();
+  S.settings = Object.assign(defaultState().settings, S.settings || {});
+  S.prefs = Object.assign(defaultState().prefs, S.prefs || {});
+  if (!S.classes.find(c => c.id === S.currentClassId)) S.currentClassId = S.classes[0].id;
+}
+let saveWarned = false;
+function save() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); }
+  catch (e) { if (!saveWarned) { saveWarned = true; alertBox('資料存不進瀏覽器（空間可能滿了）。請先到「班級設定 → 資料備份」匯出備份。'); } }
+}
+const cls = () => S.classes.find(c => c.id === S.currentClassId);
+const getS = (id) => cls().students.find(s => s.id === id);
+const groupOf = (st) => cls().groups.find(g => g.id === st.groupId);
+const isLeader = (st) => cls().groups.some(g => g.leaderId === st.id);
+
+/* ---------- 等級 ---------- */
+function progress(st) {
+  const t = S.settings.thresholds;
+  if (st.archived) return { level: 10, stage: 'ultimate', pct: 100, cur: t[9], need: t[9], archived: true };
+  const exp = Math.max(0, st.exp);
+  let level = 1;
+  for (let i = 0; i < 9; i++) if (exp >= t[i]) level = i + 2;
+  const prev = level === 1 ? 0 : t[level - 2];
+  const next = level === 10 ? t[9] : t[level - 1];
+  const pct = Math.max(0, Math.min(100, Math.round((exp - prev) / Math.max(1, next - prev) * 100)));
+  return { level, stage: stageOfLevel(level), pct, cur: exp, need: next, archived: false };
+}
+function petArt(st, opts = {}) {
+  if (!st.species) return ART.mysterySVG(true);
+  const p = progress(st);
+  return ART.pet(st.species, p.stage, { bg: true, crack: p.level === 2, ...opts });
+}
+function addCollection(st) {
+  if (!st.species) return;
+  const k = `${st.species}:${progress(st).stage}`;
+  if (!st.collection.includes(k)) st.collection.push(k);
+}
+
+/* ---------- 加扣分核心 ---------- */
+const undoStack = [];
+function snapshot(ids) { return ids.map(id => JSON.parse(JSON.stringify(getS(id)))).filter(Boolean); }
+function pushUndo(label, ids, batch, extra = {}) {
+  undoStack.push({ label, batch, snaps: snapshot(ids), classId: cls().id, ...extra });
+  if (undoStack.length > 20) undoStack.shift();
+}
+function doUndo() {
+  const u = undoStack.pop();
+  if (!u) return;
+  const c = S.classes.find(x => x.id === u.classId);
+  if (!c) return;
+  u.snaps.forEach(sn => { const i = c.students.findIndex(s => s.id === sn.id); if (i >= 0) c.students[i] = sn; });
+  c.records.forEach(r => { if (r.batch === u.batch) r.revoked = true; });
+  if (u.groupsSnap) c.groups = u.groupsSnap;
+  save(); render();
+  toast(`已復原：${u.label}`, '', 'pri');
+}
+
+// 改變單一學生分數，回傳事件
+function changeScore(st, delta, { silent = false } = {}) {
+  const t = S.settings.thresholds, before = progress(st), events = [];
+  st.points += delta;
+  if (delta > 0) st.total += delta;
+  if (!st.archived) {
+    st.exp = Math.max(0, st.exp + delta);
+    if (!st.species && st.exp >= t[9]) st.exp = t[9] - 1; // 未領養不會畢業
+  }
+  const after = progress(st);
+  if (st.species && !st.archived) {
+    if (st.exp >= t[9]) {
+      st.archived = true; st.medals += 1;
+      const k = `${st.species}:ultimate`; if (!st.collection.includes(k)) st.collection.push(k);
+      if (!silent) events.push({ type: 'grad', sid: st.id });
+    } else {
+      addCollection(st);
+      if (!silent && STAGE_ORDER.indexOf(after.stage) > STAGE_ORDER.indexOf(before.stage)) events.push({ type: 'evolve', sid: st.id, stage: after.stage });
+      if (!silent && after.level > before.level) events.push({ type: 'level', sid: st.id, level: after.level });
+    }
+  }
+  return events;
+}
+
+function applyScore(ids, delta, reason, icon = '') {
+  delta = Math.trunc(Number(delta));
+  if (!delta || !ids.length) return;
+  const c = cls(), batch = uid(), now = Date.now();
+  const names = ids.map(id => getS(id)?.name).filter(Boolean);
+  pushUndo(`${names.length > 1 ? names.length + ' 人' : names[0]} ${sign(delta)}`, ids, batch);
+  const events = [];
+  ids.forEach(id => {
+    const st = getS(id); if (!st) return;
+    const ev = changeScore(st, delta);
+    c.records.push({ id: uid(), ts: now, sid: id, kind: 'score', delta, reason, icon, batch });
+    ev.forEach(e => {
+      if (e.type === 'evolve') c.records.push({ id: uid(), ts: now, sid: id, kind: 'event', delta: 0, reason: `寵物成長到${STAGE_NAME[e.stage]}`, icon: '✨', batch });
+      if (e.type === 'grad') c.records.push({ id: uid(), ts: now, sid: id, kind: 'event', delta: 0, reason: '寵物滿級畢業，獲得榮譽徽章', icon: '🏅', batch });
+    });
+    events.push(...ev);
+  });
+  save(); render();
+  animateCards(ids, delta);
+  toast(`${names.length > 1 ? `${names.length} 位學生` : esc(names[0])}　${esc(reason)}`, sign(delta), delta > 0 ? 'add' : 'minus');
+  if (events.some(e => e.type === 'evolve' || e.type === 'grad')) SFX.level(); else delta > 0 ? SFX.add() : SFX.minus();
+  runEvents(events);
+}
+
+function animateCards(ids, delta) {
+  ids.forEach(id => {
+    const el = $(`.pcard[data-id="${id}"]`); if (!el) return;
+    el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
+    const f = document.createElement('div'); f.className = 'float';
+    f.style.color = delta > 0 ? 'var(--add)' : 'var(--minus)'; f.textContent = sign(delta);
+    el.appendChild(f); setTimeout(() => f.remove(), 1200);
+  });
+}
+
+/* ---------- 音效 ---------- */
+let actx = null;
+function beep(notes, type = 'sine') {
+  if (!S.settings.sound) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    const t0 = actx.currentTime + 0.01, vol = Math.max(0.0002, 0.22 * S.settings.volume);
+    notes.forEach(([f, d, delay = 0]) => {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = type; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t0 + delay);
+      g.gain.exponentialRampToValueAtTime(vol, t0 + delay + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + delay + d);
+      o.connect(g).connect(actx.destination); o.start(t0 + delay); o.stop(t0 + delay + d + 0.05);
+    });
+  } catch (e) { /* 沒有音效就算了 */ }
+}
+const SFX = {
+  add: () => beep([[660, .12], [988, .2, .08]]),
+  minus: () => beep([[392, .16], [294, .24, .1]], 'triangle'),
+  level: () => beep([[523, .14], [659, .14, .11], [784, .14, .22], [1047, .4, .33]]),
+  tick: () => beep([[1250, .035]], 'square'),
+  win: () => beep([[784, .12], [988, .12, .1], [1175, .12, .2], [1568, .45, .3]]),
+  splash: () => beep([[300, .08], [600, .14, .05]], 'triangle'),
+  scare: () => beep([[200, .2]], 'sawtooth')
+};
+
+/* ---------- Toast ---------- */
+function toast(html, right = '', kind = '') {
+  let box = $('.toasts'); if (!box) { box = document.createElement('div'); box.className = 'toasts'; document.body.appendChild(box); }
+  const t = document.createElement('div'); t.className = 'toast ' + kind;
+  t.innerHTML = `<span>${html}</span>${right ? `<b>${esc(right)}</b>` : ''}`;
+  box.appendChild(t); setTimeout(() => { t.style.opacity = 0; t.style.transition = 'opacity .3s'; }, 2300); setTimeout(() => t.remove(), 2700);
+}
+
+/* ---------- 彈窗 ---------- */
+const modalStack = [];
+function openModal({ title = '', body = '', foot = '', cls: mcls = '', raw = false, onClose = null, closeOnBackdrop = true } = {}) {
+  const ov = document.createElement('div'); ov.className = 'overlay';
+  ov.innerHTML = `<div class="modal ${mcls}">${raw ? body : `<div class="mhead"><h2>${title}</h2><button class="x" data-close>✕</button></div><div class="mbody">${body}</div>${foot ? `<div class="mfoot">${foot}</div>` : ''}`}</div>`;
+  const m = { el: ov, box: ov.firstElementChild, closed: false, onClose };
+  m.close = () => { if (m.closed) return; m.closed = true; ov.remove(); const i = modalStack.indexOf(m); if (i >= 0) modalStack.splice(i, 1); m.onClose && m.onClose(); };
+  m.body = () => $('.mbody', ov); m.foot = () => $('.mfoot', ov);
+  ov.addEventListener('mousedown', e => { if (e.target === ov && closeOnBackdrop) m.close(); });
+  ov.addEventListener('click', e => { if (e.target.closest('[data-close]')) m.close(); });
+  document.body.appendChild(ov); modalStack.push(m);
+  const first = $('input[autofocus],textarea[autofocus]', ov); if (first) setTimeout(() => first.focus(), 30);
+  return m;
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && modalStack.length && !$('.lock')) { const m = modalStack[modalStack.length - 1]; if (!m.noEsc) m.close(); }
+});
+function alertBox(msg, title = '提示') {
+  return new Promise(res => { const m = openModal({ title, cls: 'sm', body: `<p style="line-height:1.7;margin:0">${msg}</p>`, foot: `<button class="btn pri" data-close>知道了</button>`, onClose: res }); });
+}
+function confirmBox(msg, { title = '請確認', ok = '確認', danger = false } = {}) {
+  return new Promise(res => {
+    let v = false;
+    const m = openModal({ title, cls: 'sm', body: `<p style="line-height:1.7;margin:0">${msg}</p>`, foot: `<button class="btn" data-close>取消</button><button class="btn ${danger ? 'danger' : 'pri'}" data-ok>${ok}</button>`, onClose: () => res(v) });
+    $('[data-ok]', m.el).onclick = () => { v = true; m.close(); };
+  });
+}
+function promptBox(title, label, value = '', { max = 40, placeholder = '' } = {}) {
+  return new Promise(res => {
+    let v = null;
+    const m = openModal({ title, cls: 'sm', body: `<div class="field"><label>${label}</label><input class="input" autofocus maxlength="${max}" value="${esc(value)}" placeholder="${esc(placeholder)}"></div>`,
+      foot: `<button class="btn" data-close>取消</button><button class="btn pri" data-ok>確定</button>`, onClose: () => res(v) });
+    const inp = $('input', m.el);
+    const ok = () => { v = inp.value.trim(); m.close(); };
+    $('[data-ok]', m.el).onclick = ok; inp.onkeydown = e => { if (e.key === 'Enter') ok(); };
+  });
+}
+
+/* ---------- 慶祝效果 ---------- */
+function confetti(n = 70) {
+  const box = document.createElement('div'); box.className = 'confetti';
+  const cols = ['#ff7eb6', '#ffd24d', '#7ad3ff', '#7fd1a8', '#a27cf0', '#ff9f43'];
+  for (let i = 0; i < n; i++) {
+    const p = document.createElement('i');
+    p.style.left = Math.random() * 100 + 'vw'; p.style.background = cols[i % cols.length];
+    p.style.animationDuration = (1.8 + Math.random() * 1.8) + 's'; p.style.animationDelay = (Math.random() * .5) + 's';
+    p.style.transform = `rotate(${Math.random() * 360}deg)`; box.appendChild(p);
+  }
+  document.body.appendChild(box); setTimeout(() => box.remove(), 4200);
+}
+
+// 依序播放升階/畢業事件
+function runEvents(events) {
+  const evo = events.filter(e => e.type === 'evolve');
+  const grads = events.filter(e => e.type === 'grad');
+  const queue = [];
+  if (evo.length) queue.push(() => showEvolution(evo));
+  grads.forEach(g => queue.push(() => showGraduation(g.sid)));
+  const next = () => { const f = queue.shift(); if (f) f(next); };
+  next();
+}
+function showEvolution(evo, done) {
+  confetti();
+  const one = evo.length === 1, st = getS(evo[0].sid);
+  const body = one
+    ? `<div class="celebrate"><div class="eyebrow">PET EVOLUTION</div><div class="big">${petArt(st)}</div><h1>寵物成長了！</h1>
+        <p class="muted">${esc(st.name)} 的夥伴「${esc(st.petName)}」進入<b>${STAGE_NAME[evo[0].stage]}</b></p></div>`
+    : `<div class="celebrate"><div class="eyebrow">PET EVOLUTION</div><h1>${evo.length} 位學生的寵物完成升階！</h1>
+        <div class="adoptgrid" style="margin-top:14px">${evo.map(e => { const s = getS(e.sid); return `<div class="acard">${petArt(s)}<div>${esc(s.name)}<small>${STAGE_NAME[e.stage]}</small></div></div>`; }).join('')}</div></div>`;
+  openModal({ cls: one ? 'sm' : '', raw: true, body: `<div class="mbody">${body}</div><div class="mfoot" style="justify-content:center"><button class="btn pri lg" data-close>太棒了！</button></div>`, onClose: done });
+}
+function showGraduation(sid, done) {
+  const st = getS(sid); if (!st) { done && done(); return; }
+  confetti(120); SFX.win();
+  const m = openModal({ cls: 'sm', raw: true, onClose: done, body: `<div class="mbody"><div class="celebrate"><div class="eyebrow">MAX GRADUATION · 滿級畢業</div>
+    <div class="big">${petArt(st)}</div><h1>「${esc(st.petName)}」滿級畢業！</h1>
+    <p class="muted">${esc(st.name)} 獲得第 ${st.medals} 枚榮譽徽章，寵物已收進圖鑑。<br>可以選下一隻寵物繼續陪伴。</p></div></div>
+    <div class="mfoot" style="justify-content:center"><button class="btn" data-close>稍後再選</button><button class="btn pri" data-next>選擇下一隻寵物</button></div>` });
+  $('[data-next]', m.el).onclick = () => { m.onClose = null; m.close(); openAdopt(st.id, 'next', done); };
+}
+
+/* ===== 版面、看板、加分、領養、分組、班級、點名 ===== */
+const ui = { view: 'dashboard', batch: false, sel: new Set(), search: '', shopTab: 'products', shopManage: false, shopSel: new Set(),
+  hist: { range: 'today', from: '', to: '', q: '', kw: '', kind: 'all' }, lb: { range: 'all', from: '', to: '' }, enc: { cat: 'all', stage: 'egg' } };
+
+const NAV = [
+  ['dashboard', '🏠', '看板'], ['leaderboard', '🏆', '光榮榜'], ['shop', '🎁', '福利社'],
+  ['encyclopedia', '📔', '寵物圖鑑'], ['history', '📊', '成長記錄'], ['manual', '📘', '使用手冊']
+];
+const LOGO = `<svg viewBox="0 0 64 64"><defs><linearGradient id="lg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe8ff"/><stop offset="1" stop-color="#5fb7d9"/></linearGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#lg1)"/><ellipse cx="32" cy="44" rx="22" ry="9" fill="#f3dfae"/><ellipse cx="32" cy="41" rx="17" ry="7" fill="#7fc99a"/>
+  <path d="M30 40 q-2 -16 6 -22" stroke="#8a5a2b" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M36 18 q-12 -2 -16 6 q10 0 16 -6Z M36 18 q10 -6 16 2 q-10 2 -16 -2Z" fill="#3f9a63"/>
+  <circle cx="42" cy="36" r="5" fill="#fff"/><circle cx="40.5" cy="35.5" r="1" fill="#333"/><circle cx="43.5" cy="35.5" r="1" fill="#333"/></svg>`;
+
+function render() {
+  const app = $('#app');
+  app.classList.toggle('collapsed', !!S.prefs.collapsed);
+  renderSide();
+  const v = $('#view');
+  const fn = { dashboard: viewDashboard, leaderboard: viewLeaderboard, shop: viewShop, encyclopedia: viewEncyclopedia, history: viewHistory, manual: viewManual }[ui.view] || viewDashboard;
+  v.innerHTML = fn();
+  renderBatchBar();
+  document.title = `${NAV.find(n => n[0] === ui.view)?.[2] || '看板'}｜班寵小島`;
+}
+
+function renderSide() {
+  const c = cls();
+  $('#side').innerHTML = `
+    <div class="brand">${LOGO}<div><b>班寵小島</b><small>班級寵物積分看板</small></div></div>
+    <button class="classbtn" data-act="classes"><span class="ico">🏫</span><div><small>目前班級</small><span>${esc(c.name)}</span></div></button>
+    ${NAV.map(([k, i, n]) => `<button class="nav ${ui.view === k ? 'on' : ''}" data-act="nav" data-v="${k}"><i>${i}</i><span class="lbl">${n}</span></button>`).join('')}
+    <div class="spacer"></div>
+    <button class="nav" data-act="settings"><i>⚙️</i><span class="lbl">班級設定</span></button>
+    <button class="nav" data-act="collapse"><i>${S.prefs.collapsed ? '»' : '«'}</i><span class="lbl">收合側欄</span></button>`;
+}
+
+/* ---------- 看板 ---------- */
+function todayStats(c = cls()) {
+  const s0 = startOfDay();
+  let add = 0, minus = 0;
+  c.records.forEach(r => { if (r.kind === 'score' && !r.revoked && r.ts >= s0) { if (r.delta > 0) add += r.delta; else minus += r.delta; } });
+  return { add, minus };
+}
+function sortedStudents() {
+  const c = cls();
+  let list = c.students.slice();
+  const q = ui.search.trim();
+  if (q) list = list.filter(s => s.name.includes(q) || (s.petName || '').includes(q));
+  const gi = (s) => { const i = c.groups.findIndex(g => g.id === s.groupId); return i < 0 ? 999 : i; };
+  if (S.prefs.sort === 'group') list.sort((a, b) => gi(a) - gi(b) || a.order - b.order);
+  else if (S.prefs.sort === 'exp') list.sort((a, b) => (b.archived - a.archived) || (b.exp - a.exp) || (b.medals - a.medals));
+  else if (S.prefs.sort === 'points') list.sort((a, b) => b.points - a.points);
+  else list.sort((a, b) => a.order - b.order);
+  return list;
+}
+
+function cardHTML(st) {
+  const p = progress(st), g = groupOf(st), now = Date.now();
+  const frame = st.frame && st.frame.until > now ? `fr-${st.frame.style}` : '';
+  const title = st.title && st.title.day === dayKey(now) ? `<span class="title-badge">🌟 ${esc(st.title.text)}</span>` : '';
+  return `<div class="pcard ${frame} ${st.species ? '' : 'unadopted'} ${ui.sel.has(st.id) ? 'sel' : ''}" data-act="card" data-id="${st.id}">
+    <div class="art">${petArt(st)}</div>
+    <div class="tl"><span class="badge">${st.species ? STAGE_NAME[p.stage] : '待領養'}</span>${st.species ? `<span class="badge" style="color:${ART.CATEGORIES[ART.species(st.species).cat].chip}">${esc(st.petName)}</span>` : ''}</div>
+    <div class="tr"><span class="badge">${p.archived ? '滿級' : 'Lv.' + p.level}</span></div>
+    ${isLeader(st) ? '<div class="leader" title="小組長">👑</div>' : ''}
+    <div class="check">✓</div>
+    <div class="info">
+      <div class="nm">${esc(st.name)}${g ? `<span class="g">${esc(g.name)}</span>` : ''}</div>
+      ${title}
+      <div class="bar"><i style="width:${p.pct}%"></i></div>
+      <div class="meta"><span>💰 積分 <b>${st.points}</b></span><span class="md">🏅 ${st.medals}</span></div>
+    </div></div>`;
+}
+
+function viewDashboard() {
+  const c = cls(), ts = todayStats(), adopted = c.students.filter(s => s.species).length;
+  const last = undoStack.filter(u => u.classId === c.id).slice(-1)[0];
+  const toolbar = `<div class="panel toolbar">
+    <div class="statbox"><span class="stat">🐾 已領養<b>${adopted} / ${c.students.length}</b></span><span class="stat add">今日加分<b>+${ts.add}</b></span><span class="stat minus">今日減分<b>${ts.minus}</b></span></div>
+    <div class="tgroup"><small>檢視</small><button class="tbtn ${S.prefs.mini ? 'on' : ''}" data-act="mini">▦ 迷你版</button><button class="tbtn ${S.prefs.groupView ? 'on' : ''}" data-act="groupview">👥 分組</button></div>
+    <div class="tgroup"><small>操作</small>
+      <button class="tbtn" data-act="undo" ${last ? '' : 'disabled style="opacity:.45"'}>↶ 復原${last ? ' ' + esc(last.label.split(' ').pop()) : ''}</button>
+      <button class="tbtn ${ui.batch ? 'on' : ''}" data-act="batch">☑ 批次操作</button>
+      <button class="tbtn rc" data-act="rollcall">🎯 點名</button>
+      <button class="tbtn fish" data-act="fishing">🎣 靜靜釣魚池</button></div></div>`;
+  if (!c.students.length) {
+    return toolbar + `<div class="panel empty" style="margin-top:18px"><div class="eyebrow">WELCOME</div><h1>先新增學生，<br>開始班級管理</h1>
+      <p class="muted">新增學生後，就能發放課堂點數，陪學生的寵物一起長大。</p>
+      <div class="row" style="justify-content:center;margin-top:16px"><button class="btn pri lg" data-act="addstudent">＋ 新增學生</button><button class="btn lg" data-act="batchadd">批次貼上名單</button></div>
+      <div class="steps"><div class="done"><b>✓</b><br><strong>建立班級</strong><div class="muted">班級已建立完成</div></div>
+      <div><b>2</b><br><strong>新增學生</strong><div class="muted">可單筆加入，也可批次貼上名單</div></div>
+      <div><b>3</b><br><strong>領養寵物</strong><div class="muted">點學生卡片挑一隻寵物</div></div>
+      <div><b>4</b><br><strong>開始發放點數</strong><div class="muted">用點數與獎勵帶動參與</div></div></div></div>`;
+  }
+  const now = Date.now();
+  const stars = c.students.filter(s => s.spotUntil > now);
+  const spot = stars.length ? stars.map(s => `<div class="spot"><div class="pp">${petArt(s)}</div><div><div class="eyebrow" style="color:#b27a00">WEEKLY STAR</div>
+      <b style="font-size:18px">本週寵物明星：${esc(s.name)} 與「${esc(s.petName || '神祕蛋')}」</b><div class="muted">展示到 ${fmtTime(s.spotUntil)}</div></div></div>`).join('') : '';
+  const list = sortedStudents();
+  let grid;
+  if (S.prefs.groupView) {
+    const secs = [...c.groups.map(g => ({ g, ss: list.filter(s => s.groupId === g.id) })), { g: null, ss: list.filter(s => !groupOf(s)) }].filter(x => x.ss.length || x.g);
+    grid = secs.map(({ g, ss }) => {
+      const sum = ss.reduce((a, s) => a + s.points, 0);
+      return `<div class="groupsec"><h3>${g ? '👥 ' + esc(g.name) : '未分組'} <span class="chip">${ss.length} 人</span><span class="chip gold">總積分 ${sum}</span>
+        ${g && ss.length ? `<button class="btn sm" data-act="groupscore" data-g="${g.id}">整組加扣分</button>` : ''}</h3>
+        <div class="grid ${S.prefs.mini ? 'mini' : ''}">${ss.map(cardHTML).join('') || '<div class="muted">這組還沒有學生</div>'}</div></div>`;
+    }).join('') + `<button class="btn" data-act="groups">⚙️ 管理分組</button>`;
+  } else grid = `<div class="grid ${S.prefs.mini ? 'mini' : ''}">${list.map(cardHTML).join('')}</div>`;
+  return toolbar + spot + `<div class="board-head"><div><div class="eyebrow">CLASSROOM OVERVIEW</div><div class="row"><h2>學生寵物看板</h2><span class="chip">${c.students.length} 位學生</span><span class="chip pri">${adopted} 已領養</span></div></div>
+    <div class="row"><select class="input" style="width:auto" data-change="sort">
+      ${[['default', '預設順序'], ['group', '依組別'], ['exp', '按成長經驗'], ['points', '按目前積分']].map(([k, n]) => `<option value="${k}" ${S.prefs.sort === k ? 'selected' : ''}>排序：${n}</option>`).join('')}
+    </select><button class="btn" data-act="addstudent">＋ 新增學生</button></div></div>
+    <div class="${ui.batch ? 'batch' : ''}">${grid}</div>${list.length ? '' : '<p class="muted">找不到符合的學生。</p>'}`;
+}
+
+function renderBatchBar() {
+  let bar = $('.batchbar');
+  if (!(ui.batch && ui.view === 'dashboard')) { bar && bar.remove(); return; }
+  if (!bar) { bar = document.createElement('div'); bar.className = 'batchbar'; document.body.appendChild(bar); }
+  const n = ui.sel.size;
+  bar.innerHTML = `<span>已選 <b>${n}</b> 名學生</span>
+    <button class="btn add" data-act="batchscore" data-t="add" ${n ? '' : 'disabled'}>＋ 加分</button>
+    <button class="btn minus" data-act="batchscore" data-t="minus" ${n ? '' : 'disabled'}>－ 扣分</button>
+    <button class="btn" data-act="batchgroup" ${n ? '' : 'disabled'}>設定小組</button>
+    <button class="btn" data-act="selall">全選</button><button class="btn" data-act="batch">完成</button>`;
+}
+
+/* ---------- 加分視窗 ---------- */
+function openScore(ids, { only = null, title = '' } = {}) {
+  const c = cls();
+  if (ids.length === 1) {
+    const st = getS(ids[0]);
+    if (!st.species) return openAdopt(st.id, 'adopt');
+    if (st.archived) return openGraduated(st.id);
+  }
+  const single = ids.length === 1 ? getS(ids[0]) : null;
+  let head;
+  if (single) {
+    const p = progress(single);
+    head = `<div class="shead"><div class="av">${petArt(single)}</div><div style="flex:1"><div class="row"><h2>${esc(single.name)}</h2><span class="chip violet">${esc(single.petName)}</span></div>
+      <div class="row" style="margin:5px 0"><span class="chip">${STAGE_NAME[p.stage]}</span><span class="chip pri">Lv.${p.level}</span><span class="chip gold">🏅 ${single.medals}</span><span class="chip">💰 ${single.points}</span></div>
+      <div class="between muted" style="font-size:12px"><span>成長進度</span><span>${p.cur}/${p.need}</span></div><div class="bar"><i style="width:${p.pct}%"></i></div></div></div>`;
+  } else head = `<div><h2>${title || `批次操作（${ids.length} 名學生）`}</h2><div class="muted">${ids.map(id => esc(getS(id)?.name)).join('、')}</div></div>`;
+  const grid = (type) => c.items.filter(i => i.type === type).map(i => `<button class="sitem ${type}" data-score="${i.score}" data-reason="${esc(i.title)}" data-icon="${esc(i.icon)}"><span class="ic">${i.icon}</span><span>${esc(i.title)}</span><span class="sc">${sign(i.score)}</span></button>`).join('');
+  const body = `${only !== 'minus' ? `<div class="sec-t add">加分項目</div><div class="sgrid">${grid('add')}</div>` : ''}
+    ${only !== 'add' ? `<div class="sec-t minus">扣分項目</div><div class="sgrid">${grid('minus')}</div>` : ''}
+    <div class="sec-t v">自訂分數</div><div class="row" style="margin-top:8px"><input class="input" style="flex:1" type="number" placeholder="輸入分數，正數加分、負數扣分" data-custom>
+      <input class="input" style="flex:1" placeholder="原因（可不填）" data-customr><button class="btn pri" data-customok>確認</button></div>`;
+  const foot = single ? `<button class="btn" data-x="profile">📇 學生檔案</button><button class="btn" data-x="rename">✏️ 改寵物名</button><button class="btn" data-x="change">🔄 更換寵物</button><button class="btn" data-x="rules">⚙️ 積分項目</button>` : '';
+  const m = openModal({ cls: 'wide', raw: true, body: `<div class="mhead">${head}<button class="x" data-close>✕</button></div><div class="mbody">${body}</div>${foot ? `<div class="mfoot" style="justify-content:space-between">${foot}</div>` : ''}` });
+  m.el.addEventListener('click', e => {
+    const b = e.target.closest('.sitem');
+    if (b) { m.close(); applyScore(ids, +b.dataset.score, b.dataset.reason, b.dataset.icon); return; }
+    const x = e.target.closest('[data-x]');
+    if (x) { m.close(); ({ profile: () => openProfile(single.id), rename: () => renamePet(single.id), change: () => openAdopt(single.id, 'change'), rules: () => openSettings('items') })[x.dataset.x](); }
+  });
+  const ok = () => { const v = Math.trunc(+$('[data-custom]', m.el).value); if (!v) return; const r = $('[data-customr]', m.el).value.trim() || (v > 0 ? '自訂加分' : '自訂扣分'); m.close(); applyScore(ids, v, r, v > 0 ? '✨' : '⚠️'); };
+  $('[data-customok]', m.el).onclick = ok;
+  $('[data-custom]', m.el).onkeydown = e => { if (e.key === 'Enter') ok(); };
+}
+
+function openGraduated(sid) {
+  const st = getS(sid);
+  const m = openModal({ cls: 'sm', title: `${esc(st.name)} 的寵物已滿級`, body: `<div class="celebrate"><div class="big" style="width:180px;height:180px">${petArt(st)}</div>
+    <p class="muted">「${esc(st.petName)}」已達究極期並畢業，獲得榮譽徽章 ${st.medals} 枚。<br>可以選下一隻寵物，重新從蛋期開始陪伴。目前積分（${st.points}）會保留。</p></div>`,
+    foot: `<button class="btn" data-a="score">只加扣分</button><button class="btn" data-a="profile">學生檔案</button><button class="btn pri" data-a="next">選擇新寵物</button>` });
+  m.el.addEventListener('click', e => {
+    const a = e.target.closest('[data-a]')?.dataset.a; if (!a) return; m.close();
+    if (a === 'next') openAdopt(sid, 'next');
+    if (a === 'profile') openProfile(sid);
+    if (a === 'score') openScoreForce(sid);
+  });
+}
+function openScoreForce(sid) { // 畢業後仍可加扣積分（不再累積經驗）
+  const st = getS(sid);
+  const c = cls();
+  const m = openModal({ cls: 'wide', title: `${esc(st.name)}：加扣積分`, body: `<p class="muted">寵物已滿級，加扣分只會改變積分，不影響寵物。</p>
+    <div class="sec-t add">加分項目</div><div class="sgrid">${c.items.filter(i => i.type === 'add').map(i => `<button class="sitem add" data-score="${i.score}" data-reason="${esc(i.title)}" data-icon="${i.icon}"><span class="ic">${i.icon}</span><span>${esc(i.title)}</span><span class="sc">${sign(i.score)}</span></button>`).join('')}</div>
+    <div class="sec-t minus">扣分項目</div><div class="sgrid">${c.items.filter(i => i.type === 'minus').map(i => `<button class="sitem minus" data-score="${i.score}" data-reason="${esc(i.title)}" data-icon="${i.icon}"><span class="ic">${i.icon}</span><span>${esc(i.title)}</span><span class="sc">${sign(i.score)}</span></button>`).join('')}</div>` });
+  m.el.addEventListener('click', e => { const b = e.target.closest('.sitem'); if (b) { m.close(); applyScore([sid], +b.dataset.score, b.dataset.reason, b.dataset.icon); } });
+}
+
+/* ---------- 領養 ---------- */
+function openAdopt(sid, mode = 'adopt', done = null) {
+  const st = getS(sid);
+  let cat = 'all', pick = mode === 'change' ? st.species : null;
+  const titles = { adopt: '認領專屬寵物', change: '更換寵物', next: '選擇下一隻寵物' };
+  const subs = { adopt: `為 <b>${esc(st.name)}</b> 挑一隻陪伴學習的寵物，牠會隨著積分增加不斷進化！`, change: `更換後 ${esc(st.name)} 的成長進度、積分都會保留。`, next: `新寵物會從蛋期重新開始，${esc(st.name)} 的積分與徽章都會保留。` };
+  const m = openModal({ cls: 'wide', onClose: done, raw: true, body: `<div class="mhead"><div style="flex:1"><div class="eyebrow">PET PARTNER</div><h2>${titles[mode]}</h2><div class="muted">${subs[mode]}</div></div><button class="x" data-close>✕</button></div>
+    <div class="mbody"><div class="row" data-cats style="margin-bottom:12px"></div><div class="adoptgrid" data-grid></div></div>
+    <div class="mfoot" style="justify-content:space-between;align-items:center"><div class="row"><span class="muted">寵物名字</span><input class="input" style="width:180px" maxlength="6" data-name placeholder="留空用預設名" value="${mode === 'change' ? '' : ''}"></div>
+      <div class="row"><button class="btn" data-close>稍後再選</button><button class="btn pri" data-ok disabled>確認領養 →</button></div></div>` });
+  const drawCats = () => {
+    const counts = { all: ART.SPECIES.length }; ART.SPECIES.forEach(s => counts[s.cat] = (counts[s.cat] || 0) + 1);
+    $('[data-cats]', m.el).innerHTML = [['all', '全部'], ...Object.entries(ART.CATEGORIES).map(([k, v]) => [k, v.name])].map(([k, n]) => `<button class="chip click ${cat === k ? 'on' : ''}" data-cat="${k}">${n} ${counts[k]}</button>`).join('');
+  };
+  const drawGrid = () => {
+    $('[data-grid]', m.el).innerHTML = ART.SPECIES.filter(s => cat === 'all' || s.cat === cat).map(s =>
+      `<button class="acard ${pick === s.id ? 'on' : ''}" data-sp="${s.id}">${ART.pet(s.id, mode === 'change' && st.species ? progress(st).stage : 'baby', { bg: true })}<div>${s.name}<small>No.${pad2(s.id)}</small></div></button>`).join('');
+    $('[data-ok]', m.el).disabled = !pick;
+    $('[data-name]', m.el).placeholder = pick ? ART.species(pick).name : '留空用預設名';
+  };
+  drawCats(); drawGrid();
+  m.el.addEventListener('click', e => {
+    const c = e.target.closest('[data-cat]'); if (c) { cat = c.dataset.cat; drawCats(); drawGrid(); return; }
+    const a = e.target.closest('[data-sp]'); if (a) { pick = +a.dataset.sp; drawGrid(); }
+  });
+  $('[data-ok]', m.el).onclick = () => {
+    if (!pick) return;
+    const sp = ART.species(pick), name = $('[data-name]', m.el).value.trim() || sp.name;
+    const ids = [sid], batch = uid();
+    pushUndo(`${st.name} ${titles[mode]}`, ids, batch);
+    if (mode === 'next') { st.archived = false; st.exp = 0; st.cycle += 1; }
+    st.species = pick; st.petName = name; addCollection(st);
+    cls().records.push({ id: uid(), ts: Date.now(), sid, kind: 'event', delta: 0, reason: `${mode === 'change' ? '更換寵物為' : '領養'}「${name}」（${sp.name}）`, icon: '🥚', batch });
+    save(); m.onClose = null; m.close(); render(); SFX.add();
+    toast(`${esc(st.name)} 領養了 ${esc(name)}`, '🥚', 'pri');
+    done && done();
+  };
+}
+async function renamePet(sid) {
+  const st = getS(sid);
+  const v = await promptBox('幫夥伴換個名字', '新名字（最多 6 個字，留空用預設名）', st.petName, { max: 6 });
+  if (v === null) return;
+  st.petName = v || ART.species(st.species).name; save(); render();
+}
+function randomAssign(ids, keep = true) {
+  let n = 0;
+  ids.forEach(id => { const st = getS(id); if (keep && st.species) return; st.species = ART.SPECIES[Math.floor(Math.random() * ART.SPECIES.length)].id; st.petName = ART.species(st.species).name; addCollection(st); n++; });
+  save(); render(); return n;
+}
+
+/* ---------- 新增學生 ---------- */
+async function addStudents(names) {
+  const c = cls(); let order = c.students.reduce((a, s) => Math.max(a, s.order), 0);
+  const clean = names.map(n => n.trim()).filter(Boolean).map(n => n.slice(0, 20));
+  clean.forEach(n => c.students.push(newStudent(n, ++order)));
+  save(); render(); modalStack.forEach(x => x._refresh && x._refresh()); if (clean.length) toast(`成功新增 ${clean.length} 名學生`, '', 'pri');
+  return clean.length;
+}
+function openAddStudents(batch = false) {
+  const m = openModal({ cls: 'sm', title: batch ? '批次新增學生' : '新增學生',
+    body: batch ? `<div class="field"><label>每行一個學生姓名（可直接從 Excel 複製一欄貼上）</label><textarea class="input" rows="10" autofocus placeholder="範例：\n王小明\n陳怡安\n林大寶"></textarea></div>`
+      : `<div class="field"><label>學生姓名</label><input class="input" autofocus maxlength="20" placeholder="例如：王小明"></div><p class="muted">按 Enter 可連續新增。</p>`,
+    foot: `<button class="btn" data-close>完成</button><button class="btn pri" data-ok>確認新增</button>` });
+  const inp = $(batch ? 'textarea' : 'input', m.el);
+  const ok = async () => { const n = await addStudents(batch ? inp.value.split(/\r?\n|,|，|、/) : [inp.value]); if (batch) m.close(); else { inp.value = ''; inp.focus(); } };
+  $('[data-ok]', m.el).onclick = ok;
+  if (!batch) inp.onkeydown = e => { if (e.key === 'Enter') ok(); };
+}
+
+/* ---------- 分組 ---------- */
+function openGroups() {
+  const c = cls();
+  const m = openModal({ cls: 'wide', title: '設定管理組', body: '<div data-g></div>', foot: `<button class="btn" data-rand>🎲 快速隨機分組</button><button class="btn" data-new>＋ 新增組別</button><button class="btn pri" data-close>完成</button>` });
+  const draw = () => {
+    $('[data-g]', m.el).innerHTML = `<p class="muted" style="margin-top:0">新增組別、調整組員，並設定每組的小組長。</p>` + (c.groups.length ? c.groups.map(g => {
+      const mem = c.students.filter(s => s.groupId === g.id);
+      return `<div class="panel" style="margin-bottom:10px;padding:12px 14px"><div class="between"><div class="row"><b style="font-size:16px">👥 ${esc(g.name)}</b><span class="chip">${mem.length} 人</span></div>
+        <div class="row"><select class="input" style="width:auto" data-leader="${g.id}"><option value="">👑 小組長：未指定</option>${mem.map(s => `<option value="${s.id}" ${g.leaderId === s.id ? 'selected' : ''}>👑 ${esc(s.name)}</option>`).join('')}</select>
+        <button class="btn sm" data-mem="${g.id}">編輯成員</button><button class="btn sm" data-ren="${g.id}">改名</button><button class="btn sm danger" data-del="${g.id}">刪除</button></div></div>
+        <div class="row" style="margin-top:8px">${mem.map(s => `<span class="chip">${esc(s.name)}</span>`).join('') || '<span class="muted">尚無組員</span>'}</div></div>`;
+    }).join('') : '<div class="empty muted">還沒有組別，按下方「新增組別」或「快速隨機分組」。</div>')
+      + `<div class="muted">未分組：${c.students.filter(s => !groupOf(s)).map(s => esc(s.name)).join('、') || '無'}</div>`;
+  };
+  draw();
+  m.el.addEventListener('change', e => { const l = e.target.closest('[data-leader]'); if (l) { const g = c.groups.find(x => x.id === l.dataset.leader); g.leaderId = l.value || null; save(); render(); } });
+  m.el.addEventListener('click', async e => {
+    const t = e.target;
+    if (t.closest('[data-new]')) { const n = await promptBox('建立新組別', '組別名稱', `第 ${c.groups.length + 1} 組`, { max: 12 }); if (n) { c.groups.push({ id: uid(), name: n, leaderId: null }); save(); draw(); render(); } }
+    if (t.closest('[data-ren]')) { const g = c.groups.find(x => x.id === t.closest('[data-ren]').dataset.ren); const n = await promptBox('組別改名', '組別名稱', g.name, { max: 12 }); if (n) { g.name = n; save(); draw(); render(); } }
+    if (t.closest('[data-del]')) { const g = c.groups.find(x => x.id === t.closest('[data-del]').dataset.del); if (await confirmBox(`刪除「${esc(g.name)}」？組員會變成未分組。`, { danger: true, ok: '刪除' })) { c.students.forEach(s => { if (s.groupId === g.id) s.groupId = null; }); c.groups = c.groups.filter(x => x !== g); save(); draw(); render(); } }
+    if (t.closest('[data-mem]')) editMembers(t.closest('[data-mem]').dataset.mem, draw);
+    if (t.closest('[data-rand]')) randomGroups(draw);
+  });
+}
+function editMembers(gid, after) {
+  const c = cls(), g = c.groups.find(x => x.id === gid);
+  const sel = new Set(c.students.filter(s => s.groupId === gid).map(s => s.id));
+  const m = openModal({ title: `編輯成員：${esc(g.name)}`, body: `<div class="picklist" style="max-height:none" data-l></div>`, foot: `<button class="btn" data-close>取消</button><button class="btn pri" data-ok>完成</button>` });
+  const draw = () => $('[data-l]', m.el).innerHTML = c.students.map(s => { const og = groupOf(s); return `<button class="pick ${sel.has(s.id) ? 'on' : ''}" data-s="${s.id}"><span class="mini">${petArt(s)}</span>${esc(s.name)}${og && og.id !== gid ? `<small class="muted">（${esc(og.name)}）</small>` : ''}</button>`; }).join('');
+  draw();
+  m.el.addEventListener('click', e => { const p = e.target.closest('[data-s]'); if (p) { sel.has(p.dataset.s) ? sel.delete(p.dataset.s) : sel.add(p.dataset.s); draw(); } });
+  $('[data-ok]', m.el).onclick = () => {
+    c.students.forEach(s => { if (sel.has(s.id)) s.groupId = gid; else if (s.groupId === gid) s.groupId = null; });
+    c.groups.forEach(x => { if (x.leaderId && getS(x.leaderId)?.groupId !== x.id) x.leaderId = null; });
+    save(); m.close(); after(); render();
+  };
+}
+function randomGroups(after) {
+  const c = cls(); let n = Math.min(3, Math.max(1, c.students.length)); let plan = [];
+  const make = () => { const arr = shuffle(c.students); plan = Array.from({ length: n }, () => []); arr.forEach((s, i) => plan[i % n].push(s)); };
+  make();
+  const m = openModal({ title: '快速隨機分組', body: '<div data-b></div>', foot: `<button class="btn" data-close>取消</button><button class="btn" data-shuf>🔀 重新打亂</button><button class="btn pri" data-ok>確認分組</button>` });
+  const draw = () => $('[data-b]', m.el).innerHTML = `<div class="row" style="margin-bottom:10px"><span class="muted">分幾組？</span><button class="btn sm" data-n="-1">－</button><b style="font-size:20px;min-width:30px;text-align:center">${n}</b><button class="btn sm" data-n="1">＋</button><span class="muted">共 ${c.students.length} 名學生</span></div>
+    <p class="chip minus" style="display:inline-flex">確認後會清除現有分組，重新建立。</p>
+    ${plan.map((g, i) => `<div style="margin-top:10px"><b>第 ${i + 1} 組</b>（${g.length} 人）<div class="row" style="margin-top:4px">${g.map(s => `<span class="chip">${esc(s.name)}</span>`).join('')}</div></div>`).join('')}`;
+  draw();
+  m.el.addEventListener('click', e => {
+    const b = e.target.closest('[data-n]'); if (b) { n = Math.max(1, Math.min(c.students.length || 1, n + +b.dataset.n)); make(); draw(); }
+    if (e.target.closest('[data-shuf]')) { make(); draw(); }
+  });
+  $('[data-ok]', m.el).onclick = () => {
+    c.groups = plan.map((g, i) => ({ id: uid(), name: `第 ${i + 1} 組`, leaderId: null }));
+    plan.forEach((g, i) => g.forEach(s => { getS(s.id).groupId = c.groups[i].id; }));
+    save(); m.close(); after && after(); render(); toast('已完成隨機分組', '', 'pri');
+  };
+}
+function openBatchGroup() {
+  const c = cls(), ids = [...ui.sel];
+  const m = openModal({ cls: 'sm', title: `設定小組（${ids.length} 人）`, body: `<div class="field"><label>加入既有組別</label><select class="input" data-g><option value="">（不分組）</option>${c.groups.map(g => `<option value="${g.id}">${esc(g.name)}</option>`).join('')}</select></div>
+    <div class="field"><label>或建立新組別</label><input class="input" data-n maxlength="12" placeholder="新組別名稱"></div>`, foot: `<button class="btn" data-close>取消</button><button class="btn pri" data-ok>確認設定</button>` });
+  $('[data-ok]', m.el).onclick = () => {
+    let gid = $('[data-g]', m.el).value || null; const n = $('[data-n]', m.el).value.trim();
+    if (n) { const g = { id: uid(), name: n, leaderId: null }; c.groups.push(g); gid = g.id; }
+    ids.forEach(id => getS(id).groupId = gid);
+    c.groups.forEach(x => { if (x.leaderId && getS(x.leaderId)?.groupId !== x.id) x.leaderId = null; });
+    save(); m.close(); render(); toast('已設定小組', '', 'pri');
+  };
+}
+
+/* ---------- 班級管理 ---------- */
+function openClasses() {
+  const m = openModal({ title: '班級管理', body: '<div data-l></div>', foot: `<button class="btn pri" data-new>＋ 新增班級</button>` });
+  const draw = () => $('[data-l]', m.el).innerHTML = `<p class="muted" style="margin-top:0">切換、管理或新增班級。每個班級的學生、積分項目、福利社、紀錄都分開保存。</p>` + S.classes.map(c => `<div class="lrow" style="margin-bottom:6px">
+      <div class="nm">${esc(c.name)}<small>${c.students.length} 位學生${c.id === S.currentClassId ? '・目前班級' : ''}</small></div>
+      ${c.id === S.currentClassId ? '<span class="chip pri">使用中</span>' : `<button class="btn sm pri" data-sw="${c.id}">切換</button>`}
+      <button class="btn sm" data-ren="${c.id}">改名</button>${S.classes.length > 1 ? `<button class="btn sm danger" data-del="${c.id}">刪除</button>` : ''}</div>`).join('');
+  draw();
+  m.el.addEventListener('click', async e => {
+    const t = e.target;
+    const sw = t.closest('[data-sw]'); if (sw) { S.currentClassId = sw.dataset.sw; ui.sel.clear(); ui.batch = false; save(); m.close(); render(); return; }
+    const ren = t.closest('[data-ren]'); if (ren) { const c = S.classes.find(x => x.id === ren.dataset.ren); const n = await promptBox('班級改名', '班級名稱', c.name, { max: 20 }); if (n) { c.name = n; save(); draw(); render(); } }
+    const del = t.closest('[data-del]'); if (del) {
+      const c = S.classes.find(x => x.id === del.dataset.del);
+      if (await confirmBox(`確定刪除「${esc(c.name)}」？<br>這個班級的學生、積分紀錄、福利社商品、兌換紀錄、分組都會一起刪除，無法復原。`, { danger: true, ok: '確認刪除' })) {
+        S.classes = S.classes.filter(x => x !== c); if (S.currentClassId === c.id) S.currentClassId = S.classes[0].id; save(); draw(); render();
+      }
+    }
+    if (t.closest('[data-new]')) { const n = await promptBox('新增班級', '班級名稱', '', { max: 20, placeholder: '例如：三年二班' }); if (n) { const c = newClass(n); S.classes.push(c); S.currentClassId = c.id; save(); m.close(); render(); toast(`已建立「${esc(n)}」`, '', 'pri'); } }
+  });
+}
+
+/* ---------- 幸運點名 ---------- */
+function openRollcall() {
+  const c = cls();
+  if (!c.students.length) return alertBox('請先新增學生。');
+  let exclude = true, current = null, spinning = false;
+  const m = openModal({ cls: 'wide', raw: true, closeOnBackdrop: false, body: `<div class="mhead"><div style="flex:1"><div class="eyebrow">${esc(c.name)}</div><h2>🎯 幸運點名</h2></div><span class="chip" data-cnt></span><button class="btn sm" data-fs>⛶ 全螢幕</button><button class="x" data-close>✕</button></div>
+    <div class="mbody"><div class="rc-stage"><div class="rc-card" data-card>${ART.mysterySVG(true)}</div><div class="muted" data-sub style="margin-top:14px">誰會是今天的幸運學生？</div><div class="rc-name" data-name>準備開始</div><div class="row" style="justify-content:center" data-tags></div></div>
+      <div class="between" style="background:#f7f4ec;border-radius:14px;padding:10px 14px"><label class="row" style="font-weight:700"><input type="checkbox" checked data-ex> 排除本輪已點名學生</label><button class="btn sm" data-reset>重置本輪</button></div>
+      <div class="muted" style="margin-top:8px" data-called></div></div>
+    <div class="mfoot"><button class="btn" data-close>關閉</button><button class="btn" data-score disabled>＋ 幫他加分</button><button class="btn pri lg" data-go>開始抽取</button></div>` });
+  const draw = () => {
+    const called = c.rollcalled.filter(id => getS(id));
+    $('[data-cnt]', m.el).textContent = `已點 ${called.length} / ${c.students.length} 人`;
+    $('[data-called]', m.el).innerHTML = called.length ? '本輪已點名：' + called.map(id => esc(getS(id).name)).join('、') : '';
+  };
+  draw();
+  $('[data-ex]', m.el).onchange = e => exclude = e.target.checked;
+  $('[data-reset]', m.el).onclick = () => { c.rollcalled = []; save(); draw(); };
+  $('[data-fs]', m.el).onclick = () => { m.el.classList.toggle('fs'); };
+  $('[data-score]', m.el).onclick = () => { if (current) openScore([current]); };
+  $('[data-go]', m.el).onclick = () => {
+    if (spinning) return;
+    let pool = c.students.filter(s => !exclude || !c.rollcalled.includes(s.id));
+    if (!pool.length) { $('[data-name]', m.el).textContent = '全班都點過了！'; $('[data-sub]', m.el).textContent = '按「重置本輪」重新開始'; return; }
+    spinning = true; $('[data-go]', m.el).disabled = true; $('[data-score]', m.el).disabled = true;
+    const card = $('[data-card]', m.el), nm = $('[data-name]', m.el);
+    card.classList.add('spin'); $('[data-sub]', m.el).textContent = '抽取中…'; $('[data-tags]', m.el).innerHTML = '';
+    const winner = pool[Math.floor(Math.random() * pool.length)];
+    let i = 0, delay = 60;
+    const step = () => {
+      const s = pool[i++ % pool.length]; nm.textContent = s.name; SFX.tick();
+      if (delay < 330) { delay *= 1.12; setTimeout(step, delay); }
+      else {
+        nm.textContent = winner.name; card.classList.remove('spin'); card.innerHTML = petArt(winner);
+        current = winner.id; c.rollcalled.push(winner.id); save(); draw(); SFX.win();
+        $('[data-sub]', m.el).textContent = '今日幸運學生';
+        const g = groupOf(winner);
+        $('[data-tags]', m.el).innerHTML = `<span class="chip violet">${winner.species ? esc(winner.petName) : '尚未領養寵物'}</span><span class="chip">${g ? esc(g.name) : '未分組'}</span>`;
+        $('[data-go]', m.el).disabled = false; $('[data-go]', m.el).textContent = '再抽一次'; $('[data-score]', m.el).disabled = false; spinning = false;
+      }
+    };
+    step();
+  };
+}
+
+/* ===== 光榮榜、福利社、圖鑑、成長記錄、手冊、設定、學生檔案、鎖屏 ===== */
+const RANGES = [['all', '歷史總情況'], ['today', '今日'], ['yesterday', '昨天'], ['week', '本週'], ['month', '本月'], ['last7', '過去 7 天'], ['last30', '過去 30 天'], ['custom', '自訂日期']];
+function rangeBounds(r, from, to) {
+  const now = Date.now(), d0 = startOfDay();
+  switch (r) {
+    case 'today': return [d0, endOfDay()];
+    case 'yesterday': return [d0 - 86400000, d0 - 1];
+    case 'week': { const d = new Date(d0); const wd = (d.getDay() + 6) % 7; return [d0 - wd * 86400000, endOfDay()]; }
+    case 'month': { const d = new Date(d0); d.setDate(1); return [d.getTime(), endOfDay()]; }
+    case 'last7': return [d0 - 6 * 86400000, endOfDay()];
+    case 'last30': return [d0 - 29 * 86400000, endOfDay()];
+    case 'custom': return [from ? startOfDay(new Date(from + 'T00:00')) : 0, to ? endOfDay(new Date(to + 'T00:00')) : now];
+    default: return [0, Infinity];
+  }
+}
+const rangeSelect = (key, st) => `<select class="input" style="width:auto" data-change="${key}-range">${RANGES.map(([k, n]) => `<option value="${k}" ${st.range === k ? 'selected' : ''}>${n}</option>`).join('')}</select>
+  ${st.range === 'custom' ? `<input type="date" class="input" style="width:auto" data-change="${key}-from" value="${st.from}"><span class="muted">到</span><input type="date" class="input" style="width:auto" data-change="${key}-to" value="${st.to}">` : ''}`;
+const avatar = (st) => `<div class="av">${petArt(st)}</div>`;
+
+/* ---------- 光榮榜 ---------- */
+function viewLeaderboard() {
+  const c = cls(), st = ui.lb, [a, b] = rangeBounds(st.range, st.from, st.to);
+  const rows = c.students.map(s => {
+    let score = 0, medals = 0;
+    c.records.forEach(r => { if (r.sid !== s.id || r.revoked || r.ts < a || r.ts > b) return; if (r.kind === 'score') score += r.delta; if (r.kind === 'event' && r.icon === '🏅') medals++; });
+    if (st.range === 'all') medals = s.medals;
+    return { s, score, medals };
+  }).sort((x, y) => y.score - x.score || y.medals - x.medals || x.s.order - y.s.order);
+  const top = rows.slice(0, 3), rest = rows.slice(3);
+  const label = RANGES.find(r => r[0] === st.range)[1];
+  const order = top.length === 3 ? [1, 0, 2] : top.map((_, i) => i);
+  return `<div class="panel"><div class="between"><div><div class="eyebrow">CLASS HONOR BOARD</div><h1 class="title">🏆 ${st.range === 'all' ? '歷史' : label}光榮榜</h1>
+    <div class="muted">${st.range === 'all' ? '按累計淨積分排序，同分比榮譽徽章數' : `按${label}的淨積分排序，同分比徽章數`}</div></div><div class="row">${rangeSelect('lb', st)}</div></div></div>
+    ${rows.length ? `<div class="podium">${order.map(i => { const r = top[i]; if (!r) return '<div></div>'; return `<div class="pod r${i + 1}" data-act="profile" data-id="${r.s.id}" style="cursor:pointer;${i === 0 ? 'transform:translateY(-14px)' : ''}">
+      <div class="rank">${i + 1}</div>${avatar(r.s)}<div style="font-weight:900;font-size:18px">${esc(r.s.name)}</div><div class="muted">${esc(r.s.petName || '尚未領養')}</div>
+      <div class="row" style="justify-content:center;margin-top:8px"><span class="chip add">積分 ${sign(r.score)}</span><span class="chip gold">🏅 ${r.medals}</span></div></div>`; }).join('')}</div>
+    <div class="list" style="margin-top:18px">${rest.map((r, i) => `<div class="lrow" data-act="profile" data-id="${r.s.id}" style="cursor:pointer"><span class="rk">${i + 4}</span>${avatar(r.s)}<div class="nm">${esc(r.s.name)}<small>${esc(r.s.petName || '尚未領養')}・${groupOf(r.s) ? esc(groupOf(r.s).name) : '未分組'}</small></div>
+      <span class="chip add">${sign(r.score)}</span><span class="chip gold">🏅 ${r.medals}</span></div>`).join('')}</div>` : '<div class="panel empty muted" style="margin-top:14px">還沒有學生。</div>'}`;
+}
+
+/* ---------- 福利社 ---------- */
+function viewShop() {
+  const c = cls();
+  const head = `<div class="panel"><div class="eyebrow">REWARD REDEMPTION</div><h1 class="title">🎁 福利社</h1><div class="muted">用學生的積分兌換班級獎勵。點商品的「兌換」，選擇積分足夠的學生即可。</div>
+    <div class="row" style="margin-top:12px"><button class="chip click ${ui.shopTab === 'products' ? 'on' : ''}" data-act="shoptab" data-t="products">商品兌換</button><button class="chip click ${ui.shopTab === 'records' ? 'on' : ''}" data-act="shoptab" data-t="records">兌換紀錄 ${c.redemptions.filter(r => r.status === 'pending').length ? `<span class="chip minus" style="padding:0 6px">${c.redemptions.filter(r => r.status === 'pending').length} 待處理</span>` : ''}</button></div></div>`;
+  if (ui.shopTab === 'records') {
+    const f = ui.shopFilter || 'all';
+    const list = c.redemptions.filter(r => f === 'all' || r.status === f).slice().reverse();
+    const stName = { pending: ['待處理', 'gold'], done: ['已完成', 'add'], cancelled: ['已取消', ''] };
+    return head + `<div class="panel" style="margin-top:14px"><div class="between"><div><h2>兌換紀錄</h2><div class="muted">老師可在這裡標記完成，或取消兌換並退回學生積分。</div></div>
+      <div class="row">${[['all', '全部'], ['pending', '待處理'], ['done', '已完成'], ['cancelled', '已取消']].map(([k, n]) => `<button class="chip click ${f === k ? 'on' : ''}" data-act="shopfilter" data-f="${k}">${n}</button>`).join('')}</div></div>
+      <div class="list" style="margin-top:12px">${list.map(r => { const s = getS(r.sid); return `<div class="lrow">${s ? avatar(s) : '<div class="av"></div>'}<div class="nm">${esc(s?.name || '（已刪除學生）')}　${esc(r.icon)} ${esc(r.name)}<small>${fmtTime(r.ts)}・${r.cost} 點${r.note ? '・' + esc(r.note) : ''}</small></div>
+        <span class="chip ${stName[r.status][1]}">${stName[r.status][0]}</span>${r.status === 'pending' ? `<button class="btn sm pri" data-act="redeemdone" data-id="${r.id}">核銷完成</button>` : ''}${r.status !== 'cancelled' ? `<button class="btn sm danger" data-act="redeemcancel" data-id="${r.id}">取消並退點</button>` : ''}</div>`; }).join('') || '<div class="muted empty">目前沒有紀錄</div>'}</div></div>`;
+  }
+  return head + `<div class="panel" style="margin-top:14px"><div class="between"><div><h2>商品清單</h2><div class="muted">管理班級可兌換的獎勵與商品。</div></div>
+    <div class="row">${ui.shopManage ? `<button class="btn danger" data-act="prodbatchdel" ${ui.shopSel.size ? '' : 'disabled'}>刪除所選（${ui.shopSel.size}）</button><button class="btn" data-act="shopmanage">完成管理</button>` : `<button class="btn" data-act="shopmanage">管理商品</button>`}<button class="btn pri" data-act="prodadd">＋ 新增商品</button></div></div>
+    <div class="pgrid" style="margin-top:14px">${c.products.map(p => `<div class="prod">${ui.shopManage ? `<input type="checkbox" class="ck" data-act="prodsel" data-id="${p.id}" ${ui.shopSel.has(p.id) ? 'checked' : ''}>` : ''}
+      <span class="cost">${p.cost} 點</span><div class="pic">${esc(p.icon)}</div><div class="nm">${esc(p.name)}</div><div class="desc">${esc(p.desc)}</div>
+      <div class="row" style="justify-content:space-between"><span class="chip">${REWARD_TYPES[p.type] || '老師執行'}</span><span class="muted" style="font-size:12px">庫存：${p.stock == null ? '無限' : p.stock}</span></div>
+      <div class="row">${ui.shopManage ? `<button class="btn sm" style="flex:1" data-act="prodedit" data-id="${p.id}">編輯</button>` : `<button class="btn pri" style="flex:1" data-act="redeem" data-id="${p.id}" ${p.stock === 0 ? 'disabled' : ''}>${p.stock === 0 ? '已售完' : '兌換'}</button>`}</div></div>`).join('') || '<div class="muted">還沒有商品</div>'}</div></div>`;
+}
+function openProductEdit(pid) {
+  const c = cls(), p = pid ? c.products.find(x => x.id === pid) : { icon: '🎁', name: '', cost: 20, desc: '', type: 'manual', stock: null };
+  let icon = p.icon;
+  const m = openModal({ title: pid ? '編輯商品' : '新增商品', body: `<div class="field"><label>商品名稱</label><input class="input" data-n maxlength="20" value="${esc(p.name)}" autofocus></div>
+    <div class="row" style="align-items:flex-start"><div class="field" style="flex:1"><label>所需點數</label><input class="input" type="number" min="1" data-c value="${p.cost}"></div>
+    <div class="field" style="flex:1"><label>獎勵類型</label><select class="input" data-t>${Object.entries(REWARD_TYPES).map(([k, n]) => `<option value="${k}" ${p.type === k ? 'selected' : ''}>${n}</option>`).join('')}</select></div></div>
+    <div class="field"><label>短說明（商品卡上顯示）</label><input class="input" data-d maxlength="60" value="${esc(p.desc)}"></div>
+    <div class="field"><label>圖示</label><div class="row" data-icons></div></div>
+    <div class="field"><label>庫存</label><div class="row"><label><input type="radio" name="stk" value="inf" ${p.stock == null ? 'checked' : ''}> 無限庫存</label><label><input type="radio" name="stk" value="lim" ${p.stock != null ? 'checked' : ''}> 限量</label><input class="input" type="number" min="0" style="width:110px" data-s value="${p.stock ?? 10}"></div></div>
+    <p class="muted">「老師執行」類商品兌換後會進入待處理，由老師核銷；卡框、稱號、貼紙、小組長、本週明星會自動生效。</p>`,
+    foot: `${pid ? '<button class="btn danger" data-del style="margin-right:auto">刪除商品</button>' : ''}<button class="btn" data-close>取消</button><button class="btn pri" data-ok>儲存</button>` });
+  const drawIcons = () => $('[data-icons]', m.el).innerHTML = PRODUCT_ICONS.map(i => `<button class="btn sm ${i === icon ? 'on' : ''}" data-i="${i}" style="font-size:20px">${i}</button>`).join('');
+  drawIcons();
+  m.el.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b) { icon = b.dataset.i; drawIcons(); } });
+  $('[data-ok]', m.el).onclick = () => {
+    const name = $('[data-n]', m.el).value.trim(), cost = Math.max(1, Math.trunc(+$('[data-c]', m.el).value || 0));
+    if (!name) return $('[data-n]', m.el).focus();
+    const lim = $('input[name=stk]:checked', m.el).value === 'lim';
+    Object.assign(p, { name, cost, icon, desc: $('[data-d]', m.el).value.trim(), type: $('[data-t]', m.el).value, stock: lim ? Math.max(0, Math.trunc(+$('[data-s]', m.el).value || 0)) : null });
+    if (!pid) { p.id = uid(); c.products.push(p); }
+    save(); m.close(); render();
+  };
+  const d = $('[data-del]', m.el); if (d) d.onclick = async () => { if (await confirmBox(`刪除「${esc(p.name)}」？`, { danger: true, ok: '刪除' })) { c.products = c.products.filter(x => x !== p); save(); m.close(); render(); } };
+}
+function openRedeem(pid) {
+  const c = cls(), p = c.products.find(x => x.id === pid);
+  const eligible = c.students.filter(s => s.points >= p.cost);
+  const multi = p.type !== 'leader' && p.type !== 'spotlight';
+  const sel = new Set();
+  const m = openModal({ title: `兌換：${esc(p.icon)} ${esc(p.name)}（${p.cost} 點）`, body: `<p class="muted" style="margin-top:0">只顯示積分足夠的學生（可兌換 ${eligible.length} 位）。${multi ? '可以一次選多位。' : ''}</p><div class="picklist" style="max-height:none" data-l></div><div data-extra style="margin-top:14px"></div>`,
+    foot: `<span class="muted" data-tot style="margin-right:auto"></span><button class="btn" data-close>取消</button><button class="btn pri" data-ok disabled>確認兌換</button>` });
+  let extra = null;
+  const drawExtra = () => {
+    const box = $('[data-extra]', m.el);
+    if (p.type === 'frame') box.innerHTML = `<div class="sec-t v">選擇卡框（24 小時）</div><div class="row" style="margin-top:8px">${FRAMES.map(f => `<button class="btn ${extra === f.k ? 'on' : ''}" data-ex="${f.k}">${f.n}</button>`).join('')}</div>`;
+    else if (p.type === 'title') box.innerHTML = `<div class="sec-t v">選擇今日稱號</div><div class="row" style="margin-top:8px">${DAILY_TITLES.map(t => `<button class="btn ${extra === t ? 'on' : ''}" data-ex="${t}">🌟 ${t}</button>`).join('')}</div>`;
+    else if (p.type === 'leader') box.innerHTML = c.groups.length ? `<div class="sec-t v">選擇要當小組長的組別</div><div class="row" style="margin-top:8px">${c.groups.map(g => `<button class="btn ${extra === g.id ? 'on' : ''}" data-ex="${g.id}">👥 ${esc(g.name)}</button>`).join('')}</div>` : '<p class="chip minus">目前沒有組別，請先到看板「分組 → 管理分組」建立。</p>';
+    else box.innerHTML = '';
+  };
+  const needExtra = ['frame', 'title', 'leader'].includes(p.type);
+  const draw = () => {
+    $('[data-l]', m.el).innerHTML = eligible.map(s => `<button class="pick ${sel.has(s.id) ? 'on' : ''}" data-s="${s.id}"><span class="mini">${petArt(s)}</span>${esc(s.name)} <small class="muted">${s.points} 點</small></button>`).join('') || '<div class="muted">目前沒有學生積分足夠。</div>';
+    const stockOk = p.stock == null || p.stock >= sel.size;
+    $('[data-tot]', m.el).textContent = sel.size ? `共 ${sel.size} 人，合計 ${sel.size * p.cost} 點${stockOk ? '' : '（庫存不足）'}` : '';
+    $('[data-ok]', m.el).disabled = !sel.size || !stockOk || (needExtra && !extra);
+    drawExtra();
+  };
+  draw();
+  m.el.addEventListener('click', e => {
+    const s = e.target.closest('[data-s]'); if (s) { const id = s.dataset.s; if (sel.has(id)) sel.delete(id); else { if (!multi) sel.clear(); sel.add(id); } draw(); }
+    const x = e.target.closest('[data-ex]'); if (x) { extra = x.dataset.ex; draw(); }
+  });
+  $('[data-ok]', m.el).onclick = () => {
+    const ids = [...sel], now = Date.now(), batch = uid();
+    pushUndo(`兌換 ${p.name}`, ids, batch, { groupsSnap: JSON.parse(JSON.stringify(c.groups)) });
+    const stickers = [];
+    ids.forEach(id => {
+      const s = getS(id); s.points -= p.cost;
+      let status = p.type === 'manual' ? 'pending' : 'done', note = '';
+      if (p.type === 'frame') { s.frame = { style: extra, until: now + 86400000 }; note = FRAMES.find(f => f.k === extra).n; }
+      if (p.type === 'title') { s.title = { text: extra, day: dayKey(now) }; note = extra; }
+      if (p.type === 'sticker') { const k = STICKERS[Math.floor(Math.random() * STICKERS.length)]; s.stickers.push({ e: k[0], n: k[1], ts: now }); note = k[0] + ' ' + k[1]; stickers.push([s, k]); }
+      if (p.type === 'leader') { const g = c.groups.find(x => x.id === extra); g.leaderId = s.id; s.groupId = g.id; note = g.name; }
+      if (p.type === 'spotlight') { s.spotUntil = now + 7 * 86400000; }
+      c.redemptions.push({ id: uid(), ts: now, sid: id, pid: p.id, name: p.name, icon: p.icon, cost: p.cost, status, note, batch });
+      c.records.push({ id: uid(), ts: now, sid: id, kind: 'redeem', delta: -p.cost, reason: `兌換 ${p.name}${note ? '（' + note + '）' : ''}`, icon: p.icon, batch });
+    });
+    if (p.stock != null) p.stock -= ids.length;
+    save(); m.close(); render(); SFX.win();
+    toast(`${ids.length} 位學生兌換了 ${esc(p.name)}`, `-${p.cost * ids.length}`, 'minus');
+    if (stickers.length) {
+      confetti(40);
+      openModal({ cls: 'sm', title: '🎴 幸運貼紙開獎', body: `<div class="minigrid">${stickers.map(([s, k]) => `<div class="it"><div class="em">${k[0]}</div>${esc(s.name)}<br>${k[1]}</div>`).join('')}</div>`, foot: '<button class="btn pri" data-close>好耶！</button>' });
+    }
+  };
+}
+
+/* ---------- 寵物圖鑑 ---------- */
+function viewEncyclopedia() {
+  const c = cls(), st = ui.enc;
+  const collected = new Set(c.students.flatMap(s => s.collection));
+  const holding = new Set(c.students.filter(s => s.species && !s.archived).map(s => `${s.species}:${progress(s).stage}`));
+  const list = ART.SPECIES.filter(s => st.cat === 'all' || s.cat === st.cat);
+  const total = ART.SPECIES.length * 5;
+  const counts = { all: ART.SPECIES.length }; ART.SPECIES.forEach(s => counts[s.cat] = (counts[s.cat] || 0) + 1);
+  return `<div class="panel"><div class="between"><div><div class="eyebrow">PET COLLECTION</div><h1 class="title">📔 寵物圖鑑</h1><div class="muted">全班一起收集 ${ART.SPECIES.length} 種寵物的五階段進化。</div></div>
+    <div class="row"><div class="kpi"><small>本班收集進度</small><b>${collected.size} / ${total}</b><div class="bar"><i style="width:${collected.size / total * 100}%"></i></div></div></div></div>
+    <div class="row" style="margin-top:12px"><span class="muted" style="width:36px">屬性</span>${[['all', '全部'], ...Object.entries(ART.CATEGORIES).map(([k, v]) => [k, v.name])].map(([k, n]) => `<button class="chip click ${st.cat === k ? 'on' : ''}" data-act="enccat" data-k="${k}">${n} ${counts[k]}</button>`).join('')}</div>
+    <div class="row" style="margin-top:8px"><span class="muted" style="width:36px">階段</span>${STAGE_ORDER.map(k => `<button class="chip click ${st.stage === k ? 'on' : ''}" data-act="encstage" data-k="${k}">${STAGE_NAME[k]}</button>`).join('')}</div></div>
+    <div class="egrid" style="margin-top:14px">${list.map(sp => { const k = `${sp.id}:${st.stage}`, has = collected.has(k), hold = holding.has(k);
+      return `<div class="ecard">${ART.pet(sp.id, st.stage, { bg: true, gray: !has })}<div class="t"><span>${has ? sp.name : '？？？'}</span><span class="muted">No.${pad2(sp.id)}</span></div>
+      <div class="s row"><span class="chip">${ART.CATEGORIES[sp.cat].name}</span>${hold ? '<span class="chip pri">目前持有</span>' : has ? '<span class="chip add">已收集</span>' : '<span class="chip">未收集</span>'}</div></div>`; }).join('')}</div>`;
+}
+
+/* ---------- 成長記錄 ---------- */
+function filteredRecords() {
+  const c = cls(), h = ui.hist, [a, b] = rangeBounds(h.range, h.from, h.to);
+  return c.records.filter(r => {
+    if (r.ts < a || r.ts > b) return false;
+    const s = getS(r.sid);
+    if (h.q && !(s?.name || '').includes(h.q)) return false;
+    if (h.kw && !(r.reason || '').includes(h.kw)) return false;
+    if (h.kind === 'add') return r.kind === 'score' && r.delta > 0 && !r.revoked;
+    if (h.kind === 'minus') return r.kind === 'score' && r.delta < 0 && !r.revoked;
+    if (h.kind === 'revoked') return r.revoked;
+    if (h.kind === 'redeem') return r.kind === 'redeem';
+    if (h.kind === 'event') return r.kind === 'event';
+    return true;
+  });
+}
+function viewHistory() {
+  const h = ui.hist, recs = filteredRecords();
+  let add = 0, minus = 0, red = 0, ev = 0;
+  recs.forEach(r => { if (r.revoked) return; if (r.kind === 'score') { if (r.delta > 0) add += r.delta; else minus += r.delta; } if (r.kind === 'redeem') red++; if (r.kind === 'event') ev++; });
+  const label = RANGES.find(r => r[0] === h.range)[1];
+  const list = recs.slice().reverse().slice(0, 400);
+  return `<div class="panel"><div class="between"><div><div class="eyebrow">GROWTH RECORDS</div><h1 class="title">📊 成長記錄</h1><div class="muted">查看學生加扣分、兌換、撤回與成長事件。</div></div>
+    <div class="row">${rangeSelect('hist', h)}<button class="btn" data-act="csv">⬇ 匯出 CSV</button></div></div></div>
+    <div class="kpis"><div class="kpi"><small>${label}加分</small><b style="color:var(--add)">+${add}</b></div><div class="kpi"><small>${label}減分</small><b style="color:var(--minus)">${minus}</b></div>
+      <div class="kpi"><small>${label}淨加減</small><b>${sign(add + minus) || 0}</b></div><div class="kpi"><small>${label}兌換</small><b>${red} 筆</b></div><div class="kpi"><small>${label}成長事件</small><b>${ev} 筆</b></div></div>
+    <div class="panel"><div class="row"><input class="input" style="flex:1;min-width:150px" placeholder="搜尋學生姓名" data-input="hist-q" value="${esc(h.q)}"><input class="input" style="flex:1;min-width:150px" placeholder="原因關鍵字" data-input="hist-kw" value="${esc(h.kw)}"></div>
+      <div class="row" style="margin-top:10px">${[['all', '全部'], ['add', '加分'], ['minus', '減分'], ['revoked', '已撤回'], ['redeem', '兌換'], ['event', '成長事件']].map(([k, n]) => `<button class="chip click ${h.kind === k ? 'on' : ''}" data-act="histkind" data-k="${k}">${n}</button>`).join('')}</div>
+      <div class="between" style="margin:14px 0 4px"><h2>紀錄列表</h2><span class="muted">共 ${recs.length} 筆${recs.length > 400 ? '（顯示最新 400 筆）' : ''}</span></div>
+      ${list.map(r => { const s = getS(r.sid); const kindChip = r.kind === 'score' ? (r.delta > 0 ? '<span class="chip add">加分</span>' : '<span class="chip minus">減分</span>') : r.kind === 'redeem' ? '<span class="chip gold">兌換</span>' : '<span class="chip violet">成長事件</span>';
+        return `<div class="rec ${r.revoked ? 'revoked' : ''}">${s ? `<div class="av">${petArt(s)}</div>` : '<div class="av"></div>'}<div style="flex:1;min-width:0"><div class="row"><b>${esc(s?.name || '（已刪除）')}</b>${kindChip}${r.revoked ? '<span class="chip">已撤回</span>' : ''}</div>
+          <div class="muted why">${esc(r.icon || '')} ${esc(r.reason || '')}</div></div><span class="muted" style="font-size:12px">${fmtTime(r.ts)}</span>
+          <span class="d" style="color:${r.delta > 0 ? 'var(--add)' : r.delta < 0 ? 'var(--minus)' : 'var(--ink3)'}">${r.delta ? sign(r.delta) : '—'}</span>
+          ${r.kind === 'score' && !r.revoked && s ? `<button class="btn sm" data-act="revoke" data-id="${r.id}">撤回</button>` : ''}</div>`; }).join('') || '<div class="muted empty">這段期間沒有紀錄</div>'}</div>`;
+}
+function exportCSV() {
+  const rows = [['時間', '學生', '組別', '類型', '分數', '原因', '狀態']];
+  filteredRecords().forEach(r => { const s = getS(r.sid); rows.push([new Date(r.ts).toLocaleString('zh-TW'), s?.name || '', s && groupOf(s) ? groupOf(s).name : '', { score: r.delta > 0 ? '加分' : '減分', redeem: '兌換', event: '成長事件' }[r.kind] || r.kind, r.delta, r.reason, r.revoked ? '已撤回' : '']); });
+  const csv = '﻿' + rows.map(r => r.map(v => `"${String(v).replace(/"/g, '""')}"`).join(',')).join('\r\n');
+  download(`${cls().name}_成長記錄_${dayKey(Date.now())}.csv`, csv, 'text/csv');
+}
+function download(name, text, type) {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+async function revokeRecord(rid) {
+  const c = cls(), r = c.records.find(x => x.id === rid), s = getS(r.sid);
+  if (!(await confirmBox(`撤回 ${esc(s.name)} 的「${esc(r.reason)}」（${sign(r.delta)}）？`, { ok: '撤回' }))) return;
+  changeScore(s, -r.delta, { silent: true }); r.revoked = true; save(); render(); toast('已撤回', sign(-r.delta), r.delta > 0 ? 'minus' : 'add');
+}
+
+/* ---------- 使用手冊 ---------- */
+function viewManual() {
+  const t = S.settings.thresholds;
+  return `<div class="panel manual"><div class="eyebrow">GUIDE</div><h1 class="title">📘 使用手冊</h1>
+  <h3>1. 建立班級與學生</h3><p>左上角點班級名稱可以新增、切換、改名班級。看板上按「＋ 新增學生」單筆加入，或用「班級設定 → 學生名單 → 批次新增」一次貼上整班名單（每行一個名字）。</p>
+  <h3>2. 領養寵物</h3><p>點還沒有寵物的學生卡片，就會跳出認領視窗：挑一隻寵物、取名字（最多 6 個字）。也可以在「班級設定 → 學生名單」勾選多位學生後「隨機分配寵物」。</p>
+  <h3>3. 加分與扣分</h3><ul><li>點學生卡片 → 按加分或扣分項目，視窗會自動關閉，卡片會跳動並顯示分數。</li><li>按錯了？按工具列的「↶ 復原」撤回上一個動作；或到「成長記錄」撤回任何一筆。</li>
+    <li>「☑ 批次操作」可以多選學生一起加扣分、設定小組。分組檢視下也能整組加扣分。</li><li>項目可以在「班級設定 → 積分項目」自訂。</li></ul>
+  <h3>4. 寵物成長規則</h3><ul><li><b>積分</b>：可以拿去福利社兌換，加分增加、扣分與兌換減少。</li><li><b>成長經驗</b>：決定寵物等級。加分增加、扣分減少，兌換不影響。</li>
+    <li>等級門檻（可在「寵物設定」修改）：Lv.2 ${t[0]}、Lv.3 ${t[1]}、Lv.4 ${t[2]}、Lv.5 ${t[3]}、Lv.6 ${t[4]}、Lv.7 ${t[5]}、Lv.8 ${t[6]}、Lv.9 ${t[7]}、Lv.10 ${t[8]}，達到 ${t[9]} 滿級畢業。</li>
+    <li>階段：Lv.1–2 蛋期、Lv.3–4 嬰兒期、Lv.5–6 幼年期、Lv.7–8 成熟期、Lv.9–10 究極期。</li><li>滿級畢業會得到一枚 🏅 榮譽徽章，寵物收進圖鑑，可以再選下一隻從蛋期重新養。</li></ul>
+  <h3>5. 幸運點名</h3><p>按「🎯 點名」抽一位學生。預設會排除本輪已點過的人，全班點完再按「重置本輪」。抽到後可以直接幫他加分，也能切成全螢幕投影。</p>
+  <h3>6. 靜靜釣魚池</h3><p>用電腦麥克風偵測教室音量（只看音量大小，不錄音、不存檔）。選一位今日釣魚隊長和時間，開始後先安靜 5 秒校準環境音。越安靜、安靜越久，越容易釣到 ★★★ 稀有魚；太吵會把魚嚇跑。結束依平均安靜分數給分（≥90 分 +10、≥75 分 +6、≥60 分 +3、其他 +1），可以給隊長、隊長小組或全班。沒有麥克風時可以用「老師手動模式」。</p>
+  <h3>7. 福利社</h3><p>學生用積分兌換獎勵。卡框、今日稱號、幸運貼紙、小組長、本週寵物明星會自動生效；其他「老師執行」的商品會進入兌換紀錄的「待處理」，執行完按「核銷完成」。取消兌換會退回積分。</p>
+  <h3>8. 資料保存（很重要）</h3><p>所有資料只存在<b>這台電腦的這個瀏覽器</b>裡，不會上傳。換電腦、換瀏覽器或清除瀏覽資料前，請到「班級設定 → 資料備份」按「匯出備份」，之後再用「匯入備份」還原。建議每週備份一次。</p>
+  <h3>9. 鎖屏</h3><p>右上角 🔒 可以設定 4 位數 PIN 鎖住畫面，避免下課時學生亂按。忘記 PIN 時在鎖屏畫面點「忘記 PIN」，輸入班級名稱即可解除。</p>
+  <h3>小技巧</h3><ul><li>投影時按 <kbd>F11</kbd> 進入瀏覽器全螢幕，畫面更大。</li><li>右上角搜尋框可以快速找學生。</li><li>點光榮榜上的學生可以打開學生檔案，裡面能列印給家長看。</li></ul></div>`;
+}
+
+/* ---------- 班級設定 ---------- */
+function openSettings(tab = 'students') {
+  const m = openModal({ cls: 'wide', raw: true, body: `<div class="mhead"><h2>⚙️ 班級設定</h2><button class="x" data-close>✕</button></div>
+    <div class="tabs">${[['students', '學生名單'], ['pet', '寵物設定'], ['items', '積分項目'], ['data', '資料備份']].map(([k, n]) => `<button class="tab" data-tab="${k}">${n}</button>`).join('')}</div><div class="mbody" data-b></div>`, onClose: () => render() });
+  const sel = new Set(); let filter = 'all', q = '';
+  const draw = () => {
+    $$('.tab', m.el).forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+    const c = cls(), b = $('[data-b]', m.el);
+    if (tab === 'students') {
+      const list = c.students.slice().sort((a, b) => a.order - b.order).filter(s => (filter === 'all' || (filter === 'yes') === !!s.species) && (!q || s.name.includes(q)));
+      b.innerHTML = `<div class="row"><button class="btn pri" data-x="add1">＋ 單個新增</button><button class="btn" data-x="addn">批次新增</button></div>
+        <div class="row" style="margin:14px 0 8px"><input class="input" style="flex:1" placeholder="搜尋學生姓名" data-q value="${esc(q)}">
+        ${[['all', `全部 ${c.students.length}`], ['yes', `已領養 ${c.students.filter(s => s.species).length}`], ['no', `未領養 ${c.students.filter(s => !s.species).length}`]].map(([k, n]) => `<button class="chip click ${filter === k ? 'on' : ''}" data-f="${k}">${n}</button>`).join('')}</div>
+        <div class="between" style="background:#f7f4ec;border-radius:12px;padding:8px 12px;margin-bottom:8px"><label class="row"><input type="checkbox" data-all ${list.length && list.every(s => sel.has(s.id)) ? 'checked' : ''}> 全選目前結果</label>
+          <div class="row"><span class="muted">已選 ${sel.size} 人</span><button class="btn sm" data-x="rand" ${sel.size ? '' : 'disabled'}>🎲 隨機分配寵物</button><button class="btn sm danger" data-x="del" ${sel.size ? '' : 'disabled'}>批量刪除</button></div></div>
+        <div class="slist">${list.map(s => `<div class="srow"><input type="checkbox" data-s="${s.id}" ${sel.has(s.id) ? 'checked' : ''}><div class="av">${petArt(s)}</div>
+          <div class="nm">${esc(s.name)}<small>${s.species ? `${esc(s.petName)}・${STAGE_NAME[progress(s).stage]}・Lv.${progress(s).level}` : '尚未領養寵物'}・積分 ${s.points}</small></div>
+          <button class="btn sm" data-up="${s.id}" title="往前">↑</button><button class="btn sm" data-edit="${s.id}">✏️ 改名</button><button class="btn sm danger" data-del="${s.id}">🗑</button></div>`).join('') || '<div class="muted empty">沒有學生</div>'}</div>`;
+    } else if (tab === 'pet') {
+      const t = S.settings.thresholds;
+      b.innerHTML = `<div class="panel" style="padding:14px"><h2 style="font-size:17px">🔊 音效回饋</h2><p class="muted">加分、扣分、升級時的短音效，不影響分數。</p>
+        <div class="row"><label class="row"><input type="checkbox" data-snd ${S.settings.sound ? 'checked' : ''}> 啟用音效</label><span class="muted">音量</span><input type="range" min="0" max="100" value="${Math.round(S.settings.volume * 100)}" data-vol><b data-vl>${Math.round(S.settings.volume * 100)}%</b><button class="btn sm" data-x="test">試聽</button></div></div>
+        <div class="panel" style="padding:14px;margin-top:12px"><div class="between"><div><h2 style="font-size:17px">📈 寵物等級規則</h2><p class="muted">學生累計成長經驗達到分數就升級。數字需為正整數，且要逐級遞增。</p></div><button class="btn sm" data-x="resetlv">恢復預設</button></div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">${t.map((v, i) => `<div class="field"><label>${i < 9 ? `升到 Lv.${i + 2}` : '🏅 滿級畢業'}</label><input class="input" type="number" min="1" data-lv="${i}" value="${v}"></div>`).join('')}</div>
+        <div class="row"><button class="btn pri" data-x="savelv">儲存升級規則</button><span class="muted" data-lvmsg></span></div>
+        <p class="muted">階段對照：Lv.1–2 蛋期、Lv.3–4 嬰兒期、Lv.5–6 幼年期、Lv.7–8 成熟期、Lv.9–10 究極期。這個設定套用到所有班級。</p></div>`;
+    } else if (tab === 'items') {
+      const it = (type) => c.items.filter(i => i.type === type).map(i => `<div class="srow"><span style="font-size:22px">${i.icon}</span><div class="nm">${esc(i.title)}</div><b style="color:${type === 'add' ? 'var(--add)' : 'var(--minus)'}">${sign(i.score)}</b><button class="btn sm" data-ie="${i.id}">編輯</button><button class="btn sm danger" data-id2="${i.id}">刪除</button></div>`).join('');
+      b.innerHTML = `<div class="between"><p class="muted" style="margin:0">設定老師日常使用的加分與扣分項目。修改不會改變已經產生的紀錄。</p><button class="btn pri" data-x="additem">＋ 新增項目</button></div>
+        <div class="sec-t add" style="margin-top:14px">加分項（${c.items.filter(i => i.type === 'add').length}）</div><div class="slist" style="margin-top:8px">${it('add')}</div>
+        <div class="sec-t minus" style="margin-top:14px">扣分項（${c.items.filter(i => i.type === 'minus').length}）</div><div class="slist" style="margin-top:8px">${it('minus')}</div>`;
+    } else {
+      const size = (JSON.stringify(S).length / 1024).toFixed(0);
+      b.innerHTML = `<div class="panel" style="padding:14px"><h2 style="font-size:17px">💾 匯出／匯入備份</h2><p class="muted">資料只存在這個瀏覽器。建議每週匯出一次，存到雲端硬碟或隨身碟。目前資料大小約 ${size} KB。</p>
+        <div class="row"><button class="btn pri" data-x="export">⬇ 匯出備份（全部班級）</button><label class="btn">⬆ 匯入備份<input type="file" accept=".json,application/json" data-import hidden></label></div></div>
+        <div class="panel" style="padding:14px;margin-top:12px"><h2 style="font-size:17px">🔒 鎖屏 PIN</h2><p class="muted">${S.settings.pin ? '已設定 PIN。' : '尚未設定 PIN，第一次按右上角 🔒 時會要你設定。'}</p>${S.settings.pin ? '<button class="btn" data-x="clearpin">清除 PIN</button>' : ''}</div>
+        <div class="panel" style="padding:14px;margin-top:12px;border-color:#f1c8bf"><h2 style="font-size:17px;color:var(--minus)">⚠️ 危險區</h2><p class="muted">清除後所有班級與紀錄都會消失，無法復原。請先匯出備份。</p><button class="btn danger" data-x="wipe">清除全部資料</button></div>`;
+    }
+  };
+  draw();
+  m.el.addEventListener('input', e => {
+    if (e.target.matches('[data-q]')) { q = e.target.value; const pos = e.target.selectionStart; draw(); const i = $('[data-q]', m.el); i.focus(); i.setSelectionRange(pos, pos); }
+    if (e.target.matches('[data-vol]')) { S.settings.volume = +e.target.value / 100; $('[data-vl]', m.el).textContent = e.target.value + '%'; save(); }
+  });
+  m.el.addEventListener('change', async e => {
+    const t = e.target, c = cls();
+    if (t.matches('[data-s]')) { t.checked ? sel.add(t.dataset.s) : sel.delete(t.dataset.s); draw(); }
+    if (t.matches('[data-all]')) { const list = c.students.filter(s => (filter === 'all' || (filter === 'yes') === !!s.species) && (!q || s.name.includes(q))); list.forEach(s => t.checked ? sel.add(s.id) : sel.delete(s.id)); draw(); }
+    if (t.matches('[data-snd]')) { S.settings.sound = t.checked; save(); }
+    if (t.matches('[data-import]') && t.files[0]) importBackup(t.files[0], m);
+  });
+  m.el.addEventListener('click', async e => {
+    const t = e.target, c = cls();
+    const tb = t.closest('[data-tab]'); if (tb) { tab = tb.dataset.tab; draw(); return; }
+    const f = t.closest('[data-f]'); if (f) { filter = f.dataset.f; draw(); return; }
+    const ed = t.closest('[data-edit]'); if (ed) { const s = getS(ed.dataset.edit); const n = await promptBox('編輯學生姓名', '學生姓名', s.name, { max: 20 }); if (n) { s.name = n; save(); draw(); } return; }
+    const up = t.closest('[data-up]'); if (up) { const arr = c.students.slice().sort((a, b) => a.order - b.order); const i = arr.findIndex(s => s.id === up.dataset.up); if (i > 0) { const o = arr[i].order; arr[i].order = arr[i - 1].order; arr[i - 1].order = o; save(); draw(); } return; }
+    const dl = t.closest('[data-del]'); if (dl) { const s = getS(dl.dataset.del); if (await confirmBox(`確定刪除「${esc(s.name)}」？<br>積分與寵物資料會一起永久刪除。`, { danger: true, ok: '確認刪除' })) { deleteStudents([s.id]); sel.delete(s.id); draw(); } return; }
+    const ie = t.closest('[data-ie]'); if (ie) { editItem(ie.dataset.ie, draw); return; }
+    const id2 = t.closest('[data-id2]'); if (id2) { const i = c.items.find(x => x.id === id2.dataset.id2); if (await confirmBox(`刪除「${esc(i.title)}」？`, { danger: true, ok: '刪除' })) { c.items = c.items.filter(x => x !== i); save(); draw(); } return; }
+    const x = t.closest('[data-x]')?.dataset.x; if (!x) return;
+    if (x === 'add1') openAddStudents(false);
+    if (x === 'addn') openAddStudents(true);
+    if (x === 'rand') {
+      const ids = [...sel], hasPet = ids.some(id => getS(id).species);
+      let keep = true;
+      if (hasPet) { keep = !(await confirmBox(`已選的 ${ids.length} 位學生中，有人已經領養寵物。<br>要<b>全部重新隨機分配</b>嗎？（成長進度不變）<br>按「取消」只分配給未領養的學生。`, { ok: '全部重新分配' })); }
+      const n = randomAssign(ids, keep); toast(`已為 ${n} 位學生分配寵物`, '🎲', 'pri'); draw();
+    }
+    if (x === 'del') { if (await confirmBox(`確定刪除已選的 ${sel.size} 位學生？此操作無法復原。`, { danger: true, ok: '確認刪除' })) { deleteStudents([...sel]); sel.clear(); draw(); } }
+    if (x === 'test') { const s = S.settings.sound; S.settings.sound = true; SFX.level(); S.settings.sound = s; }
+    if (x === 'resetlv') { S.settings.thresholds = DEFAULT_THRESHOLDS.slice(); save(); draw(); }
+    if (x === 'savelv') {
+      const v = $$('[data-lv]', m.el).map(i => Math.trunc(+i.value));
+      const ok = v.every((n, i) => n > 0 && (i === 0 || n > v[i - 1]));
+      if (!ok) { $('[data-lvmsg]', m.el).innerHTML = '<span style="color:var(--minus)">需為正整數且逐級遞增</span>'; return; }
+      S.settings.thresholds = v;
+      S.classes.forEach(cc => cc.students.forEach(s => { if (!s.archived && s.species && s.exp >= v[9]) s.exp = v[9] - 1; addCollection(s); }));
+      save(); $('[data-lvmsg]', m.el).textContent = '已儲存 ✓';
+    }
+    if (x === 'additem') editItem(null, draw);
+    if (x === 'export') exportBackup();
+    if (x === 'clearpin') { S.settings.pin = null; save(); draw(); }
+    if (x === 'wipe') { if (await confirmBox('真的要清除全部資料嗎？所有班級、學生、紀錄都會消失。', { danger: true, ok: '清除全部' }) && await confirmBox('再確認一次：清除後無法復原。', { danger: true, ok: '確定清除' })) { localStorage.removeItem(STORE_KEY); load(); save(); m.close(); render(); } }
+  });
+  m._refresh = draw;
+}
+function deleteStudents(ids) {
+  const c = cls();
+  c.students = c.students.filter(s => !ids.includes(s.id));
+  c.groups.forEach(g => { if (ids.includes(g.leaderId)) g.leaderId = null; });
+  c.rollcalled = c.rollcalled.filter(id => !ids.includes(id));
+  ids.forEach(id => ui.sel.delete(id));
+  save(); render();
+}
+function editItem(iid, after) {
+  const c = cls(), it = iid ? c.items.find(x => x.id === iid) : { type: 'add', icon: '⭐', title: '', score: 3 };
+  let type = it.type, icon = it.icon;
+  const m = openModal({ cls: 'sm', title: iid ? '編輯積分項目' : '新增積分項目', body: `<div class="field"><label>類型</label><div class="seg"><button data-ty="add">加分項（＋）</button><button data-ty="minus">扣分項（－）</button></div></div>
+    <div class="field"><label>項目名稱</label><input class="input" data-n maxlength="16" value="${esc(it.title)}" autofocus></div>
+    <div class="field"><label>分數（輸入正整數即可）</label><input class="input" type="number" min="1" data-sc value="${Math.abs(it.score)}"></div>
+    <div class="field"><label>圖示</label><div class="row" data-ic></div></div>`, foot: `<button class="btn" data-close>取消</button><button class="btn pri" data-ok>儲存</button>` });
+  const draw = () => { $$('[data-ty]', m.el).forEach(b => b.classList.toggle('on', b.dataset.ty === type)); $('[data-ic]', m.el).innerHTML = ICON_CHOICES.map(i => `<button class="btn sm ${i === icon ? 'on' : ''}" data-i="${i}" style="font-size:18px">${i}</button>`).join(''); };
+  draw();
+  m.el.addEventListener('click', e => { const t = e.target.closest('[data-ty]'); if (t) { type = t.dataset.ty; draw(); } const i = e.target.closest('[data-i]'); if (i) { icon = i.dataset.i; draw(); } });
+  $('[data-ok]', m.el).onclick = () => {
+    const title = $('[data-n]', m.el).value.trim(), sc = Math.abs(Math.trunc(+$('[data-sc]', m.el).value || 0));
+    if (!title || !sc) return;
+    Object.assign(it, { type, icon, title, score: type === 'add' ? sc : -sc });
+    if (!iid) { it.id = uid(); c.items.push(it); }
+    save(); m.close(); after();
+  };
+}
+function exportBackup() {
+  download(`班寵小島備份_${dayKey(Date.now())}.json`, JSON.stringify({ app: 'banchong-island', exportedAt: new Date().toISOString(), data: S }, null, 1), 'application/json');
+  toast('已匯出備份檔', '💾', 'pri');
+}
+function importBackup(file, m) {
+  const r = new FileReader();
+  r.onload = async () => {
+    try {
+      const j = JSON.parse(r.result); const d = j.data || j;
+      if (!d || !Array.isArray(d.classes)) throw new Error('格式不符');
+      if (!(await confirmBox(`匯入「${esc(file.name)}」會<b>取代</b>目前所有資料（${d.classes.length} 個班級）。確定嗎？`, { danger: true, ok: '匯入並取代' }))) return;
+      localStorage.setItem(STORE_KEY, JSON.stringify(d)); load(); save(); m && m.close(); render(); toast('匯入完成', '✓', 'pri');
+    } catch (e) { alertBox('這個檔案不是班寵小島的備份檔。'); }
+  };
+  r.readAsText(file);
+}
+
+/* ---------- 學生檔案 ---------- */
+function openProfile(sid) {
+  const st = getS(sid); if (!st) return;
+  const c = cls(), p = progress(st), g = groupOf(st);
+  let tab = 'collection';
+  const recs = c.records.filter(r => r.sid === sid).slice(-30).reverse();
+  const m = openModal({ cls: 'wide printable', raw: true, body: `<div class="mhead"><div style="flex:1"><div class="eyebrow">STUDENT PROFILE</div><h2>學生檔案</h2></div>
+    <button class="btn sm no-print" data-x="print">🖨 列印</button><button class="btn sm no-print" data-x="score">加扣分</button><button class="x no-print" data-close>✕</button></div>
+    <div class="mbody"><div class="pf-top"><div class="av">${petArt(st)}</div><div style="flex:1"><div class="row"><h1 class="title" style="margin:0">${esc(st.name)}</h1>${g ? `<span class="chip">${esc(g.name)}</span>` : ''}${isLeader(st) ? '<span class="chip gold">👑 小組長</span>' : ''}</div>
+      <div class="muted" style="margin:4px 0">${st.species ? `夥伴「${esc(st.petName)}」（${ART.species(st.species).name}）・${STAGE_NAME[p.stage]}・${p.archived ? '已滿級' : 'Lv.' + p.level}` : '尚未領養寵物'}・第 ${st.cycle} 隻</div>
+      <div class="bar"><i style="width:${p.pct}%"></i></div>
+      <div class="kv"><div><small>目前積分</small><b>${st.points}</b></div><div><small>累計獲得</small><b>${st.total}</b></div><div><small>榮譽徽章</small><b>🏅 ${st.medals}</b></div><div><small>成長經驗</small><b>${p.cur}/${p.need}</b></div></div></div></div>
+      <div class="row no-print" style="margin:18px 0 10px" data-tabs></div><div data-c></div></div>` });
+  const draw = () => {
+    $('[data-tabs]', m.el).innerHTML = [['collection', '收藏圖鑑'], ['stickers', '幸運貼紙'], ['fish', '釣魚圖鑑'], ['recent', '最近動態']].map(([k, n]) => `<button class="chip click ${tab === k ? 'on' : ''}" data-t="${k}">${n}</button>`).join('');
+    const box = $('[data-c]', m.el);
+    if (tab === 'collection') box.innerHTML = st.collection.length ? `<div class="minigrid">${st.collection.map(k => { const [sp, sg] = k.split(':'); return `<div class="it">${ART.pet(+sp, sg, { bg: true })}${ART.species(+sp).name}<br>${STAGE_NAME[sg]}</div>`; }).join('')}</div>` : '<div class="muted">還沒有收藏</div>';
+    if (tab === 'stickers') box.innerHTML = st.stickers.length ? `<div class="minigrid">${st.stickers.slice().reverse().map(k => `<div class="it"><div class="em">${k.e}</div>${esc(k.n)}<br><span class="muted">${fmtTime(k.ts)}</span></div>`).join('')}</div>` : '<div class="muted">福利社的「幸運貼紙卡」抽到的貼紙會收在這裡。</div>';
+    if (tab === 'fish') { const ent = Object.entries(st.fish || {}); box.innerHTML = ent.length ? `<div class="minigrid">${ent.map(([id, n]) => { const f = ART.FISH.find(x => x.id === id); return f ? `<div class="it">${ART.fish(id)}${'★'.repeat(f.tier)} ${f.name}<br>× ${n}</div>` : ''; }).join('')}</div>` : '<div class="muted">擔任釣魚隊長時釣到的魚會收在這裡。</div>'; }
+    if (tab === 'recent') box.innerHTML = recs.map(r => `<div class="rec ${r.revoked ? 'revoked' : ''}"><span style="font-size:20px">${esc(r.icon || '•')}</span><div style="flex:1" class="why">${esc(r.reason)}</div><span class="muted" style="font-size:12px">${fmtTime(r.ts)}</span><span class="d" style="color:${r.delta > 0 ? 'var(--add)' : r.delta < 0 ? 'var(--minus)' : 'var(--ink3)'}">${r.delta ? sign(r.delta) : '—'}</span></div>`).join('') || '<div class="muted">沒有紀錄</div>';
+  };
+  draw();
+  m.el.addEventListener('click', e => {
+    const t = e.target.closest('[data-t]'); if (t) { tab = t.dataset.t; draw(); }
+    const x = e.target.closest('[data-x]')?.dataset.x;
+    if (x === 'print') { tab = 'recent'; draw(); setTimeout(() => window.print(), 50); }
+    if (x === 'score') { m.close(); openScore([sid]); }
+  });
+}
+
+/* ---------- 鎖屏 ---------- */
+async function lockScreen() {
+  if (!S.settings.pin) {
+    const a = await promptBox('設定鎖屏 PIN', '請輸入 4 位數字', '', { max: 4, placeholder: '例如 2468' });
+    if (a === null) return;
+    if (!/^\d{4}$/.test(a)) return alertBox('PIN 需為 4 位數字。');
+    const b = await promptBox('再輸入一次 PIN', '確認 4 位數字', '', { max: 4 });
+    if (b !== a) return alertBox('兩次輸入不一樣，請重新設定。');
+    S.settings.pin = a; save();
+  }
+  const el = document.createElement('div'); el.className = 'lock';
+  let typed = '';
+  el.innerHTML = `<div><div style="font-size:15px;opacity:.8">${esc(cls().name)}・班寵小島</div><div class="clock" data-clock></div><div style="opacity:.8">畫面已鎖定，輸入 PIN 解鎖</div>
+    <div class="dots" data-dots></div><div class="pad">${[1, 2, 3, 4, 5, 6, 7, 8, 9, '⌫', 0, '✓'].map(k => `<button data-k="${k}">${k}</button>`).join('')}</div>
+    <button style="color:#fff;opacity:.7;margin-top:18px;text-decoration:underline" data-forget>忘記 PIN</button></div>`;
+  document.body.appendChild(el);
+  const tick = () => { const d = new Date(); const c = $('[data-clock]', el); if (c) c.textContent = `${pad2(d.getHours())}:${pad2(d.getMinutes())}`; };
+  tick(); const iv = setInterval(tick, 10000);
+  const dots = () => $('[data-dots]', el).innerHTML = [0, 1, 2, 3].map(i => `<i class="${i < typed.length ? 'f' : ''}"></i>`).join('');
+  dots();
+  const tryUnlock = () => { if (typed === S.settings.pin) { clearInterval(iv); el.remove(); document.removeEventListener('keydown', kd, true); } else { typed = ''; dots(); el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-10px)' }, { transform: 'translateX(10px)' }, { transform: 'translateX(0)' }], 300); } };
+  const press = (k) => { if (k === '⌫') typed = typed.slice(0, -1); else if (k === '✓') return tryUnlock(); else if (typed.length < 4) typed += k; dots(); if (typed.length === 4) setTimeout(tryUnlock, 120); };
+  el.addEventListener('click', async e => {
+    const b = e.target.closest('[data-k]'); if (b) press(b.dataset.k);
+    if (e.target.closest('[data-forget]')) { const v = prompt('輸入目前班級的完整名稱即可解除鎖屏並清除 PIN：'); if (v && v.trim() === cls().name) { S.settings.pin = null; save(); clearInterval(iv); el.remove(); document.removeEventListener('keydown', kd, true); } }
+  });
+  const kd = (e) => { if (!el.isConnected) return; e.stopPropagation(); if (/^\d$/.test(e.key)) press(e.key); if (e.key === 'Backspace') press('⌫'); if (e.key === 'Enter') press('✓'); if (e.key !== 'F11') e.preventDefault(); };
+  document.addEventListener('keydown', kd, true);
+}
+
+/* ===== 靜靜釣魚池：用麥克風偵測安靜程度 ===== */
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+function openFishing() {
+  const c = cls();
+  if (!c.students.length) return alertBox('請先新增學生。');
+  const F = { phase: 'prepare', captain: null, scope: 'captain', dur: 60, custom: '', search: '', manual: false,
+    stream: null, actx: null, analyser: null, data: null, baseline: 0.002, score: 82, smooth: 82, sum: 0, cnt: 0, streak: 0, best: 0, spikes: 0,
+    fish: [], seq: 0, nextSpawn: 0, nextCatch: 0, lastScare: 0, caught: [], start: 0, pausedAt: 0, pausedMs: 0, paused: false, raf: 0, result: null, rewarded: false, calib: [] };
+  const m = openModal({ cls: 'wide', raw: true, closeOnBackdrop: false, onClose: () => cleanup(),
+    body: `<div class="fishwrap"><div class="pond" data-pond>
+      <div class="sky"><svg viewBox="0 0 400 100" preserveAspectRatio="none"><defs><linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4d6"/><stop offset="1" stop-color="#d6f0ea"/></linearGradient></defs>
+        <rect width="400" height="100" fill="url(#skyg)"/><circle cx="330" cy="30" r="16" fill="#ffe08a" opacity=".9"/>
+        <path d="M0 80 Q60 40 120 70 T240 62 T400 70 V100 H0Z" fill="#a8d8b9"/><path d="M0 90 Q80 66 170 86 T400 82 V100 H0Z" fill="#7fc49b"/>
+        <g fill="#5fae7d">${[30, 52, 210, 236, 360].map(x => `<path d="M${x} 88 l8 -26 l8 26Z"/>`).join('')}</g></svg></div>
+      <div class="dock"></div><div class="rod"></div><div class="line"></div><div class="bob" data-bob></div>
+      ${[6, 14, 22, 70, 80, 90].map((x, i) => `<div class="weed" style="left:${x}%;height:${60 + (i * 37) % 70}px;animation-delay:-${i * .7}s"></div>`).join('')}
+      <div class="sand"></div><div class="fishl" data-fl></div><div data-hud></div></div>
+      <div class="fpanel" data-panel></div></div>` });
+  m.box.style.width = 'min(1180px,100%)';
+  const pond = $('[data-pond]', m.el), fl = $('[data-fl]', m.el), panel = $('[data-panel]', m.el), hud = $('[data-hud]', m.el);
+  m.noEsc = false;
+
+  // ---- 魚的出現與移動（純畫面） ----
+  const tierPick = (score, streak) => { // 越安靜、連續安靜越久，稀有魚機率越高
+    const mr = clamp((score - 54) / 32, 0, 1), hr = clamp((score - 82) / 18, 0, 1), ms = clamp((streak - 4) / 28, 0, 1), hs = clamp((streak - 12) / 44, 0, 1);
+    const w1 = clamp(1.25 - mr * .32 - hr * .28, .55, 1.35), w2 = score >= 55 ? .08 + mr * (.42 + ms * .58) : .02, w3 = score >= 80 ? Math.max(.005, hr * (.04 + hs * 1.12)) : 0;
+    const r = Math.random() * (w1 + w2 + w3);
+    return { tier: r < w1 ? 1 : r < w1 + w2 ? 2 : 3, catchChance: clamp(.12 + score / 330 + ms * .05 + hs * .06, .08, .5) };
+  };
+  const spawn = () => {
+    const { tier } = tierPick(F.smooth, F.streak);
+    const pool = ART.FISH.filter(f => f.tier === tier), sp = pool[Math.floor(Math.random() * pool.length)];
+    const fromLeft = Math.random() < .5;
+    const f = { id: ++F.seq, sp: sp.id, tier, x: fromLeft ? -0.08 : 1.08, y: .15 + Math.random() * .7, tx: .1 + Math.random() * .8, ty: .15 + Math.random() * .7,
+      speed: (.05 + Math.random() * .05) * (tier === 3 ? .8 : 1), dir: fromLeft ? 1 : -1, state: 'swim', born: performance.now(), life: 12000 + Math.random() * 9000 };
+    const el = document.createElement('div'); el.className = `f t${tier}`; el.innerHTML = ART.fish(sp.id); el.style.opacity = 0;
+    fl.appendChild(el); f.el = el; requestAnimationFrame(() => el.style.opacity = 1);
+    F.fish.push(f);
+  };
+  const scare = () => {
+    let n = 0;
+    F.fish.forEach(f => { if (f.state === 'swim' && Math.random() < .7) { f.state = 'flee'; f.tx = f.x < .5 ? -0.3 : 1.3; f.speed = .5; n++; } });
+    if (n) SFX.scare();
+  };
+  const moveFish = (dt, now) => {
+    F.fish.forEach(f => {
+      if (f.state === 'swim' && now - f.born > f.life) { f.state = 'leave'; f.tx = f.x < .5 ? -0.3 : 1.3; }
+      if (f.state === 'hook') { f.tx = .62; f.ty = .02; f.speed = .35; }
+      const dx = f.tx - f.x, dy = f.ty - f.y, d = Math.hypot(dx, dy);
+      if (d < .02) {
+        if (f.state === 'swim') { f.tx = .08 + Math.random() * .84; f.ty = .12 + Math.random() * .76; }
+        else { f.dead = true; }
+      } else {
+        const sp = f.speed * dt * (f.state === 'swim' ? clamp(d * 4, .3, 1) : 1);
+        f.x += dx / d * sp; f.y += dy / d * sp + Math.sin(now / 600 + f.id) * .0006;
+        if (Math.abs(dx) > .01) f.dir = dx > 0 ? 1 : -1;
+      }
+      f.el.style.left = (f.x * 100) + '%'; f.el.style.top = (f.y * 100) + '%';
+      f.el.style.transform = `scaleX(${f.dir})`;
+      if (f.state !== 'swim' && f.state !== 'hook') f.el.style.opacity = .55;
+    });
+    F.fish.filter(f => f.dead).forEach(f => f.el.remove());
+    F.fish = F.fish.filter(f => !f.dead && f.x > -0.4 && f.x < 1.4);
+  };
+  const doCatch = (now) => {
+    const avail = F.fish.filter(f => f.state === 'swim');
+    let f;
+    if (avail.length) {
+      const calm = F.smooth / 100, w = avail.map(x => Math.max(.2, ART.FISH_POINTS[x.tier] * (x.tier === 3 ? 1 + calm * .8 : x.tier === 2 ? 1 + calm * .35 : 1)));
+      let r = Math.random() * w.reduce((a, b) => a + b, 0); f = avail.find((x, i) => (r -= w[i]) <= 0) || avail[0];
+      f.state = 'hook'; setTimeout(() => { f.dead = true; }, 1600);
+    }
+    const sp = f ? ART.FISH.find(x => x.id === f.sp) : (() => { const { tier } = tierPick(F.smooth, F.streak); const p = ART.FISH.filter(x => x.tier === tier); return p[Math.floor(Math.random() * p.length)]; })();
+    F.caught.push(sp.id); SFX.splash();
+    const bob = $('[data-bob]', m.el); bob.classList.remove('dip'); void bob.offsetWidth; bob.classList.add('dip');
+    const card = document.createElement('div'); card.className = 'catch';
+    card.innerHTML = `${ART.fish(sp.id)}<div style="font-weight:900">${'★'.repeat(sp.tier)} ${sp.name}</div><div class="muted">+${ART.FISH_POINTS[sp.tier]} 魚點</div>`;
+    pond.appendChild(card); setTimeout(() => card.remove(), 1500);
+  };
+
+  // ---- 麥克風 ----
+  const rms = () => {
+    if (F.manual || !F.analyser) return F.baseline * (F.manualNoise || .7);
+    F.analyser.getByteTimeDomainData(F.data);
+    let s = 0; for (let i = 0; i < F.data.length; i++) { const v = (F.data[i] - 128) / 128; s += v * v; }
+    return Math.sqrt(s / F.data.length);
+  };
+  const cleanup = () => {
+    cancelAnimationFrame(F.raf);
+    if (F.stream) F.stream.getTracks().forEach(t => t.stop());
+    if (F.actx) F.actx.close().catch(() => {});
+    F.stream = F.actx = F.analyser = null;
+  };
+  async function startMic() {
+    F.phase = 'permission'; draw();
+    try {
+      if (!navigator.mediaDevices?.getUserMedia) throw new Error('no');
+      F.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+      if (m.closed) return cleanup();
+      F.actx = new (window.AudioContext || window.webkitAudioContext)();
+      const src = F.actx.createMediaStreamSource(F.stream); F.analyser = F.actx.createAnalyser(); F.analyser.fftSize = 2048;
+      src.connect(F.analyser); F.data = new Uint8Array(F.analyser.fftSize);
+      calibrate();
+    } catch (e) { F.phase = 'denied'; draw(); }
+  }
+  function calibrate() {
+    F.phase = 'calib'; F.calib = []; const t0 = performance.now(); draw();
+    const step = (now) => {
+      if (F.phase !== 'calib') return;
+      F.calib.push(rms());
+      const left = Math.ceil((5000 - (now - t0)) / 1000); const el = $('[data-cal]', m.el); if (el) el.textContent = left;
+      if (now - t0 >= 5000) {
+        const a = F.calib.slice().sort((x, y) => x - y), trim = Math.floor(a.length * .1), mid = a.slice(trim, a.length - trim || a.length);
+        F.baseline = Math.max(.002, mid.reduce((x, y) => x + y, 0) / (mid.length || 1));
+        play(); return;
+      }
+      F.raf = requestAnimationFrame(step);
+    };
+    F.raf = requestAnimationFrame(step);
+  }
+  function play() {
+    F.phase = 'play'; SFX.win();
+    Object.assign(F, { score: 82, smooth: 82, sum: 0, cnt: 0, streak: 0, best: 0, spikes: 0, caught: [], pausedMs: 0, paused: false });
+    F.start = performance.now(); F.last = F.start; F.nextSpawn = F.start; F.nextCatch = F.start + 1800;
+    draw(); F.raf = requestAnimationFrame(frame);
+  }
+  const remaining = (now) => Math.max(0, F.dur - (now - F.start - F.pausedMs) / 1000);
+  function frame(now) {
+    if (F.phase !== 'play' || m.closed) return;
+    if (F.paused) { F.raf = requestAnimationFrame(frame); F.last = now; return; }
+    const dt = Math.min(.1, (now - F.last) / 1000); F.last = now;
+    const rel = rms() / F.baseline;
+    F.score = clamp(100 - Math.max(0, rel - .65) * 36, 0, 100);
+    if (F.manual) { F.manualNoise = Math.max(.7, (F.manualNoise || .7) * .97); }
+    F.smooth = clamp(F.smooth * .85 + F.score * .15, 0, 100);
+    F.sum += F.smooth; F.cnt++;
+    if (F.smooth >= 75) { F.streak += dt; F.best = Math.max(F.best, F.streak); } else F.streak = 0;
+    if ((rel >= 2.2 || F.score < 34) && now - F.lastScare > 900) { F.lastScare = now; F.spikes++; scare(); }
+    const target = 2 + Math.round(F.smooth / 22);
+    if (now >= F.nextSpawn && F.fish.filter(f => f.state === 'swim').length < target && F.smooth > 30) { spawn(); F.nextSpawn = now + 900 + Math.random() * 1600 * (1.4 - F.smooth / 100); }
+    if (now >= F.nextCatch) { if (Math.random() < tierPick(F.smooth, F.streak).catchChance) doCatch(now); F.nextCatch = now + 1550 + Math.random() * 1200; }
+    moveFish(dt, now);
+    updateHud(remaining(now));
+    if (remaining(now) <= 0) return finish();
+    F.raf = requestAnimationFrame(frame);
+  }
+  function finish() {
+    F.phase = 'result';
+    const avg = F.cnt ? F.sum / F.cnt : F.smooth;
+    const pts = avg >= 90 ? 10 : avg >= 75 ? 6 : avg >= 60 ? 3 : 1;
+    F.result = { avg: Math.round(avg), pts, best: Math.round(F.best), spikes: F.spikes };
+    if (F.stream) F.stream.getTracks().forEach(t => t.stop());
+    SFX.win(); confetti(50); hud.querySelector('.timer') && (hud.querySelector('.timer').textContent = '結束'); draw();
+  }
+  function updateHud(rem) {
+    const s = Math.round(F.smooth), st = s >= 85 ? ['好安靜 🌙', 'var(--add)'] : s >= 60 ? ['還不錯 🙂', '#b27a00'] : ['太吵了！🐟 要跑了', 'var(--minus)'];
+    const rare = F.caught.filter(id => ART.FISH.find(f => f.id === id).tier >= 2).length;
+    hud.innerHTML = `<div class="meter"><div class="muted" style="font-size:12px;font-weight:700">安靜分數</div><div class="num" style="color:${st[1]}">${s}</div><div class="qstate" style="color:${st[1]}">${st[0]}</div>
+      <div class="bar"><i style="width:${s}%;background:linear-gradient(90deg,#ff9a8a,#ffd24d,#7fd1a8)"></i></div><div class="muted" style="font-size:12px">連續安靜 ${Math.round(F.streak)} 秒</div></div>
+      <div class="timer">${Math.floor(Math.ceil(rem) / 60)}:${pad2(Math.ceil(rem) % 60)}</div>
+      <div class="bucket">🪣 釣到 ${F.caught.length} 條・稀有 ${rare} 條</div>`;
+  }
+
+  // ---- 右側面板 ----
+  function draw() {
+    const cap = F.captain ? getS(F.captain) : null;
+    if (F.phase === 'prepare') {
+      hud.innerHTML = '';
+      const list = c.students.filter(s => !F.search || s.name.includes(F.search));
+      panel.innerHTML = `<div class="eyebrow">QUIET POND</div><h2>🎣 靜靜釣魚池</h2><p class="muted">保持安靜，湖面越平靜，越容易釣到稀有魚。</p>
+        <p class="chip" style="white-space:normal">🎙 只偵測音量大小，不錄音、不存任何聲音。</p>
+        <div class="field" style="margin-top:12px"><label>今日釣魚隊長</label><input class="input" placeholder="搜尋學生" data-sr value="${esc(F.search)}"></div>
+        <div class="picklist">${list.map(s => `<button class="pick ${F.captain === s.id ? 'on' : ''}" data-cap="${s.id}"><span class="mini">${petArt(s)}</span>${esc(s.name)}</button>`).join('')}</div>
+        <div class="field" style="margin-top:12px"><label>獎勵給誰${cap ? `：${esc(cap.name)}` : ''}</label><div class="seg">
+          <button data-sc="captain" class="${F.scope === 'captain' ? 'on' : ''}">釣魚隊長</button><button data-sc="group" class="${F.scope === 'group' ? 'on' : ''}" ${cap && groupOf(cap) ? '' : 'disabled'}>隊長小組</button><button data-sc="class" class="${F.scope === 'class' ? 'on' : ''}">全班</button></div></div>
+        <div class="field"><label>遊戲時長</label><div class="seg">${[60, 90, 120].map(d => `<button data-du="${d}" class="${F.dur === d && !F.custom ? 'on' : ''}">${d} 秒</button>`).join('')}<button data-du="c" class="${F.custom ? 'on' : ''}">自訂</button></div>
+          ${F.custom !== '' ? `<input class="input" type="number" min="30" max="300" placeholder="30–300 秒" data-cu value="${esc(F.custom)}">` : ''}</div>
+        <div class="row" style="margin-top:16px"><button class="btn" data-close>稍後再玩</button><button class="btn pri lg" style="flex:1" data-go ${F.captain ? '' : 'disabled'}>開始釣魚</button></div>
+        <button class="btn ghost sm" style="margin-top:8px" data-man>沒有麥克風？用老師手動模式</button>`;
+    } else if (F.phase === 'permission') {
+      panel.innerHTML = `<h2>🎙 請允許使用麥克風</h2><p class="muted">瀏覽器上方會跳出詢問，請按「允許」。我們只讀取音量大小。</p>`;
+    } else if (F.phase === 'denied') {
+      panel.innerHTML = `<h2>沒辦法使用麥克風</h2><p class="muted">可能是電腦沒有麥克風，或瀏覽器拒絕了權限（可以點網址列左邊的圖示重新允許）。</p>
+        <p class="muted">也可以改用<b>老師手動模式</b>：遊戲照常進行，教室太吵時老師按「噓！太吵了」嚇跑魚。</p>
+        <div class="row"><button class="btn" data-back>返回</button><button class="btn" data-retry>再試一次</button><button class="btn pri" data-man>手動模式</button></div>`;
+    } else if (F.phase === 'calib') {
+      panel.innerHTML = `<h2>🤫 校準環境音</h2><p class="muted">請全班保持安靜，正在聽教室原本的聲音…</p><div style="font-size:80px;font-weight:900;text-align:center;color:var(--pri)" data-cal>5</div>`;
+    } else if (F.phase === 'play') {
+      panel.innerHTML = `<div class="eyebrow">釣魚中</div><h2>${cap ? esc(cap.name) : ''} 的釣魚時間</h2>
+        <div class="row" style="margin:10px 0"><div class="mini" style="width:84px;height:84px;border-radius:18px;overflow:hidden">${cap ? petArt(cap) : ''}</div><div class="muted">${cap && cap.species ? `夥伴「${esc(cap.petName)}」正在幫忙看浮標` : '神祕蛋也在一旁加油'}</div></div>
+        <p class="muted">越安靜越容易釣到 ★★ 與 ★★★ 稀有魚。</p>
+        ${F.manual ? '<button class="btn danger lg" style="width:100%;margin-bottom:8px" data-shh>🤫 噓！太吵了</button>' : ''}
+        <div class="row"><button class="btn" data-pause>${F.paused ? '▶ 繼續' : '⏸ 暫停'}</button><button class="btn" data-end>提早結束</button></div>`;
+    } else if (F.phase === 'result') {
+      const r = F.result, counts = {};
+      F.caught.forEach(id => counts[id] = (counts[id] || 0) + 1);
+      const target = F.scope === 'class' ? '全班' : F.scope === 'group' && cap && groupOf(cap) ? `${esc(groupOf(cap).name)}` : esc(cap.name);
+      panel.innerHTML = `<div class="eyebrow">RESULT</div><h2>🎉 釣魚結束！</h2>
+        <div class="kv" style="grid-template-columns:1fr 1fr"><div><small>平均安靜分數</small><b>${r.avg}</b></div><div><small>最長連續安靜</small><b>${r.best} 秒</b></div><div><small>釣到</small><b>${F.caught.length} 條</b></div><div><small>吵鬧次數</small><b>${r.spikes}</b></div></div>
+        <div class="sec-t v" style="margin-top:14px">漁獲</div><div class="minigrid" style="margin-top:6px">${Object.entries(counts).map(([id, n]) => { const f = ART.FISH.find(x => x.id === id); return `<div class="it">${ART.fish(id)}${'★'.repeat(f.tier)}${f.name}<br>×${n}</div>`; }).join('') || '<span class="muted">這次沒釣到魚</span>'}</div>
+        <div class="panel" style="margin-top:14px;padding:12px;text-align:center"><div class="muted">獎勵給 ${target}</div><div style="font-size:34px;font-weight:900;color:var(--add)">+${r.pts} 積分</div>
+        ${F.rewarded ? '<div class="chip add">已發放 ✓</div>' : `<button class="btn pri lg" style="width:100%" data-reward>發放獎勵</button>`}</div>
+        <div class="row" style="margin-top:10px"><button class="btn" data-again>再玩一次</button><button class="btn" data-close>關閉</button></div>`;
+    }
+  }
+  draw();
+
+  m.el.addEventListener('input', e => {
+    if (e.target.matches('[data-sr]')) { F.search = e.target.value; const pos = e.target.selectionStart; draw(); const i = $('[data-sr]', m.el); i.focus(); i.setSelectionRange(pos, pos); }
+    if (e.target.matches('[data-cu]')) F.custom = e.target.value;
+  });
+  m.el.addEventListener('click', e => {
+    const t = e.target;
+    const cp = t.closest('[data-cap]'); if (cp) { F.captain = cp.dataset.cap; if (F.scope === 'group' && !groupOf(getS(F.captain))) F.scope = 'captain'; draw(); return; }
+    const sc = t.closest('[data-sc]'); if (sc && !sc.disabled) { F.scope = sc.dataset.sc; draw(); return; }
+    const du = t.closest('[data-du]'); if (du) { if (du.dataset.du === 'c') F.custom = F.custom || '180'; else { F.custom = ''; F.dur = +du.dataset.du; } draw(); return; }
+    const begin = (manual) => {
+      if (!F.captain) return alertBox('請先選擇今日釣魚隊長');
+      if (F.custom !== '') { const v = Math.trunc(+F.custom); if (!(v >= 30 && v <= 300)) return alertBox('請輸入 30 到 300 秒之間的時間'); F.dur = v; }
+      F.manual = manual; F.fish.forEach(f => f.el.remove()); F.fish = [];
+      if (manual) { F.baseline = .01; play(); } else if (F.analyser) calibrate(); else startMic();
+    };
+    if (t.closest('[data-go]')) begin(false);
+    if (t.closest('[data-man]')) begin(true);
+    if (t.closest('[data-retry]')) startMic();
+    if (t.closest('[data-back]')) { F.phase = 'prepare'; draw(); }
+    if (t.closest('[data-shh]')) { F.manualNoise = 4; }
+    if (t.closest('[data-pause]')) { F.paused = !F.paused; if (F.paused) F.pausedAt = performance.now(); else F.pausedMs += performance.now() - F.pausedAt; draw(); }
+    if (t.closest('[data-end]')) { F.dur = (performance.now() - F.start - F.pausedMs) / 1000; finish(); }
+    if (t.closest('[data-again]')) { F.phase = 'prepare'; F.rewarded = false; F.result = null; F.fish.forEach(f => f.el.remove()); F.fish = []; if (F.stream) { cleanup(); } draw(); }
+    if (t.closest('[data-reward]')) {
+      const cap = getS(F.captain);
+      const ids = F.scope === 'class' ? c.students.map(s => s.id) : F.scope === 'group' && groupOf(cap) ? c.students.filter(s => s.groupId === cap.groupId).map(s => s.id) : [cap.id];
+      F.caught.forEach(id => { cap.fish[id] = (cap.fish[id] || 0) + 1; });
+      F.rewarded = true;
+      applyScore(ids, F.result.pts, `靜靜釣魚池獎勵（平均安靜 ${F.result.avg} 分）`, '🎣');
+      draw();
+    }
+  });
+}
+
+/* ===== 事件與啟動 ===== */
+const ACT = {
+  nav: (el) => { ui.view = el.dataset.v; ui.batch = false; ui.sel.clear(); render(); window.scrollTo(0, 0); },
+  classes: () => openClasses(),
+  settings: () => openSettings(),
+  collapse: () => { S.prefs.collapsed = !S.prefs.collapsed; save(); render(); },
+  mini: () => { S.prefs.mini = !S.prefs.mini; save(); render(); },
+  groupview: () => { S.prefs.groupView = !S.prefs.groupView; save(); render(); },
+  undo: () => doUndo(),
+  batch: () => { ui.batch = !ui.batch; ui.sel.clear(); render(); },
+  selall: () => { const all = sortedStudents().map(s => s.id); if (all.every(id => ui.sel.has(id))) ui.sel.clear(); else all.forEach(id => ui.sel.add(id)); render(); },
+  batchscore: (el) => openScore([...ui.sel], { only: el.dataset.t }),
+  batchgroup: () => openBatchGroup(),
+  groupscore: (el) => { const ids = cls().students.filter(s => s.groupId === el.dataset.g).map(s => s.id); openScore(ids, { title: `整組加扣分：${esc(cls().groups.find(g => g.id === el.dataset.g).name)}` }); },
+  groups: () => openGroups(),
+  rollcall: () => openRollcall(),
+  fishing: () => openFishing(),
+  addstudent: () => openAddStudents(false),
+  batchadd: () => openAddStudents(true),
+  card: (el) => {
+    const id = el.dataset.id;
+    if (ui.batch) { ui.sel.has(id) ? ui.sel.delete(id) : ui.sel.add(id); el.classList.toggle('sel'); renderBatchBar(); return; }
+    openScore([id]);
+  },
+  profile: (el) => openProfile(el.dataset.id),
+  shoptab: (el) => { ui.shopTab = el.dataset.t; render(); },
+  shopfilter: (el) => { ui.shopFilter = el.dataset.f; render(); },
+  shopmanage: () => { ui.shopManage = !ui.shopManage; ui.shopSel.clear(); render(); },
+  prodsel: (el) => { el.checked ? ui.shopSel.add(el.dataset.id) : ui.shopSel.delete(el.dataset.id); render(); },
+  prodbatchdel: async () => { if (await confirmBox(`刪除 ${ui.shopSel.size} 個商品？`, { danger: true, ok: '刪除' })) { const c = cls(); c.products = c.products.filter(p => !ui.shopSel.has(p.id)); ui.shopSel.clear(); save(); render(); } },
+  prodadd: () => openProductEdit(null),
+  prodedit: (el) => openProductEdit(el.dataset.id),
+  redeem: (el) => openRedeem(el.dataset.id),
+  redeemdone: (el) => { const r = cls().redemptions.find(x => x.id === el.dataset.id); r.status = 'done'; save(); render(); toast('已核銷完成', '✓', 'pri'); },
+  redeemcancel: async (el) => {
+    const c = cls(), r = c.redemptions.find(x => x.id === el.dataset.id), s = getS(r.sid);
+    if (!(await confirmBox(`取消 ${esc(s?.name || '')} 的「${esc(r.name)}」並退回 ${r.cost} 點？`, { ok: '取消並退點' }))) return;
+    r.status = 'cancelled';
+    if (s) { s.points += r.cost; c.records.push({ id: uid(), ts: Date.now(), sid: s.id, kind: 'redeem', delta: r.cost, reason: `取消兌換 ${r.name}，退回積分`, icon: '↩️' }); }
+    const p = c.products.find(x => x.id === r.pid); if (p && p.stock != null) p.stock += 1;
+    save(); render();
+  },
+  enccat: (el) => { ui.enc.cat = el.dataset.k; render(); },
+  encstage: (el) => { ui.enc.stage = el.dataset.k; render(); },
+  histkind: (el) => { ui.hist.kind = el.dataset.k; render(); },
+  csv: () => exportCSV(),
+  revoke: (el) => revokeRecord(el.dataset.id),
+  lock: () => lockScreen(),
+  manual: () => { ui.view = 'manual'; render(); },
+  fullscreen: () => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen?.(); }
+};
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-act]');
+  if (!el || el.disabled) return;
+  if (el.closest('.overlay') && !el.closest('.overlay').contains(el)) return;
+  const fn = ACT[el.dataset.act]; if (fn) fn(el, e);
+});
+document.addEventListener('change', e => {
+  const k = e.target.dataset?.change; if (!k) return;
+  const v = e.target.value;
+  if (k === 'sort') { S.prefs.sort = v; save(); }
+  const [scope, field] = k.split('-');
+  if (scope === 'lb' || scope === 'hist') { const st = scope === 'lb' ? ui.lb : ui.hist; st[field] = v; }
+  render();
+});
+let histTimer;
+document.addEventListener('input', e => {
+  const k = e.target.dataset?.input; if (!k) return;
+  ui.hist[k.split('-')[1]] = e.target.value;
+  clearTimeout(histTimer);
+  histTimer = setTimeout(() => { const pos = e.target.selectionStart; render(); const i = $(`[data-input="${k}"]`); if (i) { i.focus(); i.setSelectionRange(pos, pos); } }, 250);
+});
+
+function boot() {
+  load();
+  $('#search').addEventListener('input', e => { ui.search = e.target.value; if (ui.view !== 'dashboard') ui.view = 'dashboard'; render(); });
+  render();
+  // 每分鐘刷新一次（卡框、稱號到期）
+  setInterval(() => { if (!modalStack.length && ui.view === 'dashboard') render(); }, 60000);
+  window.addEventListener('storage', e => { if (e.key === STORE_KEY) { load(); render(); } });
+}
+boot();
+</script>
+</body>
+</html>
