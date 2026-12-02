@@ -1,25 +1,25 @@
 {
   "chips": {
-    "time": "2026-12-02T07:10:35+08:00",
+    "time": "2026-12-02T12:10:45+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
-      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261130\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"5424\"', 'TradingValue(Long)(Thousands):\"44140691\"', 'TradingVolume(Short):\"5810\"', 'TradingValue(Short)(Thousands):\"47119891\"', 'TradingVolume(Net):\"-386\"', 'TradingValue(Net)(Thousands):\"-2979200\"', 'OpenInterest(Long):\"2262\"', 'ContractValueofOpenInterest(Long)(Thousands):\"18674626\"', 'OpenInterest(Short):\"6209\"', 'ContractValueofOpenInterest(Short)(Thousands):\"51252379\"', 'OpenInterest(Net):\"-3947\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-32577753\"}', '']",
+      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261201\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"4086\"', 'TradingValue(Long)(Thousands):\"33962908\"', 'TradingVolume(Short):\"3983\"', 'TradingValue(Short)(Thousands):\"33206351\"', 'TradingVolume(Net):\"103\"', 'TradingValue(Net)(Thousands):\"756557\"', 'OpenInterest(Long):\"2393\"', 'ContractValueofOpenInterest(Long)(Thousands):\"19893336\"', 'OpenInterest(Short):\"6282\"', 'ContractValueofOpenInterest(Short)(Thousands):\"52213543\"', 'OpenInterest(Net):\"-3889\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-32320207\"}', '']",
       "散戶微台：找不到資料"
     ]
   },
   "news": {
-    "time": "2026-12-02T07:10:58+08:00",
+    "time": "2026-12-02T12:11:04+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-02T07:10:55+08:00",
+    "time": "2026-12-02T12:11:03+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-02T07:10:51+08:00",
+    "time": "2026-12-02T12:10:58+08:00",
     "ok": true,
     "errors": []
   }

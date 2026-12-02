@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-02T07:10:58+08:00",
+  "updated": "2026-12-02T12:11:04+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "4995bcc54ee08495e2e6e76b5249e602ae152e20",
+  "candidates_sig": "8f765c5c85806701860f875767ef335c47e43e54",
   "items": [
     {
-      "title": "全球AI熱潮推升製造業 台灣11月PMI衝上55.7",
-      "url": "https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83ai%E7%86%B1%E6%BD%AE%E6%8E%A8%E5%8D%87%E8%A3%BD%E9%80%A0%E6%A5%AD-%E5%8F%B0%E7%81%A311%E6%9C%88pmi%E8%A1%9D%E4%B8%8A55-7-225056961.html",
+      "title": "〈焦點股〉輝達攜Space X打造太空AI平台 元晶搶攻太空太陽能飆漲停",
+      "url": "https://news.cnyes.com/news/id/6677993",
+      "source": "鉅亨網",
+      "published": "2026-12-02T11:55+08:00",
+      "summary": "美國聯邦傳播委員會(FCC)近期核准Space X(SPCX-US)的太空AI部署計畫，且其低軌衛星將仰賴太陽能供電，而輝達(NVDA-US)周二(1日)也於GTC大會宣布，將與Space X打造AI運算平台「Kyber Galaxy」，攜",
+      "tags": []
+    },
+    {
+      "title": "技嘉捲輝達機櫃流中疑雲！美國獵殺紅色算力，BIS祭晶片管制新令，華碩、英業達...哪些台廠在海嘯第一排？",
+      "url": "https://tw.news.yahoo.com/%E6%8A%80%E5%98%89%E6%8D%B2%E8%BC%9D%E9%81%94%E6%A9%9F%E6%AB%83%E6%B5%81%E4%B8%AD%E7%96%91%E9%9B%B2%EF%BC%81%E7%BE%8E%E5%9C%8B%E7%8D%B5%E6%AE%BA%E7%B4%85%E8%89%B2%E7%AE%97%E5%8A%9B%EF%BC%8Cbis%E7%A5%AD%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E4%BB%A4%EF%BC%8C%E8%8F%AF%E7%A2%A9%E3%80%81%E8%8B%B1%E6%A5%AD%E9%81%94%E5%93%AA%E4%BA%9B%E5%8F%B0%E5%BB%A0%E5%9C%A8%E6%B5%B7%E5%98%AF%E7%AC%AC%E4%B8%80%E6%8E%92%EF%BC%9F-035247248.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-02T06:50+08:00",
-      "summary": "圖／示意圖商傳媒｜方承業／綜合外電報導全球人工智慧（AI）浪潮持續帶動相關硬體需求，亞洲與歐洲多數地區的製造業工廠活動在 11 月加速擴張。根據外媒最新公布的採購經理人指數（PMI）調查，受惠於半導體",
+      "published": "2026-12-02T11:52+08:00",
+      "summary": "11月30日星期一，風和日麗等待台股早盤開啟的早上8點，位於新北市新店的技嘉科技大樓內，已擠滿數十位媒體，等待高層回應一樁輝達高階AI伺服器機櫃GB300 NVL72外流疑雲。",
       "tags": []
     },
     {
-      "title": "黃仁勳回歸吞定心丸 進補台廠13供應鏈",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yZWVGcWpKbk54ekhVRDJITnFkd2N0LTgyck81YlItdGFvS2dFOU12Nm0tTjRJM0w0ZWVkRGhLbFcyV0RRYTRVakVUbw?oc=5",
-      "source": "三立新聞",
-      "published": "2026-12-02T06:48+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "獨家釋單鴻海！輝達布局AI工廠 力推貨櫃式運算系統DSX POD",
-      "url": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6%E9%87%8B%E5%96%AE%E9%B4%BB%E6%B5%B7-%E8%BC%9D%E9%81%94%E5%B8%83%E5%B1%80ai%E5%B7%A5%E5%BB%A0-%E5%8A%9B%E6%8E%A8%E8%B2%A8%E6%AB%83%E5%BC%8F%E9%81%8B%E7%AE%97%E7%B3%BB%E7%B5%B1dsx-pod-224433396.html",
+      "title": "AI投資大檢驗！富邦投顧估明年台股高點55K",
+      "url": "https://tw.news.yahoo.com/ai%E6%8A%95%E8%B3%87%E5%A4%A7%E6%AA%A2%E9%A9%97-%E5%AF%8C%E9%82%A6%E6%8A%95%E9%A1%A7%E4%BC%B0%E6%98%8E%E5%B9%B4%E5%8F%B0%E8%82%A1%E9%AB%98%E9%BB%9E55k-034650938.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-02T06:44+08:00",
-      "summary": "輝達昨（1）日於年底壓軸盛會GTC DC期間宣布，力推貨櫃式AI運算系統DSX POD，重要夥伴鴻海將於美國德州率先採用並生產DSX POD參考設計的模組化AI工廠貨櫃，相關產品預計明年初推出，為鴻海",
+      "published": "2026-12-02T11:46+08:00",
+      "summary": "[NOWNEWS今日新聞]台股在AI投資熱潮帶動下連續多年走升，企業獲利、市場資金與指數同步攀高；但隨全球科技巨頭資本支出快速擴張，市場關注焦點也開始由AI成長敘事，轉向投資效益、現金流與財務體質的實",
       "tags": []
     },
     {
-      "title": "鴻海兩大優勢 獨家奪下輝達模組化AI工廠貨櫃大單",
-      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E5%85%A9%E5%A4%A7%E5%84%AA%E5%8B%A2-%E7%8D%A8%E5%AE%B6%E5%A5%AA%E4%B8%8B%E8%BC%9D%E9%81%94%E6%A8%A1%E7%B5%84%E5%8C%96ai%E5%B7%A5%E5%BB%A0%E8%B2%A8%E6%AB%83%E5%A4%A7%E5%96%AE-224433194.html",
+      "title": "機器人出口管制美中互別苗頭 台廠攻非紅供應鏈商機",
+      "url": "https://tw.stock.yahoo.com/news/%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E7%BE%8E%E4%B8%AD%E4%BA%92%E5%88%A5%E8%8B%97%E9%A0%AD-%E5%8F%B0%E5%BB%A0%E6%94%BB%E9%9D%9E%E7%B4%85%E4%BE%9B%E6%87%89%E9%8F%88%E5%95%86%E6%A9%9F-034508297.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-02T06:44+08:00",
-      "summary": "鴻海獨家奪下輝達DSX POD參考設計的模組化AI工廠貨櫃大單，並將於明年首季量產，業界分析，鴻海獲得輝達青睞，集團獨到的精密加工與垂直整合能力是兩大關鍵。",
+      "published": "2026-12-02T11:45+08:00",
+      "summary": "（中央社記者鍾榮峰台北2026年12月2日電）中國商務部及海關總署宣布12月29日部分腿式機器人物項實施出口管制，業界人士今天分析，對台灣供應鏈來說是好消息，此舉將使美國更深化「非紅供應鏈」，台灣具備",
       "tags": []
     },
     {
-      "title": "別被11月急殺嚇跑！永豐金：明年上看5萬3 台積電目標價3150",
-      "url": "https://tw.news.yahoo.com/%E5%88%A5%E8%A2%AB11%E6%9C%88%E6%80%A5%E6%AE%BA%E5%9A%87%E8%B7%91-%E6%B0%B8%E8%B1%90%E9%87%91-%E6%98%8E%E5%B9%B4%E4%B8%8A%E7%9C%8B5%E8%90%AC3-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%9B%AE%E6%A8%99%E5%83%B93150-213500545.html",
+      "title": "金仁寶許勝雄：AI應用範圍擴大 未來1至2年仍供不應求",
+      "url": "https://news.cnyes.com/news/id/6677984",
+      "source": "鉅亨網",
+      "published": "2026-12-02T11:41+08:00",
+      "summary": "金仁寶集團總裁許勝雄今(2)日出席台師大通識教育講座，接受媒體訪問，談及中美貿易競爭、關稅以及輝達(NVDA-US)風波，市場對AI發展產生疑慮，許勝雄認為，隨著AI應用範圍擴大，未來1至2年需求還是高，整體供不應求。 許勝雄指出，從整個A",
+      "tags": []
+    },
+    {
+      "title": "台股搭雲霄飛車翻黑 高低震盪1600點 法人建議提防二變數",
+      "url": "https://news.cnyes.com/news/id/6677982",
+      "source": "鉅亨網",
+      "published": "2026-12-02T11:41+08:00",
+      "summary": "台股今早一度大漲逾1000點後翻黑，盤中高低差達1600點，法人指因反彈至上方套牢壓力區，解套賣壓湧現。 台積電守住紅盤，但聯發科、台達電、南亞、川湖、南電及國泰金等大型股轉弱，削弱整體多頭氣勢。 市場關注黃仁勳本周四赴國會聽證會、外資期貨",
+      "tags": []
+    },
+    {
+      "title": "富邦投顧估台股明年上看55000點，「BEYOND 2027」為羊年選股術",
+      "url": "https://tw.stock.yahoo.com/news/%E5%AF%8C%E9%82%A6%E6%8A%95%E9%A1%A7%E4%BC%B0%E5%8F%B0%E8%82%A1%E6%98%8E%E5%B9%B4%E4%B8%8A%E7%9C%8B55000%E9%BB%9E-beyond-2027-%E7%82%BA%E7%BE%8A%E5%B9%B4%E9%81%B8%E8%82%A1%E8%A1%93-032947514.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-02T05:35+08:00",
-      "summary": "永豐金舉辦2027年投資展望會，預估台股指數高低點介於37000至53000點，企業獲利持續成長但本益比收斂。受惠AI推論與資金輪動，護國神山台積電目標價上看3150元。專家分析明年將是萬物齊漲的一年",
+      "published": "2026-12-02T11:29+08:00",
+      "summary": "【財訊快報／記者劉居全報導】台股在AI投資熱潮帶動下連續多年走升，企業獲利、市場資金與指數同步攀高；但隨全球科技巨頭資本支出快速擴張，市場關注焦點也開始由AI成長敘事，轉向投資效益、現金流與財務體質的",
       "tags": []
     },
     {
-      "title": "台積電加碼台南! 市府超前布局 擴大南科產業腹地",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8A%A0%E7%A2%BC%E5%8F%B0%E5%8D%97-%E5%B8%82%E5%BA%9C%E8%B6%85%E5%89%8D%E5%B8%83%E5%B1%80-%E6%93%B4%E5%A4%A7%E5%8D%97%E7%A7%91%E7%94%A2%E6%A5%AD%E8%85%B9%E5%9C%B0-092839598.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-02T05:19+08:00",
-      "summary": "民視新聞／綜合報導人工智慧帶動半導體產業發展，台積電持續加碼台南，南科周邊土地需求也跟著增加。為了因應產業擴張，台南市政府提前布局，從產業用地取得到周邊區段徵收，透過土地開發與公共建設，擴大產業發展腹",
+      "title": "〈富邦投資展望〉羅瑋：川普不是跛鴨是「憤怒鳥」 估美明年利率不變、台今明年各升息半碼",
+      "url": "https://news.cnyes.com/news/id/6677897",
+      "source": "鉅亨網",
+      "published": "2026-12-02T11:29+08:00",
+      "summary": "富邦金控(2881-TW)今(2)日舉行2027富邦財經趨勢論壇記者會，首席經濟學家羅瑋指出，2026 年美國期中選舉後民主黨取得優勢後，市場關注白宮政策力道是否受限，羅瑋直言「川普不是跛鴨總統，而是一隻憤怒鳥」，在牽動地緣政治、貿易談判與",
       "tags": []
     },
     {
-      "title": "【即時新聞】川普賣權與波動率崩跌推升AI股反彈，輝達(NVDA)等概念股重獲資金青睞",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2JYOW9XMnVDQWFMT191NXpSa3REQm5QT01yVzgwRGNyRmQ5c2c5QkNZMy1ZSDBwdEpUaVR1Qm9jYU9aOVoxVDZqWnl1SDAycTJBNUNMdGE5N0VFcm1oWG5vYThkdEJqa2RZYXUwSHdwam9xSTRtMGpSMkZXRThPd0RJc1FSUGx6YlFwMlozaXg?oc=5",
+      "title": "【即時新聞】美光(MU)前瞻本益比僅4倍！華爾街看好巨額回購，AI概念股轉強迎爆發！",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVlRRmRrM2dPRE9icG8ya1AxQnVjcnhBSnpHRWUzRkF2ZXF5ZVQ1Uk5kV3JqTmtoM1BlZFJSVDBxMVc1djZBT1pTU0tRZ3hhSl9MeTA0UTEtWmxpYW02cV9RWHVkbG9FdkRpYWJ6ZlQ3VFRUdHV6dFVoc0w3dElIaWpzd0dvb2l6V2REcWg3OWw?oc=5",
       "source": "CMoney投資網誌",
-      "published": "2026-12-02T05:11+08:00",
+      "published": "2026-12-02T11:28+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "富蘭克林華美：台股5萬點要再等1年",
-      "url": "https://tw.news.yahoo.com/%E5%AF%8C%E8%98%AD%E5%85%8B%E6%9E%97%E8%8F%AF%E7%BE%8E-%E5%8F%B0%E8%82%A15%E8%90%AC%E9%BB%9E%E8%A6%81%E5%86%8D%E7%AD%891%E5%B9%B4-201000538.html",
+      "title": "台股上演大怒神！開盤大漲千點急殺翻黑 盤中跌破41500點",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%B8%8A%E6%BC%94%E5%A4%A7%E6%80%92%E7%A5%9E-%E9%96%8B%E7%9B%A4%E5%A4%A7%E6%BC%B2%E5%8D%83%E9%BB%9E%E6%80%A5%E6%AE%BA%E7%BF%BB%E9%BB%91-%E7%9B%A4%E4%B8%AD%E8%B7%8C%E7%A0%B441500%E9%BB%9E-032216220.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-02T04:10+08:00",
-      "summary": "台股11月歷經美國期中選舉，民主黨大獲全勝引發投資人對AI資料中心建置、監管等疑慮，而輝達執行長黃仁勳事件風波，更牽動台灣投資人的信心，指數從10月6日近5萬點高點，11月下旬下探3萬5442點低點，",
-      "tags": []
-    },
-    {
-      "title": "輝達擴大美國AI製造！鴻海率先生產DSX POD，模組化AI工廠拚2027年初推出",
-      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%93%B4%E5%A4%A7%E7%BE%8E%E5%9C%8Bai%E8%A3%BD%E9%80%A0-%E9%B4%BB%E6%B5%B7%E7%8E%87%E5%85%88%E7%94%9F%E7%94%A2dsx-pod-%E6%A8%A1%E7%B5%84%E5%8C%96ai%E5%B7%A5%E5%BB%A0%E6%8B%9A2027%E5%B9%B4%E5%88%9D%E6%8E%A8%E5%87%BA-165301702.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-02T00:53+08:00",
-      "summary": "美國AI基礎設施建設持續推進，台灣供應鏈的角色也從晶片製造延伸至整座AI工廠。輝達（NASDAQ：NVDA）於GTC DC期間宣布，將與製造、教育及產業夥伴擴大美國運算基礎設施布局，其中鴻海（2317",
-      "tags": []
-    },
-    {
-      "title": "【即時新聞】Meta(META)目標價獲調升上看750美元，這3檔AI概念股最新評級出爐！",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUlhfd1VUbXFGWERZZkkxNnBibnlrTXM0cGFOY1l4QkRtVHo1dzdwNVV4aGFqOXJURVV4N2xoTk9iWE1UcjFDdmVFUFVSRmtZU1ZNV1FGNHltT1RZVWFxUnA5OHBRRHVPcWEwbFNXTllFdkxqT3h0bTA1WGdhWk1UUzRFQW5ueWtVSFFtbVMyUXk?oc=5",
-      "source": "CMoney投資網誌",
-      "published": "2026-12-02T00:01+08:00",
-      "summary": "",
+      "published": "2026-12-02T11:22+08:00",
+      "summary": "即時中心／陳奕劭報導投資人對AI類股信心逐漸回升，標普500連續第三個交易日上漲，輝達及其他人工智慧概念股延續跌深反彈，美股主要指數週二（1日）收紅，受益上漲行情激勵，台股今（2）日開盤上漲1010.",
       "tags": []
     }
   ]
