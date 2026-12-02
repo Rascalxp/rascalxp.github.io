@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-02T16:31:07+08:00",
+  "updated": "2026-12-02T16:45:53+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "1de00b45d67def7eea4588d364348bca48546314",
+  "candidates_sig": "089cd12ae04e6738f5fecc4c2b1ca42565189a3c",
   "items": [
+    {
+      "title": "正文AI資料中心雙引擎啟動，明年營運展望正向",
+      "url": "https://tw.stock.yahoo.com/news/%E6%AD%A3%E6%96%87ai%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E9%9B%99%E5%BC%95%E6%93%8E%E5%95%9F%E5%8B%95-%E6%98%8E%E5%B9%B4%E7%87%9F%E9%81%8B%E5%B1%95%E6%9C%9B%E6%AD%A3%E5%90%91-084241694.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-02T16:42+08:00",
+      "summary": "【財訊快報／何美如報導】網通廠正文(4906)積極搶攻AI資料中心商機，高速光通訊模組即將開花結果，目標2028~2029年的年產能要衝高到1千萬支，OOBM（頻外管理）也量產出貨，預計占全年營收約一",
+      "tags": []
+    },
+    {
+      "title": "AI動能再啟，匯豐PLUS台灣AI動能主動式ETF 12/14-18展開募集",
+      "url": "https://tw.stock.yahoo.com/news/ai%E5%8B%95%E8%83%BD%E5%86%8D%E5%95%9F-%E5%8C%AF%E8%B1%90plus%E5%8F%B0%E7%81%A3ai%E5%8B%95%E8%83%BD%E4%B8%BB%E5%8B%95%E5%BC%8Fetf-12-14-18%E5%B1%95%E9%96%8B%E5%8B%9F%E9%9B%86-083513413.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-02T16:35+08:00",
+      "summary": "【財訊快報／記者劉居全報導】台股歷經11月修正後，評價與籌碼壓力逐步釋放，隨著企業獲利維持成長，加上年底作帳、資金回補及季節性行情，12月反彈條件正逐漸成形。匯豐投信旗下首檔主動式ETF「匯豐PLUS",
+      "tags": []
+    },
     {
       "title": "統一期貨：台股開高後賣壓湧現，終場由紅翻黑",
       "url": "https://tw.stock.yahoo.com/news/%E7%B5%B1-%E6%9C%9F%E8%B2%A8-%E5%8F%B0%E8%82%A1%E9%96%8B%E9%AB%98%E5%BE%8C%E8%B3%A3%E5%A3%93%E6%B9%A7%E7%8F%BE-%E7%B5%82%E5%A0%B4%E7%94%B1%E7%B4%85%E7%BF%BB%E9%BB%91-075856314.html",
@@ -17,15 +33,7 @@
       "url": "https://tw.stock.yahoo.com/news/%E8%B3%87%E6%9C%8D%E5%95%86%E6%99%BA%E9%80%9A%E7%A7%91%E5%89%B5%E6%9C%80%E9%AB%98%E7%A0%B8%E9%80%BE9%E5%84%84%E5%85%83-%E9%80%B2%E8%BB%8D%E9%A6%AC%E5%9C%8B%E6%8A%95%E8%B3%87ai%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83-074725830.html",
       "source": "Yahoo 股市",
       "published": "2026-12-02T15:47+08:00",
-      "summary": "前身為拉鍊場宏大拉鍊的資訊服務商智通科創（8932）日前董事會決議通過馬來西亞AIDC業者SKYVAST DATA策略投資案，進軍馬來西亞AIDC市場，專案預估投入上限為2,800萬美元（約新台幣9.",
-      "tags": []
-    },
-    {
-      "title": "輝達五千億美元高牆！DeepSeek開源昇騰 甩出118元單卡收益實證 華為概念股掀漲停潮",
-      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E4%BA%94%E5%8D%83%E5%84%84%E7%BE%8E%E5%85%83%E9%AB%98%E7%89%86-deepseek%E9%96%8B%E6%BA%90%E6%98%87%E9%A8%B0-%E7%94%A9%E5%87%BA118%E5%85%83%E5%96%AE%E5%8D%A1%E6%94%B6%E7%9B%8A%E5%AF%A6%E8%AD%89-%E8%8F%AF%E7%82%BA%E6%A6%82%E5%BF%B5%E8%82%A1%E6%8E%80%E6%BC%B2%E5%81%9C%E6%BD%AE-074016191.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-02T15:40+08:00",
-      "summary": "DeepSeek宣布開源DeepInfer，並公開950DT集群配置與V4.1 Flash實測數據 實測顯示平均98K Tokens重度推理場景下，P50首字時延277毫秒、P90 459毫秒，單卡每",
+      "summary": "前身為拉鍊廠宏大拉鍊的資訊服務商智通科創（8932）日前董事會決議通過馬來西亞AIDC業者SKYVAST DATA策略投資案，進軍馬來西亞AIDC市場，專案預估投入上限為2,800萬美元（約新台幣9.",
       "tags": []
     },
     {
@@ -34,14 +42,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-02T15:35+08:00",
       "summary": "（中央社記者曾仁凱台北2026年12月2日電）兆豐證券今天舉行2027年投資論壇，兆豐投顧董事長留政鈺表示，AI發展的大趨勢沒有改變，從上游最源頭的台積電CoWoS先進封裝產能，2027年的訂單都已定",
-      "tags": []
-    },
-    {
-      "title": "遠傳將前進台灣醫療科技展，AI科技點亮健康台灣",
-      "url": "https://tw.stock.yahoo.com/news/%E9%81%A0%E5%82%B3%E5%B0%87%E5%89%8D%E9%80%B2%E5%8F%B0%E7%81%A3%E9%86%AB%E7%99%82%E7%A7%91%E6%8A%80%E5%B1%95-ai%E7%A7%91%E6%8A%80%E9%BB%9E%E4%BA%AE%E5%81%A5%E5%BA%B7%E5%8F%B0%E7%81%A3-073458971.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-02T15:34+08:00",
-      "summary": "【財訊快報／記者劉居全報導】遠傳電信(4904)長期推動智慧醫療，力挺韌性台灣，已連續10年參加「台灣醫療科技展」，今年展期將於明（3）日登場，遠傳攜手亞東醫院，以「AI科技 點亮健康台灣 | 串聯醫",
       "tags": []
     },
     {
