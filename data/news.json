@@ -1,15 +1,31 @@
 {
-  "updated": "2026-12-02T16:01:09+08:00",
+  "updated": "2026-12-02T16:31:07+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "82d26227c11e78187415251cad95d9e49900ad43",
+  "candidates_sig": "1de00b45d67def7eea4588d364348bca48546314",
   "items": [
+    {
+      "title": "統一期貨：台股開高後賣壓湧現，終場由紅翻黑",
+      "url": "https://tw.stock.yahoo.com/news/%E7%B5%B1-%E6%9C%9F%E8%B2%A8-%E5%8F%B0%E8%82%A1%E9%96%8B%E9%AB%98%E5%BE%8C%E8%B3%A3%E5%A3%93%E6%B9%A7%E7%8F%BE-%E7%B5%82%E5%A0%B4%E7%94%B1%E7%B4%85%E7%BF%BB%E9%BB%91-075856314.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-02T15:58+08:00",
+      "summary": "【財訊快報／編輯部】川普提議政府入股輝達激勵晶片股強彈，台股開高後一度大漲，惟指數回到前高區獲利賣壓湧現，終場由紅翻黑；台積電獨木難撐，聯發科、台達電及川湖、穎崴等高價股重挫，貨櫃三雄相對強勢。綜觀法",
+      "tags": []
+    },
     {
       "title": "資服商智通科創最高砸逾9億元 進軍馬國投資AI資料中心",
       "url": "https://tw.stock.yahoo.com/news/%E8%B3%87%E6%9C%8D%E5%95%86%E6%99%BA%E9%80%9A%E7%A7%91%E5%89%B5%E6%9C%80%E9%AB%98%E7%A0%B8%E9%80%BE9%E5%84%84%E5%85%83-%E9%80%B2%E8%BB%8D%E9%A6%AC%E5%9C%8B%E6%8A%95%E8%B3%87ai%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83-074725830.html",
       "source": "Yahoo 股市",
       "published": "2026-12-02T15:47+08:00",
       "summary": "前身為拉鍊場宏大拉鍊的資訊服務商智通科創（8932）日前董事會決議通過馬來西亞AIDC業者SKYVAST DATA策略投資案，進軍馬來西亞AIDC市場，專案預估投入上限為2,800萬美元（約新台幣9.",
+      "tags": []
+    },
+    {
+      "title": "輝達五千億美元高牆！DeepSeek開源昇騰 甩出118元單卡收益實證 華為概念股掀漲停潮",
+      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E4%BA%94%E5%8D%83%E5%84%84%E7%BE%8E%E5%85%83%E9%AB%98%E7%89%86-deepseek%E9%96%8B%E6%BA%90%E6%98%87%E9%A8%B0-%E7%94%A9%E5%87%BA118%E5%85%83%E5%96%AE%E5%8D%A1%E6%94%B6%E7%9B%8A%E5%AF%A6%E8%AD%89-%E8%8F%AF%E7%82%BA%E6%A6%82%E5%BF%B5%E8%82%A1%E6%8E%80%E6%BC%B2%E5%81%9C%E6%BD%AE-074016191.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-02T15:40+08:00",
+      "summary": "DeepSeek宣布開源DeepInfer，並公開950DT集群配置與V4.1 Flash實測數據 實測顯示平均98K Tokens重度推理場景下，P50首字時延277毫秒、P90 459毫秒，單卡每",
       "tags": []
     },
     {
@@ -29,11 +45,19 @@
       "tags": []
     },
     {
-      "title": "看好內資接手成主流！兆豐投顧董座留政鈺：明年AI選股看「七大產業」",
-      "url": "https://tw.stock.yahoo.com/news/%E7%9C%8B%E5%A5%BD%E5%85%A7%E8%B3%87%E6%8E%A5%E6%89%8B%E6%88%90%E4%B8%BB%E6%B5%81%EF%BC%81%E5%85%86%E8%B1%90%E6%8A%95%E9%A1%A7%E8%91%A3%E5%BA%A7%E7%95%99%E6%94%BF%E9%88%BA%EF%BC%9A%E6%98%8E%E5%B9%B4ai%E9%81%B8%E8%82%A1%E7%9C%8B%E3%80%8C%E4%B8%83%E5%A4%A7%E7%94%A2%E6%A5%AD%E3%80%8D-071835341.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-02T15:18+08:00",
-      "summary": "兆豐證券今（2）日舉辦年度投資論壇，從全球總經、產業趨勢及台股投資策略三大面向，解析 2027 年市場展望與布局契機。兆豐投顧董事長留政鈺認為，內資接下來有望接棒成為主流，他同步也點名7大AI布局產業",
+      "title": "AI算力延伸至外太空！燿華連3漲停、元晶亮燈！千金股高力逆勢鎖漲停 ｜口袋日報｜2026.12.02",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HUXR0SFVwVGNFNFlISENrNzY4MnJ5VTEtWDZVRmVRU0hSN1B3bG1Cdk1jZVI4WGlXSVJmNzVPeUdzR1VJaEdhNnlGM0J0ZlFPdU1RUjJqeDd0bVZGZS1tRg?oc=5",
+      "source": "口袋證券",
+      "published": "2026-12-02T15:15+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "台股開盤／台積電大漲65元！台股狂漲近千點 AI概念股全面搶攻",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPSkZPbU1qWFV2alh5Vk5aMV95c0tlX21FX3B4Q2lvb2VsZlM3R3BIc2RXelRnQ0YxVy1pNHpMM3NyTExQX2pqeFRERXJBSWNob2phUzZvZlZzR3dzTTZfY3p4cFNKNDJoYkdNWTlVZ2N4eW52eEZ6ZEppQndwaUhUWk5DY3VmbHM4MndSN0lQWWx6aWhNOFdaVTNCZG9sWlU2Uk1WbGZXdEJxMlJlNkJjN0xhS0Y1V2J5VThBZXlnYnp1OHBhV2wyaWRnakUyX245OEJXM0hzR1dvcWFzQ2FGRzF1bEhnVUNkVzJwWlVpSUtnMVR0TmJLczZMMkstN1JJc3R6SnNKRGlBZGVGMzZvbGt3YmhOMlBJOThpcUM5M3hYSlNRODB1VzBWOFV1cnRaeTNHMXBud0VHX0NiRHlzRzRWWjBySk5GRTVLdGtNa1RxZ2NpYldmekFaQ3EtVjFjX0pvdDEzWHJzVDlDdkZvSG9QVmI2em95cjVseg?oc=5",
+      "source": "Yahoo新聞",
+      "published": "2026-12-02T15:14+08:00",
+      "summary": "",
       "tags": []
     },
     {
@@ -45,43 +69,19 @@
       "tags": []
     },
     {
+      "title": "301 232關稅豁免 老AI股強彈攻季線 相關台廠供應鏈遭錯殺 跌深就是最大利多",
+      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNOXhwNnpoQ1V0M3EzUC0tcFloQlMyaDdKZUVWQmRBcmR4MG4teXNESDRUZDBQRjR6ejVOb0VBZTNrNVFRWFlwdm85eUIzX2paYXVyQ0hDV0xnc2NOaDY5NVgxX29CTHJ2NUJsdm9VNS04WTd6bkp6cWtxQzJNWHBQT3NoUnRXRzVQaVc2OU5HcE1ESVdlRVdCVGJpcU5VNFNvZFVLbkh4bDRuNVlCcXN6R0pDVlp3ZVZ4VXh2UkZtbFJhWGhWa2hCZmVPZ2JfSG5HZEVjV2ZmM3ZRSmE1NnVIenFrRm9CS3BEY1BIZ1BoTk42eGdpZkFtb1B5NE9BOVE1NlB2LVBwb3ZWSVRHTVVoOHhTTTVMc0hQUTdMRU95UHVaVHg3NkEzaThvNjk3Y1lkTzdoWFN6cHM3QVlKYXF6ZFFsT3FTWlkyXzZINUx2UkJEejRJQ2pHMFpOWkN1aDZRVFVKZEVYdGoxMkhTRHE3eThSUnZVQVliY2tkVTRKMjVIbFZiSmIwek9HaU1lb1FJS0pqaDBKV29wSHNOb2U3MmxGQWVCOEI2OVJSejRqS3pOUExrOEE1LVNiYk5GUQ?oc=5",
+      "source": "台灣好新聞",
+      "published": "2026-12-02T15:01+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "盤後／台股盤中震幅超1700點 跌288點戰犯曝",
       "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E7%9B%A4%E4%B8%AD%E9%9C%87%E5%B9%85%E8%B6%851700%E9%BB%9E-%E8%B7%8C288%E9%BB%9E%E6%88%B0%E7%8A%AF%E6%9B%9D-070100402.html",
       "source": "Yahoo 股市",
       "published": "2026-12-02T15:01+08:00",
       "summary": "台股今日開高走低震盪劇烈，盤中高低點差距逾1700點，終場下跌288點收41252點，短線偏多格局面臨考驗。國際方面，輝達攜手SpaceX布局太空AI基礎設施，機器人產業迎來技術突破契機並面臨出口管制",
-      "tags": []
-    },
-    {
-      "title": "大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市",
-      "url": "https://news.cnyes.com/news/id/6678132",
-      "source": "鉅亨網",
-      "published": "2026-12-02T14:42+08:00",
-      "summary": "大大寬頻(7901-TW)今(2)日指出，配合初次上市前公開承銷，將於12月3日至7日展開競價拍賣，競拍底價為每股48.6元，最低每標單位為1仟股，於12月9日開標。公開申購期間為12月8日至10日，預計12月14日抽籤，12月18日掛牌上",
-      "tags": []
-    },
-    {
-      "title": "黃仁勳聽證會後賣壓出籠 現在要買? 還是要賣會比較好?",
-      "url": "https://news.cnyes.com/news/id/6678127",
-      "source": "鉅亨網",
-      "published": "2026-12-02T14:33+08:00",
-      "summary": "台股12/2開高走低重挫近1800點，市場擔心黃仁勳12/3參議院聽證會與12/4美國11月非農數據。 黃仁勳先前提交5頁聲明，重點為美國AI霸權、反對過度出口限制、輝達未違法，並回應晶片走私與洩密疑雲。 12月歷史上漲機率達80%，作帳可",
-      "tags": []
-    },
-    {
-      "title": "「台股明年上看5.5萬點！」富邦投顧董座看多 點名金融、AI「6大布局重點」",
-      "url": "https://tw.stock.yahoo.com/news/%E3%80%8C%E5%8F%B0%E8%82%A1%E6%98%8E%E5%B9%B4%E4%B8%8A%E7%9C%8B55%E8%90%AC%E9%BB%9E%EF%BC%81%E3%80%8D%E5%AF%8C%E9%82%A6%E6%8A%95%E9%A1%A7%E8%91%A3%E5%BA%A7%E7%9C%8B%E5%A4%9A-%E9%BB%9E%E5%90%8D%E9%87%91%E8%9E%8D%E3%80%81ai%E3%80%8C6%E5%A4%A7%E5%B8%83%E5%B1%80%E9%87%8D%E9%BB%9E%E3%80%8D-062042858.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-02T14:20+08:00",
-      "summary": "富邦金控今（2）日舉辦「2027富邦財經趨勢論壇」，以「AI投資大檢驗：困局、分化與新贏家」為題展望明年市況。富邦投顧董事長陳奕光會中預估，2027年台股目標指數上看55,000點，並點名選股可鎖定6",
-      "tags": []
-    },
-    {
-      "title": "台股開高走低收跌288點 機器人概念股走強",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%96%8B%E9%AB%98%E8%B5%B0%E4%BD%8E%E6%94%B6%E8%B7%8C288%E9%BB%9E-%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%A6%82%E5%BF%B5%E8%82%A1%E8%B5%B0%E5%BC%B7-061322803.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-02T14:13+08:00",
-      "summary": "（中央社記者何秀玲台北2日電）台股今天開高走低，早盤最高來到42655.36點，上漲逾千點，隨後震盪走低，最低下探40884.15點，高低震盪逾1700點，終場下跌288.03點，收41252.01點",
       "tags": []
     }
   ]
