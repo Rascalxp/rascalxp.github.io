@@ -1,24 +1,22 @@
 {
   "chips": {
-    "time": "2026-12-03T15:30:41+08:00",
+    "time": "2026-12-03T15:45:32+08:00",
     "ok": true,
     "errors": []
   },
   "news": {
-    "time": "2026-12-03T15:31:00+08:00",
+    "time": "2026-12-03T15:45:52+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-03T15:30:57+08:00",
+    "time": "2026-12-03T15:45:48+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-03T15:30:52+08:00",
+    "time": "2026-12-03T15:45:44+08:00",
     "ok": true,
-    "errors": [
-      "上市公司基本資料抓取失敗，改用快取：HTTPSConnectionPool(host='openapi.twse.com.tw', port=443): Max retries exceeded with url: /v1/opendata/t187ap03_L (Caused by NameResolutionError(\"HTTPSConnection(host='openapi.twse.com.tw', port=443): Failed to resolve 'openapi.twse.com.tw' ([Errno -2] Name or service not known)\"))"
-    ]
+    "errors": []
   }
 }
