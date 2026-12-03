@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T16:45:52+08:00",
+  "updated": "2026-12-03T16:59:46+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "82bce235bd51631f79f8c080c2f79d3bdaadecc7",
+  "candidates_sig": "b37e491082b7586b537453d299795b8a54dea2c2",
   "items": [
     {
       "title": "12月台股ETF除息潮來了！16檔接力登場 人氣王00919年化配息率17%",
@@ -10,6 +10,22 @@
       "source": "鉅亨網",
       "published": "2026-12-03T16:40+08:00",
       "summary": "2026年走到最後一個月份，12月依舊有多檔重量級台股ETF公告配息，備受市場關注，統計至月底前，有16檔ETF將陸續除息，包括00919、00918、00401A、00921、00943、00929等六檔產品之年化配息率都超過一成，其中又",
+      "tags": []
+    },
+    {
+      "title": "輝達攜手台廠擴大在美製造 估創30萬工作機會",
+      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%94%9C%E6%89%8B%E5%8F%B0%E5%BB%A0%E6%93%B4%E5%A4%A7%E5%9C%A8%E7%BE%8E%E8%A3%BD%E9%80%A0-%E4%BC%B0%E5%89%B530%E8%90%AC%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%9C%83-083826847.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-03T16:38+08:00",
+      "summary": "商傳媒｜何映辰／台北報導AI 晶片龍頭輝達宣布將攜手供應鏈夥伴，擴大在美國境內的運算系統與關鍵零組件生產規模。這項擴產倡議預計將在美國創造超過 30 萬個製造業工作機會，並帶動高達 5,000 億美元",
+      "tags": []
+    },
+    {
+      "title": "AI挹注客貨運雙強 長榮航評估巴塞隆納、赫爾辛基航點",
+      "url": "https://tw.stock.yahoo.com/news/ai%E6%8C%B9%E6%B3%A8%E5%AE%A2%E8%B2%A8%E9%81%8B%E9%9B%99%E5%BC%B7-%E9%95%B7%E6%A6%AE%E8%88%AA%E8%A9%95%E4%BC%B0%E5%B7%B4%E5%A1%9E%E9%9A%86%E7%B4%8D-%E8%B5%AB%E7%88%BE%E8%BE%9B%E5%9F%BA%E8%88%AA%E9%BB%9E-083125075.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-03T16:31+08:00",
+      "summary": "（中央社記者江明晏德里2026年12月3日電）長榮航空(2618)總經理孫嘉明表示，看好明年旅運需求續強、票價持穩，AI除了創造商務客流，也帶動貨運持續暢旺；但全球航太供應鏈瓶頸未解，「搶飛機之外，還",
       "tags": []
     },
     {
@@ -45,14 +61,6 @@
       "tags": []
     },
     {
-      "title": "「MEGA」發威，磐儀業績高飛，強攻機器人/無人機/低軌衛星商機",
-      "url": "https://tw.stock.yahoo.com/news/mega-%E7%99%BC%E5%A8%81-%E7%A3%90%E5%84%80%E6%A5%AD%E7%B8%BE%E9%AB%98%E9%A3%9B-%E5%BC%B7%E6%94%BB%E6%A9%9F%E5%99%A8%E4%BA%BA-%E7%84%A1%E4%BA%BA%E6%A9%9F-075232311.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-03T15:52+08:00",
-      "summary": "【財訊快報／記者王宜弘報導】IPC廠磐儀(3594)獲聯發科(2454)、樺漢(6414)、技嘉(2376)以及威剛(3260)四大金剛加持，強攻邊緣AI、機器人、無人機以及低軌衛星商機，MEGA(四",
-      "tags": []
-    },
-    {
       "title": "台股強彈軋空手！怕追高？12月行情鎖定「低基期補漲股」",
       "url": "https://news.cnyes.com/news/id/6679266",
       "source": "鉅亨網",
@@ -74,14 +82,6 @@
       "source": "鉅亨網",
       "published": "2026-12-03T15:29+08:00",
       "summary": "統一證券今辦2027展望會，指明年上半年AI恐有資金鏈風險，市場態度偏「緩」。 呂政道稱聯準會非無限供資，利率下不來需求難上去，CSP建資料中心成本升、台廠庫存也不低。",
-      "tags": []
-    },
-    {
-      "title": "美股AI概念股走跌！台股震盪小跌2百餘點又翻紅漲逾500點",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxONzVhZmRYSlBjSkQ5aFNjMWhDUEpyaVgySTJNVDFycy00OThpOU0yZElCS205elctOFYxeWJRTF85REtfUnBZNHFPeHZtSnExSE9FNy1ILWUwR21LdWxjd0lpMVJ0X0tlajJrdE54RnZWNEppMVdLRW13MEJFY1ozTXF3TGlZNnlncWJtNlhmREhYNTVEV293T3pNT2JYWTJURXhtbUR4dHpLSThlV2xfTkxHano5ZWRENUptRzJpblkwcVZWMkU4TGE5VWllbWdEV09xbUdpbWlBQzBRRFpGX19OQk9fZnNCTU5jX3dKeGgwMGNwanNMR09hUU1UZnRzYVRQUHZRN0tMSFFVSzV1VS1lQlZhNnVfQmVCb3AwZVJwVlIxdkkzVC1waGs1VTdIZDFHSG9LcjFJZGNx?oc=5",
-      "source": "Yahoo新聞",
-      "published": "2026-12-03T15:17+08:00",
-      "summary": "",
       "tags": []
     }
   ]
