@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-04T16:31:01+08:00",
+  "updated": "2026-12-04T16:45:55+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "41299f0970f8134b5fdf7cf1264bc054c58ec878",
+  "candidates_sig": "6c11f651e8532ba6d06e29a935e7253000300c7e",
   "items": [
+    {
+      "title": "黃仁勳承認晶片遭走私！台廠會被波及？陳重銘揭「3大關鍵」",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TNmg4VHNmWmhMUmVPazhHLTVsUGVPNUpKSmFMdkVGd2M5Q1p4dEwxSlNGTWtxeEVjclNGQUZWUkNpR2VYd0xpODVrUQ?oc=5",
+      "source": "三立新聞",
+      "published": "2026-12-04T16:35+08:00",
+      "summary": "",
+      "tags": []
+    },
     {
       "title": "二哥聯電11月營收249.5億元 創歷年同期次高",
       "url": "https://tw.stock.yahoo.com/news/%E4%BA%8C%E5%93%A5%E8%81%AF%E9%9B%BB11%E6%9C%88%E7%87%9F%E6%94%B62495%E5%84%84%E5%85%83-%E5%89%B5%E6%AD%B7%E5%B9%B4%E5%90%8C%E6%9C%9F%E6%AC%A1%E9%AB%98-082151279.html",
@@ -18,6 +26,14 @@
       "source": "Yahoo 股市",
       "published": "2026-12-04T16:18+08:00",
       "summary": "科技股經歷連週賣壓修正後，許多AI概念股的預估本益比大幅下滑，讓人忍不住想趁機撿便宜，但這波估值下修究竟是難得買點還是陷阱？外媒警告，輝達本益比降至9.8倍恐只是海市蜃樓，引爆市場熱議。",
+      "tags": []
+    },
+    {
+      "title": "聯電11月營收249.5億創同期新高 前11月超越去年全年",
+      "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BB11%E6%9C%88%E7%87%9F%E6%94%B6249-5%E5%84%84%E5%89%B5%E5%90%8C%E6%9C%9F%E6%96%B0%E9%AB%98-%E5%89%8D11%E6%9C%88%E8%B6%85%E8%B6%8A%E5%8E%BB%E5%B9%B4%E5%85%A8%E5%B9%B4-080901118.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-04T16:09+08:00",
+      "summary": "晶圓代工大廠聯電4日公布11月營收，受惠22奈米特殊製程與AI應用需求強勁，2026年11月合併營收達249.5億元，雖較10月微幅月減0.98％，仍年增17.5％，改寫歷年同期新高；累計前11月合併",
       "tags": []
     },
     {
@@ -45,18 +61,10 @@
       "tags": []
     },
     {
-      "title": "台灣福雷電子1158億擴高雄產能 根留台灣最大案",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%81%A3%E7%A6%8F%E9%9B%B7%E9%9B%BB%E5%AD%901158%E5%84%84%E6%93%B4%E9%AB%98%E9%9B%84%E7%94%A2%E8%83%BD-%E6%A0%B9%E7%95%99%E5%8F%B0%E7%81%A3%E6%9C%80%E5%A4%A7%E6%A1%88-074558318.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-04T15:45+08:00",
-      "summary": "（中央社記者曾筠庭台北2026年12月4日電）投資台灣事務所今天通過日月光集團旗下「台灣福雷電子」擴大投資案，台灣福雷電子因應生成式AI、GPU等應用快速發展，帶動高階封測需求持續升溫，此次規劃投資新",
-      "tags": []
-    },
-    {
       "title": "盤後／黃仁勳作證台股跌1079點 小資改買ETF等20檔",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lNmRmaVJhRk5JMnpzdEV6OGpGQWhoTXB0WWFRcmNHb29MYm9JcTV0ek5DMjgyTkxMNkItNVlnbktaTTB0ZDdNNTZiOA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GRVFPTmYyNWt4SVExaHlIcWhGUDc2czZHc055WDcyV2dQSVY4N0VOdDNvZkdmbWxjb2t4eVFXU1NUSjNPVmlQbi1rTQ?oc=5",
       "source": "三立新聞",
-      "published": "2026-12-04T15:44+08:00",
+      "published": "2026-12-04T15:48+08:00",
       "summary": "",
       "tags": []
     },
@@ -74,14 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-04T15:29+08:00",
       "summary": "台積電本波股災一度下探1970元，自高點跌幅約24%，由於輝達執行長黃仁勳風波衝擊，美國持續收緊對大陸晶片出口管制、全球AI產業投資前景出現變數，加上地緣政治風險升高，種種不確定因素導致外資撤出台積電",
-      "tags": []
-    },
-    {
-      "title": "統一期貨：非農公布前市場轉趨觀望，台股震盪收低、外資偏空操作",
-      "url": "https://tw.stock.yahoo.com/news/%E7%B5%B1-%E6%9C%9F%E8%B2%A8-%E9%9D%9E%E8%BE%B2%E5%85%AC%E5%B8%83%E5%89%8D%E5%B8%82%E5%A0%B4%E8%BD%89%E8%B6%A8%E8%A7%80%E6%9C%9B-%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA%E6%94%B6%E4%BD%8E-%E5%A4%96%E8%B3%87%E5%81%8F%E7%A9%BA%E6%93%8D%E4%BD%9C-072357667.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-04T15:23+08:00",
-      "summary": "【財訊快報／編輯部】黃仁勳聽證會坦承錯誤、川普力挺態度鬆動，加上週選結算與今晚非農公布前觀望，台股開高走低、終場跌勢擴大，電子權值與AI概念股重挫，僅資安族群受惠後量子密碼需求及電信股逆勢走強。綜觀法",
       "tags": []
     }
   ]
