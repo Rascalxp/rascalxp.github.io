@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-04T20:10:53+08:00",
+  "updated": "2026-12-04T23:54:51+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "e024980287c5c3c5090ecc11958019c238d3a943",
+  "candidates_sig": "94488be9e4d4aaea64f1842e646f22d0a3cad47b",
   "items": [
     {
-      "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
-      "url": "https://news.cnyes.com/news/id/6680703",
+      "title": "川普將赴台積電亞利桑那廠會魏哲家 稱沒看到黃仁勳違法跡象",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%B0%87%E8%B5%B4%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%BB%A0%E6%9C%83%E9%AD%8F%E5%93%B2%E5%AE%B6-%E7%A8%B1%E6%B2%92%E7%9C%8B%E5%88%B0%E9%BB%83%E4%BB%81%E5%8B%B3%E9%81%95%E6%B3%95%E8%B7%A1%E8%B1%A1-151632896.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-04T23:16+08:00",
+      "summary": "（中央社記者侯姿瑩華盛頓4日專電）美國總統川普今天將前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。他在出發前表示，將會晤台積電董事長暨總裁魏哲家，魏哲家被視為製造晶片的最頂尖人物；川普也說，沒看到輝達",
+      "tags": []
+    },
+    {
+      "title": "川普赴台積電亞利桑那廠動土「證實見魏哲家」 白宮：黃仁勳不同行",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E8%B5%B4%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%BB%A0%E5%8B%95%E5%9C%9F-%E8%AD%89%E5%AF%A6%E8%A6%8B%E9%AD%8F%E5%93%B2%E5%AE%B6-%E7%99%BD%E5%AE%AE-%E9%BB%83%E4%BB%81%E5%8B%B3%E4%B8%8D%E5%90%8C%E8%A1%8C-151000010.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-04T23:10+08:00",
+      "summary": "美國總統川普4日啟程前往亞利桑那州視察台積電廠區，並透露將與負責製造晶片的台積電董事長暨總裁魏哲家會面。此外，一度傳出輝達執行長黃仁勳會一起在鳳凰城出席活動，美國白宮官員予以否認。",
+      "tags": []
+    },
+    {
+      "title": "美股四大指數早盤1紅3黑「費半崩5.9%」！輝達重挫逾7%、META逆勢上漲 台積電ADR跌4%",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E6%97%A9%E7%9B%A41%E7%B4%853%E9%BB%91-%E8%B2%BB%E5%8D%8A%E5%B4%A95-9-%E8%BC%9D%E9%81%94%E9%87%8D%E6%8C%AB%E9%80%BE7-meta%E9%80%86%E5%8B%A2%E4%B8%8A%E6%BC%B2-145000133.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-04T22:50+08:00",
+      "summary": "[FTNN新聞網]記者王凱暄／綜合報導美國勞工統計局稍早公布11月非農就業人數爆冷減少6000人，遠低於市場所預期的增加9萬人，另外，失業率則降至4.0%，令聯準會...",
+      "tags": []
+    },
+    {
+      "title": "英特爾EMIB如何與台積電CoWoS競爭？Mark Gardner：組裝省一道工序、客戶有三家HBM可選擇",
+      "url": "https://tw.news.yahoo.com/%E8%8B%B1%E7%89%B9%E7%88%BEemib%E5%A6%82%E4%BD%95%E8%88%87%E5%8F%B0%E7%A9%8D%E9%9B%BBcowos%E7%AB%B6%E7%88%AD-mark-gardner-%E7%B5%84%E8%A3%9D%E7%9C%81-%E9%81%93%E5%B7%A5%E5%BA%8F-143443270.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-04T22:34+08:00",
+      "summary": "同樣要把運算晶片和高頻寬記憶體（HBM）整合進AI加速器，英特爾（Intel，NASDAQ：INTC）的EMIB，如何與台積電（2330）CoWoS競爭？面對媒體追問互連密度、成本、良率與封裝尺寸等問",
+      "tags": []
+    },
+    {
+      "title": "深耕台灣拓展國際 賴清德：讓世界看見台灣更多品牌",
+      "url": "https://tw.stock.yahoo.com/news/%E6%B7%B1%E8%80%95%E5%8F%B0%E7%81%A3%E6%8B%93%E5%B1%95%E5%9C%8B%E9%9A%9B-%E8%B3%B4%E6%B8%85%E5%BE%B7-%E8%AE%93%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A6%8B%E5%8F%B0%E7%81%A3%E6%9B%B4%E5%A4%9A%E5%93%81%E7%89%8C-135010463.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-04T21:50+08:00",
+      "summary": "總統賴清德今（4）日晚間出席「台灣連鎖加盟促進協會第13屆第1次會員大會」時表示，面對新時代的挑戰，政府會做大家的堅實後盾，透過推動「AI新十大建設」、「支持及壯大中小微企業方案」及深化國際經貿合作，",
+      "tags": []
+    },
+    {
+      "title": "太空資料中心是什麼？SpaceX 百萬顆衛星獲 FCC 核准，昇達科、華通等台廠誰真正受惠？｜產業熱話",
+      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxNR1l0cFh4TTJKOWx5Y3lTX09vMkJFYjFlTGVpQzZabnlOR0lEZ2t3dDZxRHFzSnYzaEJiRFRFbVNQOUpBcUlhd3JfSzJiclJiZ0RxdG9mLVY5WnhhUFIxM1B1UDlDX1U0ZHJFNkFSUWUtUU9oVjdybUtKbnhKYl9NaDF6cWdSdTBQUU9COFRWMGxCNkw2MlVsVmM5SDQ2YmJkcmVDY1hxSjB3bkg2cUVGLWg3d3RIdHZlTlR2RGVMZ1dueFVpQ21neHlaNThONlRrWnJyUnVBV1lmcHllczlqTGttRFh4Z3RybF9pOVVkVlZJZlg1aEZvNlF0cWhmbXhSYWdaTXhIOFo4a3BQQ0xKX0g0bGJ2R3IydUwzRF9zd3Bva1ZNSi0tWjBpV1RDbld4MjFEMmM4NWNUV0tlckRQcG1sN2ZuV2lnMzV1NFEwRndlMGh2Q1JCS2kxSEUzdXQ2MWJVYlVDWW5rdnBKc2UxM29hQlFGQzljaE1mamdNWWQ0NU91ckxUZFd0MW9ZS240Z0Z0azFJYXp1dXh0bi1IcERxQjNhLXh1RjlTSG1ScjJyRmJRU0JaTzRYODBIdDhHTThPTXAtYTlIQ2YzdWp2MDNCa2I2NW12ME5nTU1ucDYxRmR5clpMbkxQQlR2Ulp5UEhRS0haYmJBZ0M2LS1zMk5LY0h2cnFoY0xqaVdDRXltRWM2Ry1id3NIMy1aaWdjc0xyTTBiSTVmY0U?oc=5",
+      "source": "永豐金證券",
+      "published": "2026-12-04T21:33+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "台股下周一新增3檔處置股！「這檔散熱」近6日飆漲33%入列 聯一光處置期間到15日",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8-%E6%96%B0%E5%A2%9E3%E6%AA%94%E8%99%95%E7%BD%AE%E8%82%A1-%E9%80%99%E6%AA%94%E6%95%A3%E7%86%B1-%E8%BF%916%E6%97%A5%E9%A3%86%E6%BC%B233-%E5%85%A5%E5%88%97-131500467.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-04T21:15+08:00",
+      "summary": "[FTNN新聞網]記者王凱暄／綜合報導證交所、櫃買中心於今（4）日公布新一波處置名單，共有3檔個股位列名單上，包括散熱廠高力（8996）、軟體公司騰雲（6870）...",
+      "tags": []
+    },
+    {
+      "title": "台積電亞利桑那擴建典禮將登場！黃仁勳可能不來了 五大觀察重點一次看",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E6%93%B4%E5%BB%BA%E5%85%B8%E7%A6%AE%E5%B0%87%E7%99%BB%E5%A0%B4-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8F%AF%E8%83%BD%E4%B8%8D%E4%BE%86%E4%BA%86-%E4%BA%94%E5%A4%A7%E8%A7%80%E5%AF%9F%E9%87%8D%E9%BB%9E-%E6%AC%A1%E7%9C%8B-124700285.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-04T20:47+08:00",
+      "summary": "晶圓代工龍頭台積電（2330）美國擴產再迎重要里程碑，將於美國時間今（4）日舉行亞利桑那州廠擴建慶祝典禮暨第五期工程動土典禮，正式啟動今年新購置的南區用地開發計畫。根據白宮公布的行程，美國總統川普將於",
+      "tags": []
+    },
+    {
+      "title": "【鋒燦晶算師】黃仁勳聽證會遭圍剿、美股23小時交易將上路！專家示警台股「暴漲暴跌成常態」：套牢千萬別攤平！",
+      "url": "https://tw.stock.yahoo.com/news/%E9%8B%92%E7%87%A6%E6%99%B6%E7%AE%97%E5%B8%AB-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E9%81%AD%E5%9C%8D%E5%89%BF-%E7%BE%8E%E8%82%A123%E5%B0%8F%E6%99%82%E4%BA%A4%E6%98%93%E5%B0%87%E4%B8%8A%E8%B7%AF-%E5%B0%88%E5%AE%B6%E7%A4%BA%E8%AD%A6%E5%8F%B0%E8%82%A1-%E6%9A%B4%E6%BC%B2%E6%9A%B4%E8%B7%8C%E6%88%90%E5%B8%B8%E6%85%8B-123100966.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-04T20:31+08:00",
+      "summary": "[FTNN新聞網]財經中心／綜合報導台股經歷11月慘烈下殺、單日市值一度蒸發「一個鴻海」後，市場信心尚未完全恢復，近期更因輝達（NVIDIA）執行長黃仁勳回歸後...",
+      "tags": []
+    },
+    {
+      "title": "鴻海承租鈺德桃園華亞廠房 擴大在台AI產能布局",
+      "url": "https://news.cnyes.com/news/id/6680689",
       "source": "鉅亨網",
-      "published": "2026-12-04T19:53+08:00",
-      "summary": "投審會今核准9件重大投資，僑外投資5件約604億7448萬元、對外投資4件約23億1269萬5039美元。 沃旭集團3案合計注資520億元居僑外投資首位；高通以約25億7450萬元併購見臻科技。 台積電斥資約18.8億美元與Sony在日本合",
-      "tags": []
-    },
-    {
-      "title": "營收速報 - 營邦(3693)11月營收20.47億元年增率高達432.63％",
-      "url": "https://news.cnyes.com/news/id/6680742",
-      "source": "鉅亨網",
-      "published": "2026-12-04T19:51+08:00",
-      "summary": "營邦(3693-TW)今天公告2026年11月營收為新台幣20.47億元，年增率432.63%，月增率3.76%。 今年1-11月累計營收為121.46億元，累計年增率76.5%。 最新價為510元，近5日股價上漲10.03%，相關電腦及週",
-      "tags": []
-    },
-    {
-      "title": "台股跌千餘點撐住4萬點 黃仁勳聽證會後看川普怎麼說",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E5%8D%83%E9%A4%98%E9%BB%9E%E6%92%90%E4%BD%8F4%E8%90%AC%E9%BB%9E-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E5%BE%8C%E7%9C%8B%E5%B7%9D%E6%99%AE%E6%80%8E%E9%BA%BC%E8%AA%AA-115107797.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-04T19:51+08:00",
-      "summary": "永豐投顧分析，儘管美國國會聽證看似嚴厲，但川普似乎信心滿滿的為輝達黃仁勳背書，如果能夠高舉輕放，則十二月是共和黨完全執政的最後空窗期，應該有不錯的表現空間。個股類股表現方面，AI股基本上全面反彈。首先",
-      "tags": []
-    },
-    {
-      "title": "樺漢(6414)入股檳城PCB組裝廠因應客戶多地生產需求",
-      "url": "https://news.cnyes.com/news/id/6680698",
-      "source": "鉅亨網",
-      "published": "2026-12-04T19:30+08:00",
-      "summary": "2026年12月04日（優分析／產業數據中心報導）⸺ 樺漢(6414-TW)透過馬來西亞子公司，以591萬馬幣認購檳城電子製造商Innospec的新股，交易完成後將持股30%，原母公司Kobay Technology仍持有70%。樺漢不是從",
-      "tags": []
-    },
-    {
-      "title": "鴻海取鈺德桃園廠房使用權 估擴AI伺服器生產",
-      "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B7%E5%8F%96%E9%88%BA%E5%BE%B7%E6%A1%83%E5%9C%92%E5%BB%A0%E6%88%BF%E4%BD%BF%E7%94%A8%E6%AC%8A-%E4%BC%B0%E6%93%B4ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E7%94%9F%E7%94%A2-112800049.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-04T19:28+08:00",
-      "summary": "（中央社記者鍾榮峰台北2026年12月4日電）鴻海(2317)晚間公告，向鈺德科技取得桃園龜山部分廠房不動產使用權資產，交易金額約新台幣3.87億元，交易單位約7486坪，鴻海指出主要目的為營運需求。",
-      "tags": []
-    },
-    {
-      "title": "雙鴻11月營收年增7成 首度衝破40億元大關",
-      "url": "https://tw.stock.yahoo.com/news/%E9%9B%99%E9%B4%BB11%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E7%E6%88%90-%E9%A6%96%E5%BA%A6%E8%A1%9D%E7%A0%B440%E5%84%84%E5%85%83%E5%A4%A7%E9%97%9C-111652581.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-04T19:16+08:00",
-      "summary": "（中央社記者曾仁凱台北2026年12月4日電）散熱大廠雙鴻(3324)今天公布11月營收新台幣41.86億元，年增71.23%，也比10月成長24.1%，超越今年7月寫下的歷史高點37.65億元，改寫",
-      "tags": []
-    },
-    {
-      "title": "川普親赴動土！台積電2650億美元美國布局再推進 下一站瞄準德州",
-      "url": "https://news.cnyes.com/news/id/6680687",
-      "source": "鉅亨網",
-      "published": "2026-12-04T19:13+08:00",
-      "summary": "川普將出席台積電亞利桑那州鳳凰城園區第五期擴建動土典禮，凸顯美國推動先進半導體製造回流。 台積電美國總投資增至2,650億美元，亞利桑那州布局將涵蓋12座晶圓與先進封裝設施、1座研發中心。 台積電也評估擴張至德州，並與馬斯克談Terafab",
-      "tags": []
-    },
-    {
-      "title": "日月光集團砸1158億擴高雄產線 AI封測商機經濟部給過",
-      "url": "https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%88%E5%85%89%E9%9B%86%E5%9C%98%E7%A0%B81158%E5%84%84%E6%93%B4%E9%AB%98%E9%9B%84%E7%94%A2%E7%B7%9A-ai%E5%B0%81%E6%B8%AC%E5%95%86%E6%A9%9F%E7%B6%93%E6%BF%9F%E9%83%A8%E7%B5%A6%E9%81%8E-111040471.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-04T19:10+08:00",
-      "summary": "因應AI的高階封測需求，日月光集團旗下「台灣福雷電子」申請根留台灣方案，提出1158億元在高雄投資，擴充高階封測產能。經濟部投資台灣事務所聯審會議今(4)審查通過，助攻AI產業快速成長帶來的市場商機。",
-      "tags": []
-    },
-    {
-      "title": "日本高專年逾千人來台交流 半導體、AI成合作重點",
-      "url": "https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%AC%E9%AB%98%E5%B0%88%E5%B9%B4%E9%80%BE%E5%8D%83%E4%BA%BA%E4%BE%86%E5%8F%B0%E4%BA%A4%E6%B5%81-%E5%8D%8A%E5%B0%8E%E9%AB%94-ai%E6%88%90%E5%90%88%E4%BD%9C%E9%87%8D%E9%BB%9E-110147571.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-04T19:01+08:00",
-      "summary": "（中央社記者陳至中台北2026年12月4日電）教育部今天表示，日本的高等專門學校（高專）去年派遣4737人到海外研修或實習，約1/4來到台灣。台日兩國技職近年都加強AI、半導體人才培育，夥伴關係相當堅",
-      "tags": []
-    },
-    {
-      "title": "摩根大通看好台、韓持續受惠AI投資擴張",
-      "url": "https://tw.stock.yahoo.com/news/%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E7%9C%8B%E5%A5%BD%E5%8F%B0-%E9%9F%93%E6%8C%81%E7%BA%8C%E5%8F%97%E6%83%A0ai%E6%8A%95%E8%B3%87%E6%93%B4%E5%BC%B5-110043720.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-04T19:00+08:00",
-      "summary": "（中央社首爾2026年12月4日綜合外電報導）韓國財經媒體BusinessKorea報導，摩根大通集團（JPMorgan）將韓國與台灣列為人工智慧（AI）投資的重要供應鏈國家，長期來看兩國將持續受惠於",
+      "published": "2026-12-04T20:17+08:00",
+      "summary": "鴻海(2317-TW)擴大桃園華亞科技園區廠房布局，今(4)日公告向鈺德科技(3050-TW)取得不動產使用權資產，承租位於桃園龜山華亞的廠房，使用權資產交易金額為3.87億元，租期共5年，租金總額約4.25億元，外界推估，將用於擴充AI相",
       "tags": []
     }
   ]
