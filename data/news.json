@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-05T20:10:55+08:00",
+  "updated": "2026-12-05T21:12:41+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "2fcd7406d8f70433a3ce6c8dec81d700d7586920",
+  "candidates_sig": "65e5c1beceb5b2ef8fa14d25310718f778d62043",
   "items": [
+    {
+      "title": "股票套牢3~5成不敢看？大戶私下都在做這招！分析師公開「小資金期貨避險術」：不砍股票也能把錢賺回來！",
+      "url": "https://news.cnyes.com/news/id/6681655",
+      "source": "鉅亨網",
+      "published": "2026-12-05T20:30+08:00",
+      "summary": "近期台股經歷劇烈震盪與外資無情提款，許多投資人打開證券戶，映入眼簾的都是一片慘綠——手中的高價股、老 AI 概念股動輒下跌 30%、40%，甚至腰斬跌了 5～6 成。 「賣掉等於把心頭肉割掉，直接實現巨額虧損；但不賣，每天開盤又心驚膽戰，到",
+      "tags": []
+    },
+    {
+      "title": "年底紅包行情沒了？分析師大膽預言：還會再破底！關鍵「這點位」沒站穩前，快留5成現金保命！",
+      "url": "https://news.cnyes.com/news/id/6681654",
+      "source": "鉅亨網",
+      "published": "2026-12-05T20:30+08:00",
+      "summary": "時序步入歲末年終，許多投資人最期待的莫過於每年台股傳統的「年底作帳行情」與「農曆春節紅包行情」。 在經歷了 11 月外資無情大提款、指數一度下探 35,000 點的震撼教育後，隨著輝達執行長黃仁勳話題加持與大選塵埃落定，大盤自谷底一路大反攻",
+      "tags": []
+    },
     {
       "title": "ASIC成長將海放GPU！創意、發哥、世芯誰最委屈？徐紹軒算給你看：PEG僅0.21！「這檔千金」拉回年線閉眼撿！",
       "url": "https://news.cnyes.com/news/id/6681640",
@@ -61,27 +77,11 @@
       "tags": []
     },
     {
-      "title": "AI概念股12月震盪全解析：費半創30年紀錄後黃仁勳聽證引爆反轉",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmZ2eXVKRVJ0SWFFRVFoejFMNmwyTHUxcFU4NGQzY0pqc0tCY2pGZ3gyeEFJcjVESmZQQm1hZGVjaXQyRmZlUy1qSS1tYnJIbnJPTWhzMVRXemtMVDRsaW9VQWpENFM4MGFlZ2w0WVlUcHZXQV94YkhrRkFtT1FIbXBBNy0yZ3llTTFyODZqajN4Z2hianM5Rkd5dGttMV85Vi0zVDgtaE04QQ?oc=5",
-      "source": "股股學院",
-      "published": "2026-12-05T18:26+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "輝達崩8％ 下周破4萬點抄底？「13檔國家隊在顧」完整名單來了",
-      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E5%B4%A98-%E4%B8%8B%E5%91%A8%E7%A0%B44%E8%90%AC%E9%BB%9E%E6%8A%84%E5%BA%95-13%E6%AA%94%E5%9C%8B%E5%AE%B6%E9%9A%8A%E5%9C%A8%E9%A1%A7-%E5%AE%8C%E6%95%B4%E5%90%8D%E5%96%AE%E4%BE%86%E4%BA%86-102608689.html",
+      "title": "台積電鳳凰城擴廠 漸形成半導體產業聚落",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%B3%B3%E5%87%B0%E5%9F%8E%E6%93%B4%E5%BB%A0-%E6%BC%B8%E5%BD%A2%E6%88%90%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%94%A2%E6%A5%AD%E8%81%9A%E8%90%BD-105442443.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-05T18:26+08:00",
-      "summary": "台股周五（4日）重挫1,079點，跌幅2.57％，收在40963點，成交量8,795億元；加上美股4日費半大跌6％、輝達重挫7.81％、盤後再跌逾3％，台股下周走勢面臨考驗，不排除破4萬點大關。儘管賣",
-      "tags": []
-    },
-    {
-      "title": "輝達重查出貨 專家：台積電影響小、組裝廠防庫存",
-      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E9%87%8D%E6%9F%A5%E5%87%BA%E8%B2%A8-%E5%B0%88%E5%AE%B6-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BD%B1%E9%9F%BF%E5%B0%8F-%E7%B5%84%E8%A3%9D%E5%BB%A0%E9%98%B2%E5%BA%AB%E5%AD%98-095819924.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-05T17:58+08:00",
-      "summary": "（中央社記者何秀玲台北2026年12月5日電）輝達將重新檢視在台灣的部分受管制產品出貨，專家表示，若後續出貨合規審查趨嚴，短期將可能影響台廠出貨及營收認列，AI伺服器組裝廠恐面臨庫存積壓及資金週轉風險",
+      "published": "2026-12-05T18:54+08:00",
+      "summary": "美國總統川普今日親赴亞利桑那州鳳凰城，出席台積電擴廠動土典禮，蘋果、超微等科技巨頭高層也到場，凸顯高階晶片需求強勁。隨著台積電持續擴廠，鳳凰城也逐漸形成半導體產業聚落。",
       "tags": []
     }
   ]
