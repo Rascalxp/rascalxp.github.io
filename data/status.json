@@ -1,25 +1,23 @@
 {
   "chips": {
-    "time": "2026-12-05T12:10:33+08:00",
+    "time": "2026-12-05T12:13:40+08:00",
     "ok": true,
     "errors": [
-      "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
-      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261204\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"5854\"', 'TradingValue(Long)(Thousands):\"48558321\"', 'TradingVolume(Short):\"3738\"', 'TradingValue(Short)(Thousands):\"31110826\"', 'TradingVolume(Net):\"2116\"', 'TradingValue(Net)(Thousands):\"17447495\"', 'OpenInterest(Long):\"3431\"', 'ContractValueofOpenInterest(Long)(Thousands):\"27934327\"', 'OpenInterest(Short):\"5397\"', 'ContractValueofOpenInterest(Short)(Thousands):\"43938696\"', 'OpenInterest(Net):\"-1966\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-16004369\"}', '']",
-      "散戶微台：找不到資料"
+      "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']"
     ]
   },
   "news": {
-    "time": "2026-12-05T12:10:53+08:00",
+    "time": "2026-12-05T12:14:01+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-05T12:10:50+08:00",
+    "time": "2026-12-05T12:13:58+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-05T12:10:46+08:00",
+    "time": "2026-12-05T12:13:53+08:00",
     "ok": true,
     "errors": []
   }
