@@ -1,6 +1,6 @@
 {
   "chips": {
-    "time": "2026-12-06T07:10:32+08:00",
+    "time": "2026-12-06T11:52:09+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
@@ -9,17 +9,25 @@
     ]
   },
   "news": {
-    "time": "2026-12-06T07:10:56+08:00",
+    "time": "2026-12-06T11:52:33+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "from_google 失敗：503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+AI%E6%A6%82%E5%BF%B5%E8%82%A1+when%3A2d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+    ]
   },
   "media": {
-    "time": "2026-12-06T07:10:50+08:00",
+    "time": "2026-12-06T11:52:23+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "影片 sfOe4dQIZjo 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DsfOe4dQIZjo&q=EgQDKdKGGPW309gGIjCBseBCYo9SliHdhdFceKw93ivhQUm1f5_0x5BMP3eONbT7KQCjhbFdjq-mDhHsIfUyAnJSWgFDYLuF66KH7JDN1AE",
+      "影片 ScFSrCtnqHc 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DScFSrCtnqHc&q=EgQDKdKGGPW309gGIjACxSm2k540ULJ_zHd7THkWA58a_eXCy2ba6gh7l31I9ZNr_SJVLG2DsdKOliCenRsyAnJSWgFDYLykyPbTsfCBHQ",
+      "影片 G599T_CFz-k 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DG599T_CFz-k&q=EgQDKdKGGPW309gGIjD8SlaMncHljqlALjmdwwUClyKClXzE5Zl9SVllZRFGiy1LmjczyNt3d6agW8_gslAyAnJSWgFDYLqHobz1voGB8gE",
+      "影片 woUt9G03MUY 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DwoUt9G03MUY&q=EgQDKdKGGPa309gGIjD44KL2_inQUwaUEw2v63qS9iQ69OCk7S2jJy3f7z7RuvA90naXbJBYWUC-QpKHB8YyAnJSWgFDYO64idCgsqTrRQ",
+      "影片 RUCljDqhhec 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DRUCljDqhhec&q=EgQDKdKGGPa309gGIjDF1Yh_zniogD7MogXC42AQemzrXFG1N_8gCTYj2yyM02x5NPRtqRqz0E1llMGqSucyAnJSWgFDYNjoiJaVt-X2XA"
+    ]
   },
   "sectors": {
-    "time": "2026-12-06T07:10:45+08:00",
+    "time": "2026-12-06T11:52:20+08:00",
     "ok": true,
     "errors": []
   }
