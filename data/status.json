@@ -1,21 +1,27 @@
 {
   "chips": {
-    "time": "2026-12-07T16:45:28+08:00",
+    "time": "2026-12-07T20:10:38+08:00",
     "ok": true,
     "errors": []
   },
   "news": {
-    "time": "2026-12-07T16:45:48+08:00",
+    "time": "2026-12-07T20:10:53+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-07T16:45:45+08:00",
+    "time": "2026-12-07T20:10:51+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "影片 sfOe4dQIZjo 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DsfOe4dQIZjo&q=EgRkPoueGMnE2tgGIjCG6Hc2Af6D5XE1pwDdR1xVYtXw6IY-hLzIYqRs-rRgQpd5XcPU6dOar5YaEeAXq6gyAnJSWgFDYPeD-5jo0_HwEA",
+      "影片 ScFSrCtnqHc 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DScFSrCtnqHc&q=EgRkPoueGMnE2tgGIjCIePlRLv_XNk7d-_8XVoJQ9f2-DO2_DaFfggnVYhBpgzbZbX_-vhljy4vuOptHeiMyAnJSWgFDYO-qufKCpMilWQ",
+      "影片 G599T_CFz-k 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DG599T_CFz-k&q=EgRkPoueGMrE2tgGIjBu3uTVEMfYiav52oGa2fpcY5_blGb8wbd9JifhCcP0kHJSP3Tq9BiS6bCFimatUQAyAnJSWgFDYJv76cy8jaOGzAE",
+      "影片 woUt9G03MUY 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DwoUt9G03MUY&q=EgRkPoueGMrE2tgGIjAhLskVc4NXlKHvG40qEBK6VfqGB8zPsMQnDR_N9tceBhp9BDULcGgE10zRuuEnhWUyAnJSWgFDYLr976zY85PwyAE",
+      "影片 RUCljDqhhec 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DRUCljDqhhec&q=EgRkPoueGMrE2tgGIjBophwPbcNu-qck8L-2kvt5_4Mnil5vbnk_6s9fZcTp_W_SZBPWIZRTBF-YUDXVQKIyAnJSWgFDYI7PpdnWzenxnQE"
+    ]
   },
   "sectors": {
-    "time": "2026-12-07T16:45:41+08:00",
+    "time": "2026-12-07T20:10:49+08:00",
     "ok": true,
     "errors": []
   }
