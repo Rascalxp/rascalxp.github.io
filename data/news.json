@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-08T04:59:12+08:00",
+  "updated": "2026-12-08T05:42:47+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "c1c43f843fc959273b305fe68dca11d392a757fd",
+  "candidates_sig": "348ff4bad98c8be309ada9cce303a75f688c02d2",
   "items": [
+    {
+      "title": "輝達概念股大逃殺 台股創史上第四大跌點",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pZ0d0V01VbHE3VGJqVlNzSURnak5XdjRmdlhxUXd5Tk9HOTJUV0NPOUo3bVZpLU1sRW1EWWxHY2I3WVVqMzZKR2ZjTDY5a3FBVHFHcDBxV3o?oc=5",
+      "source": "自由時報",
+      "published": "2026-12-08T05:30+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "〈台股盤前要聞〉國泰世華：台股明年獲利拚10兆元、台股第四大跌點外資連兩賣",
+      "url": "https://news.cnyes.com/news/id/6683529",
+      "source": "鉅亨網",
+      "published": "2026-12-08T05:10+08:00",
+      "summary": "台股盤前要聞 1.國泰世華銀行7日舉辦「2027年全球經濟及市場展望」說明會，首席經濟學家林啟超指出，儘管2027年市場將從追逐AI成長轉向檢視投資效益，且AIDC建置進度、晶片出口管制及高利率環境仍存變數，但台灣企業獲利動能依舊強勁，預估",
+      "tags": []
+    },
+    {
+      "title": "AI搶錢潮還沒完！外媒點名2027「這4檔」必抱 輝達慘崩卻上榜原因曝",
+      "url": "https://tw.stock.yahoo.com/news/ai%E6%90%B6%E9%8C%A2%E6%BD%AE%E9%82%84%E6%B2%92%E5%AE%8C-%E5%A4%96%E5%AA%92%E9%BB%9E%E5%90%8D2027-%E9%80%994%E6%AA%94-%E5%BF%85%E6%8A%B1-%E8%BC%9D%E9%81%94%E6%85%98%E5%B4%A9%E5%8D%BB%E4%B8%8A%E6%A6%9C%E5%8E%9F%E5%9B%A0%E6%9B%9D-210530455.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-08T05:05+08:00",
+      "summary": "儘管AI投資回報疑慮曾引發股價震盪，但隨著企業持續擴大AI基礎設施，相關支出逐步展現成效，市場看好2027年AI產業仍有成長空間。外媒The Motley Fool分析指出，部分AI概念股在估值與成長",
+      "tags": []
+    },
+    {
+      "title": "台股還有更低？摩爾投顧謝晨彥示警 「兩關」沒過別接刀",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%82%84%E6%9C%89%E6%9B%B4%E4%BD%8E-%E6%91%A9%E7%88%BE%E6%8A%95%E9%A1%A7%E8%AC%9D%E6%99%A8%E5%BD%A5%E7%A4%BA%E8%AD%A6-%E5%85%A9%E9%97%9C-%E6%B2%92%E9%81%8E%E5%88%A5%E6%8E%A5%E5%88%80-210500059.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-08T05:05+08:00",
+      "summary": "台股日前重挫跌破3.9萬點，分析師謝晨彥表示，在美國聽證會與聯準會利率決策兩大變數明朗前，單日反彈不足以確認止穩。投資人面對AI伺服器供應鏈雜音，應看清營收遞延與砍單差異，並查核營收認列與客戶續單這兩",
+      "tags": []
+    },
+    {
+      "title": "輝達陰霾炸盤 台股狂瀉2077點",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E9%99%B0%E9%9C%BE%E7%82%B8%E7%9B%A4-%E5%8F%B0%E8%82%A1%E7%8B%82%E7%80%892077%E9%BB%9E-201000956.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-08T04:10+08:00",
+      "summary": "輝達陰霾揮之不去，人工智慧（AI）疑慮引發亞股殺機，台股7日更淪為重災區，多檔千金股殺到跌停，終場大跌2077點，為史上收盤第4大跌點，收在當日最低點38886.28點。日韓股昨日跌幅都不到0.5％，",
+      "tags": []
+    },
     {
       "title": "台股血洗2077點傳「下探兩萬九」？郭哲榮嗆獵巫：12月做空是傻了",
       "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%A1%80%E6%B4%972077%E9%BB%9E%E5%82%B3-%E4%B8%8B%E6%8E%A2%E5%85%A9%E8%90%AC%E4%B9%9D-%E9%83%AD%E5%93%B2%E6%A6%AE%E5%97%86%E7%8D%B5%E5%B7%AB-12%E6%9C%88%E5%81%9A%E7%A9%BA%E6%98%AF%E5%82%BB%E4%BA%86-200500678.html",
@@ -42,46 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-08T00:28+08:00",
       "summary": "商傳媒｜何映辰／台北報導台灣電腦大廠宏碁自 2008 年推動跨領域品牌經營——也就是透過不同品牌分別經營商務、通路與娛樂市場，以分散只靠單一產品線的風險。根據外媒《BGR》盤點，宏碁除了本業個人電腦，",
-      "tags": []
-    },
-    {
-      "title": "融資單日蒸發104億！台股血洗2077點、16千金股全躺平",
-      "url": "https://tw.news.yahoo.com/%E8%9E%8D%E8%B3%87%E5%96%AE%E6%97%A5%E8%92%B8%E7%99%BC104%E5%84%84-%E5%8F%B0%E8%82%A1%E8%A1%80%E6%B4%972077%E9%BB%9E-16%E5%8D%83%E9%87%91%E8%82%A1%E5%85%A8%E8%BA%BA%E5%B9%B3-151000147.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-07T23:10+08:00",
-      "summary": "輝達傳出財報延遲與出貨審查利空，引發市場恐慌，重創台股科技與AI供應鏈。台股加權指數暴跌2077點，創史上第四大單日跌點，失守4萬點與年線。專家分析短期指數承壓，建議投資人聚焦先進製程、ASIC等長線",
-      "tags": []
-    },
-    {
-      "title": "美股四大指數全數走低！與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5%",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E6%95%B8%E8%B5%B0%E4%BD%8E-%E8%88%87spacex%E5%90%88%E4%BD%B5%E6%A1%88%E5%91%8A%E5%90%B9-%E7%89%B9%E6%96%AF%E6%8B%89%E5%B4%A912-%E8%BC%9D%E9%81%94%E7%BA%8C%E6%8C%AB8-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C5-145300117.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-07T22:53+08:00",
-      "summary": "[FTNN新聞網]記者王凱暄／綜合報導美股盤前傳出消息，馬斯克旗下兩大事業太空探索公司SpaceX（SPCX）及電動車大廠特斯拉（TSLA）合併案告吹，但2檔盤前走勢分...",
-      "tags": []
-    },
-    {
-      "title": "快訊／輝達要查台灣 美股早盤多檔台廠ADR下挫、台指期夜盤失守39K",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rLWRKbHNONkpfRE8zY1RkcF9sMzU5M0Rubmg1dHlyRlNrcC1hbFpMOGNKM09tUnExY2huQ3N2LXlseUNJQzhCc2NJQ3nSAUxBVV95cUxNay1kSmxzTjZKX0RPM2NUZHBfbDM1OTNEbm5oNXR5ckZTa3AtYWxaTDhjSjNPbVJxMWNobkNzdi15bHlDSUM4QnNjSUN5?oc=5",
-      "source": "三立新聞",
-      "published": "2026-12-07T22:39+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台股20倍本益比上看6萬點 張錫：AI進入檢驗期 緊抱龍頭賺耐心財",
-      "url": "https://news.cnyes.com/news/id/6683535",
-      "source": "鉅亨網",
-      "published": "2026-12-07T22:32+08:00",
-      "summary": "張錫稱AI將進入基本面檢驗期，若2027年獲利再增25%至30%，台股以20倍本益比有挑戰6萬點空間。 他指AI兩大轉折為模型由AI自寫除錯、AI Agent普及，推升GPU、CPU與算力需求。 陳慧明稱AI仍供不應求，上半年台廠訂單強勁；",
-      "tags": []
-    },
-    {
-      "title": "【台股盤中】AI概念股遭空襲 台股一度殺逾2千點 連破40K、39K關卡",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNC1IUzdHZDgtdmtjbWw5MmxZVVlzVFZsX3FFYjczdnkybG5YTElnMHhOMUxFQmRtdFFMNTlCMEptUk5QNjhvR3pHOFYydjh6dGhUQjVHTkZEVXRIUXl2aXFPVTYyWTYtMzVsY2x5UHVYVmV1ZTk2UDUzay16ekdnSFlqNkcxZw?oc=5",
-      "source": "非凡新聞台",
-      "published": "2026-12-07T21:57+08:00",
-      "summary": "",
       "tags": []
     }
   ]
