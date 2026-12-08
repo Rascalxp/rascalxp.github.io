@@ -1,6 +1,6 @@
 {
   "chips": {
-    "time": "2026-12-09T03:30:01+08:00",
+    "time": "2026-12-09T03:43:59+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
@@ -9,17 +9,17 @@
     ]
   },
   "news": {
-    "time": "2026-12-09T03:30:24+08:00",
+    "time": "2026-12-09T03:44:21+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-09T03:30:22+08:00",
+    "time": "2026-12-09T03:44:19+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-09T03:30:17+08:00",
+    "time": "2026-12-09T03:44:14+08:00",
     "ok": true,
     "errors": []
   }
