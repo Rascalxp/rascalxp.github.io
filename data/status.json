@@ -1,23 +1,23 @@
 {
   "chips": {
-    "time": "2026-12-08T15:00:51+08:00",
+    "time": "2026-12-08T15:30:43+08:00",
+    "ok": true,
+    "errors": [
+      "三大法人抓取失敗：HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/fund/BFI82U?type=day&dayDate=20261208&response=json (Caused by NameResolutionError(\"HTTPSConnection(host='www.twse.com.tw', port=443): Failed to resolve 'www.twse.com.tw' ([Errno -2] Name or service not known)\"))"
+    ]
+  },
+  "news": {
+    "time": "2026-12-08T15:31:04+08:00",
     "ok": true,
     "errors": []
   },
-  "news": {
-    "time": "2026-12-08T15:01:11+08:00",
-    "ok": true,
-    "errors": [
-      "from_cnyes 失敗：500 Server Error: Internal Server Error for url: https://api.cnyes.com/media/api/v1/newslist/category/tech?limit=30"
-    ]
-  },
   "media": {
-    "time": "2026-12-08T15:01:09+08:00",
+    "time": "2026-12-08T15:30:59+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-08T15:01:04+08:00",
+    "time": "2026-12-08T15:30:55+08:00",
     "ok": true,
     "errors": []
   }
