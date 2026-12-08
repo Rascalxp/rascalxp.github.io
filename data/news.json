@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-09T04:15:35+08:00",
+  "updated": "2026-12-09T04:42:50+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "1d099a4f4e89079dc6c95c29fdb8aaa94bc04f64",
+  "candidates_sig": "f08f72c06ff9a0ab9ec3f853000f74ad1348385b",
   "items": [
     {
       "title": "【即時新聞】AI概念股逢逆風！摩根大通示警輝達(NVDA)融資風險，科技股單季重摔20%",
@@ -26,14 +26,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-08T23:38+08:00",
       "summary": "財經中心／綜合報導台股近期震盪加劇，市場觀望氣氛濃厚，隨著聯準會利率決策即將登場，加上AI供應鏈表現逐漸分化，台股12月下半旬有機會迎來反彈行情嗎？",
-      "tags": []
-    },
-    {
-      "title": "匯鑽科 代子公司SUPERIORE PLATING TECHNOLOGY HOLDING(THAILAND) CO., LTD.公告資金貸與",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8C%AF%E9%91%BD%E7%A7%91-%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8superiore-plating-technology-holding-152300085.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-08T23:23+08:00",
-      "summary": "公開資訊觀測站重大訊息公告(8431)匯鑽科-代子公司SUPERIORE PLATING TECHNOLOGY HOLDING(THAILAND) CO., LTD.公告資金貸與1.事實發生日:115",
       "tags": []
     },
     {
@@ -82,6 +74,14 @@
       "source": "鉅亨網",
       "published": "2026-12-08T20:10+08:00",
       "summary": "AI 投資商機持續從晶片、伺服器延伸至散熱、電力、光通訊及終端應用，台灣科技供應鏈也成為全球 AI 發展的重要受惠者。看好 AI 產業長期成長潛力，滙豐投信正式進軍台股主動式 ETF 市場，推出旗下首檔產品「滙豐PLUS台灣AI動能主動式E",
+      "tags": []
+    },
+    {
+      "title": "宸曜11月營收年增1倍展望正向 明年聚焦半導體及安全防衛應用",
+      "url": "https://news.cnyes.com/news/id/6685052",
+      "source": "鉅亨網",
+      "published": "2026-12-08T20:00+08:00",
+      "summary": "工業電腦廠宸曜(6922-TW)今(8)日召開法說會，公司表示，隨著各區域市場專案持續推進，加上AI邊緣運算產品需求增加，對全年營運表現抱持正向看法；2027年將聚焦實體AI(Physical AI)與邊緣運算整合，拓展半導體及安全防衛等應",
       "tags": []
     }
   ]
