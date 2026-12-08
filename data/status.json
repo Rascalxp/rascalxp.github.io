@@ -1,27 +1,23 @@
 {
   "chips": {
-    "time": "2026-12-08T12:10:35+08:00",
+    "time": "2026-12-08T15:00:51+08:00",
     "ok": true,
-    "errors": [
-      "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
-      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261207\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"5046\"', 'TradingValue(Long)(Thousands):\"39825896\"', 'TradingVolume(Short):\"4891\"', 'TradingValue(Short)(Thousands):\"38624145\"', 'TradingVolume(Net):\"155\"', 'TradingValue(Net)(Thousands):\"1201751\"', 'OpenInterest(Long):\"3216\"', 'ContractValueofOpenInterest(Long)(Thousands):\"25049011\"', 'OpenInterest(Short):\"5136\"', 'ContractValueofOpenInterest(Short)(Thousands):\"39994575\"', 'OpenInterest(Net):\"-1920\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-14945564\"}', '']",
-      "散戶微台：找不到資料"
-    ]
+    "errors": []
   },
   "news": {
-    "time": "2026-12-08T12:11:29+08:00",
+    "time": "2026-12-08T15:01:11+08:00",
     "ok": true,
     "errors": [
-      "from_cnyes 失敗：HTTPSConnectionPool(host='api.cnyes.com', port=443): Read timed out. (read timeout=30)"
+      "from_cnyes 失敗：500 Server Error: Internal Server Error for url: https://api.cnyes.com/media/api/v1/newslist/category/tech?limit=30"
     ]
   },
   "media": {
-    "time": "2026-12-08T12:10:57+08:00",
+    "time": "2026-12-08T15:01:09+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-08T12:10:52+08:00",
+    "time": "2026-12-08T15:01:04+08:00",
     "ok": true,
     "errors": []
   }
