@@ -1,9 +1,65 @@
 {
-  "updated": "2026-12-09T04:42:50+08:00",
+  "updated": "2026-12-09T07:10:57+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "f08f72c06ff9a0ab9ec3f853000f74ad1348385b",
+  "candidates_sig": "aa232b5249fda1cb5bd1ce56d406f46659f062e4",
   "items": [
+    {
+      "title": "今年經濟高速成長 鴻海董座劉揚偉示警：AI競爭…空前強勁",
+      "url": "https://tw.news.yahoo.com/%E4%BB%8A%E5%B9%B4%E7%B6%93%E6%BF%9F%E9%AB%98%E9%80%9F%E6%88%90%E9%95%B7-%E9%B4%BB%E6%B5%B7%E8%91%A3%E5%BA%A7%E5%8A%89%E6%8F%9A%E5%81%89%E7%A4%BA%E8%AD%A6-ai%E7%AB%B6%E7%88%AD-%E7%A9%BA%E5%89%8D%E5%BC%B7%E5%8B%81-223543893.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-09T06:35+08:00",
+      "summary": "經濟部昨（8）日舉辦「經濟及產業發展諮詢會」。對於今年經濟高速成長，電電公會理事長、鴻海董事長劉揚偉表達「一則以喜，一則以憂」，未來台灣面臨的AI競爭也會是空前強勁。工總榮譽理事長許勝雄則表示，須因應",
+      "tags": []
+    },
+    {
+      "title": "日月光搶地擴產／日月光豪砸692億搶土地廠房 吳田玉霸氣喊話客戶：除台積電只能選我們",
+      "url": "https://tw.news.yahoo.com/%E6%97%A5%E6%9C%88%E5%85%89%E6%90%B6%E5%9C%B0%E6%93%B4%E7%94%A2-%E6%97%A5%E6%9C%88%E5%85%89%E8%B1%AA%E7%A0%B8692%E5%84%84%E6%90%B6%E5%9C%9F%E5%9C%B0%E5%BB%A0%E6%88%BF-%E5%90%B3%E7%94%B0%E7%8E%89%E9%9C%B8%E6%B0%A3%E5%96%8A%E8%A9%B1%E5%AE%A2%E6%88%B6-%E9%99%A4%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8F%AA%E8%83%BD%E9%81%B8%E6%88%91%E5%80%91-222859580.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-09T06:28+08:00",
+      "summary": "11月中旬，日月光旗下福雷電子於高雄仁武產業園區盛大舉行新廠動土典禮，加計4月率先動土的廠房，光在高雄仁武的投資規模逾3,600億元。本刊調查，向來對趨勢敏感的日月光董事長張虔生，看好AI帶動先進封裝",
+      "tags": []
+    },
+    {
+      "title": "靜待Fed升息決議！科技股反彈道瓊上揚318點 輝達、台積電ADR齊走跌",
+      "url": "https://tw.stock.yahoo.com/news/%E9%9D%9C%E5%BE%85fed%E5%8D%87%E6%81%AF%E6%B1%BA%E8%AD%B0-%E7%A7%91%E6%8A%80%E8%82%A1%E5%8F%8D%E5%BD%88%E9%81%93%E7%93%8A%E4%B8%8A%E6%8F%9A318%E9%BB%9E-%E8%BC%9D%E9%81%94-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%BD%8A%E8%B5%B0%E8%B7%8C-222120719.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-09T06:21+08:00",
+      "summary": "即時中心／綜合報導美國聯準會召開今年最後一次利率決策會議，市場預估將升息1碼以對抗通膨，不少大型科技股反彈走高，美股主要指數週二（8日）多收漲。終場道瓊工業指數上漲318.19點、0.63％，收在50",
+      "tags": []
+    },
+    {
+      "title": "台股開低走高終止連二跌！量能急凍 後市要看三風向",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%96%8B%E4%BD%8E%E8%B5%B0%E9%AB%98%E7%B5%82%E6%AD%A2%E9%80%A3%E4%BA%8C%E8%B7%8C-%E9%87%8F%E8%83%BD%E6%80%A5%E5%87%8D-%E5%BE%8C%E5%B8%82%E8%A6%81%E7%9C%8B%E4%B8%89%E9%A2%A8%E5%90%91-221728731.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-09T06:17+08:00",
+      "summary": "台股昨（8）日開低走高，終止連二跌，以小漲90點收38,976點，但買盤觀望輝達一系列不確定性疊加投資人惜售，成交值急凍至6,299.3億元，今年第四低量，顯示市場資金仍在等待輝達財報及執行長黃仁勳聽",
+      "tags": []
+    },
+    {
+      "title": "盤勢分析》輝達風暴上沖下洗 台股驚險收紅",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vU09KOHZMY3dvU01HOExTcGJ5SXdPNzRhUEpMVS1QUFh0NkZ6SHd1dllmR0t5TDNZR0w4bE8wTFFqTlpGM1FIYmEySzRmVHRGZzVEbXpn0gFbQVVfeXFMT2tDLVFJdjVVcDA0eERJd0RfRG5LN3RKOUtsUEJ0RGI2US1PVk9xTExBQjlNU0tjcmNGY2JMZlloa0REMk5Sa1ZXV0dfLVUyQ2lGdUg0cm5aWDg1aw?oc=5",
+      "source": "自由財經",
+      "published": "2026-12-09T05:30+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "〈台股盤前要聞〉11月CPI連7月突破通膨警戒、外資連四天減碼台積電",
+      "url": "https://news.cnyes.com/news/id/6685163",
+      "source": "鉅亨網",
+      "published": "2026-12-09T05:10+08:00",
+      "summary": "台股盤前要聞 1.主計總處8日公布台灣11月消費者物價總指數(CPI)年增幅仍達2.53%，自5月以來月月均突破通膨警戒線2%，反映外食費、油價、旅遊團費、房租等價格上漲，而前11月CPI年增2.04%。 2.台股8日呈現區間震盪整理格局，",
+      "tags": []
+    },
+    {
+      "title": "【即時新聞】最新外資報告看好17家台廠！鴻海AI伺服器供應鏈具長期布局價值",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzZSNjJTZFlySnVDbkNYdFFhalhaalk4M09uRENleWgzaGp0U2diSElrOG1qeHRkbWc0MWxPNnlHb3QwbnhzN0VBTFg2VGNfTXFzaDdyVkZxcnhsazZrdXNMaVpnWTE5aXh0QU04VlRFU3lLX0dNTk9JSnVhZkpZVDZxeUZMWWItcjFYQ1ZUX3Q?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-09T04:54+08:00",
+      "summary": "",
+      "tags": []
+    },
     {
       "title": "【即時新聞】AI概念股逢逆風！摩根大通示警輝達(NVDA)融資風險，科技股單季重摔20%",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOajNDN0szY01UNzVnTHlYcHdjcWx0WXI2SjdhY1dNMXc4bDBTSjFIWC1NeDFwQnNWLW1PM3lLU1UwTkpRd0syZ0tqaWVBTDQ2bEV6QWpEOXBrMjJjVUo4YVVNYXoxUGlBMTVGam1QNDdSU0Q3dThzVXFiSmxJVU9qa0dPWmVRWjJNUFlIc1pGcVo?oc=5",
@@ -26,62 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-08T23:38+08:00",
       "summary": "財經中心／綜合報導台股近期震盪加劇，市場觀望氣氛濃厚，隨著聯準會利率決策即將登場，加上AI供應鏈表現逐漸分化，台股12月下半旬有機會迎來反彈行情嗎？",
-      "tags": []
-    },
-    {
-      "title": "美股開紅盤！輝達漲0.44%、台積電ADR走強1.21% 台指期夜盤翻黑破39K大關",
-      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%96%8B%E7%B4%85%E7%9B%A4-%E8%BC%9D%E9%81%94%E6%BC%B20-44-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B5%B0%E5%BC%B71-21-150723022.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-08T23:07+08:00",
-      "summary": "台股今（8）日盤中高低震盪超過千點，終場翻紅上漲90.53點，收在38976.81點；美股週二開盤主要指數同步走高，輝達上漲0.44%，市場分析認為，目前反彈反映投資人謹慎逢低買入，但受輝達動盪局勢拖",
-      "tags": []
-    },
-    {
-      "title": "國巨*11月營收續創單月新高 華新科年增5成",
-      "url": "https://news.cnyes.com/news/id/6685153",
-      "source": "鉅亨網",
-      "published": "2026-12-08T21:37+08:00",
-      "summary": "被動元件廠國巨*(2327-TW)及華新科(2492-TW)今(8)日公布11月營收，其中，國巨單月營收達180.31億元，月增2.5%、年增47%，再創單月歷史新高；華新科11月營收則達46.98億元，月增5.1%、年增54.25%。 國",
-      "tags": []
-    },
-    {
-      "title": "台日攜手「晶」進！台積電2030年在地採購拚6成 日系半導體廠擴大來台投資",
-      "url": "https://news.cnyes.com/news/id/6685130",
-      "source": "鉅亨網",
-      "published": "2026-12-08T21:13+08:00",
-      "summary": "台日半導體材料合作論壇在東京登場，聚焦從供貨升級為在台共同開發、驗證並布局全球。 AI與HPC推升台灣IC產值估2026年破9兆元，台積電規劃2030年在地採購零配件比率提高至60%。 日商可透過投資、合資、併購或赴台設廠，提早切入研發、驗",
-      "tags": []
-    },
-    {
-      "title": "快逃！台股量縮反彈只是逃命波？ 陳嘉偉揭「比恐怖更恐怖」AI劇本",
-      "url": "https://tw.news.yahoo.com/%E5%BF%AB%E9%80%83-%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E5%8F%8D%E5%BD%88%E5%8F%AA%E6%98%AF%E9%80%83%E5%91%BD%E6%B3%A2-%E9%99%B3%E5%98%89%E5%81%89%E6%8F%AD-%E6%AF%94%E6%81%90%E6%80%96%E6%9B%B4%E6%81%90%E6%80%96-ai%E5%8A%87%E6%9C%AC-123500077.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-08T20:35+08:00",
-      "summary": "台股今（8）日雖小漲90點但量縮，分析師陳嘉偉直言此為下跌中繼與逃命波，技術面屬空頭型態，預期明日恐再見長黑K。籌碼面上主力邊拉邊出，投信亦持續調節台積電。此外，AI產業面臨結構性危機，Token價格",
-      "tags": []
-    },
-    {
-      "title": "PIMA科學園區進展順利！許勝雄揭電電公會海外布局 鼓勵「抱團打國際盃」",
-      "url": "https://news.cnyes.com/news/id/6685053",
-      "source": "鉅亨網",
-      "published": "2026-12-08T20:17+08:00",
-      "summary": "許勝雄指台灣今年經濟成長率創48年新高，呼籲把成果轉化為對未來的實質投資。 電電公會推動菲律賓蘇比克灣PIMA科學園區，盼中小企業以最小成本抱團出海。 他也提醒AI時代資安風險升高，盼政府跨部會強化個資與資安防護。",
-      "tags": []
-    },
-    {
-      "title": "AI投資不只看輝達！滙豐首檔主動式ETF 00427A 挖掘台股AI潛力股",
-      "url": "https://news.cnyes.com/news/id/6685060",
-      "source": "鉅亨網",
-      "published": "2026-12-08T20:10+08:00",
-      "summary": "AI 投資商機持續從晶片、伺服器延伸至散熱、電力、光通訊及終端應用，台灣科技供應鏈也成為全球 AI 發展的重要受惠者。看好 AI 產業長期成長潛力，滙豐投信正式進軍台股主動式 ETF 市場，推出旗下首檔產品「滙豐PLUS台灣AI動能主動式E",
-      "tags": []
-    },
-    {
-      "title": "宸曜11月營收年增1倍展望正向 明年聚焦半導體及安全防衛應用",
-      "url": "https://news.cnyes.com/news/id/6685052",
-      "source": "鉅亨網",
-      "published": "2026-12-08T20:00+08:00",
-      "summary": "工業電腦廠宸曜(6922-TW)今(8)日召開法說會，公司表示，隨著各區域市場專案持續推進，加上AI邊緣運算產品需求增加，對全年營運表現抱持正向看法；2027年將聚焦實體AI(Physical AI)與邊緣運算整合，拓展半導體及安全防衛等應",
       "tags": []
     }
   ]
