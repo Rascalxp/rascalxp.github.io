@@ -1,24 +1,23 @@
 {
   "chips": {
-    "time": "2026-12-09T15:00:57+08:00",
+    "time": "2026-12-09T15:30:46+08:00",
     "ok": true,
     "errors": []
   },
   "news": {
-    "time": "2026-12-09T15:01:43+08:00",
+    "time": "2026-12-09T15:31:35+08:00",
     "ok": true,
     "errors": [
-      "from_cnyes 失敗：HTTPSConnectionPool(host='api.cnyes.com', port=443): Read timed out. (read timeout=30)",
-      "from_google 失敗：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+AI%E6%A6%82%E5%BF%B5%E8%82%A1+when%3A2d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+      "from_cnyes 失敗：HTTPSConnectionPool(host='api.cnyes.com', port=443): Read timed out. (read timeout=30)"
     ]
   },
   "media": {
-    "time": "2026-12-09T15:01:11+08:00",
+    "time": "2026-12-09T15:31:03+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-09T15:01:08+08:00",
+    "time": "2026-12-09T15:30:59+08:00",
     "ok": true,
     "errors": []
   }
