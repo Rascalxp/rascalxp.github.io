@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-09T16:01:12+08:00",
+  "updated": "2026-12-09T16:31:05+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "6d80542b101af14f51e3769d5af8f3b8f5865a74",
+  "candidates_sig": "8b15ea8b47c7c0eb5fde188514125a3b35a798f3",
   "items": [
+    {
+      "title": "光寶科11月營收寫同期新高，前11月營收年增29%",
+      "url": "https://tw.stock.yahoo.com/news/%E5%85%89%E5%AF%B6%E7%A7%9111%E6%9C%88%E7%87%9F%E6%94%B6%E5%AF%AB%E5%90%8C%E6%9C%9F%E6%96%B0%E9%AB%98-%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E29-081721766.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-09T16:17+08:00",
+      "summary": "【財訊快報／記者劉居全報導】光寶科技(2301)11月份全球合併營收為220億元，月增10%、年增54%，寫下同期新高。在AI與雲端運算高階伺服器電源、高效備援電池系統(BBU)等電能管理系統及高階光",
+      "tags": []
+    },
+    {
+      "title": "GPU、ASIC需求爆發！京元電、鴻海、緯穎下一步怎麼布局？",
+      "url": "https://tw.news.yahoo.com/gpu-asic%E9%9C%80%E6%B1%82%E7%88%86%E7%99%BC-%E4%BA%AC%E5%85%83%E9%9B%BB-%E9%B4%BB%E6%B5%B7-%E7%B7%AF%E7%A9%8E%E4%B8%8B-080606926.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-09T16:06+08:00",
+      "summary": "[Newtalk新聞] AI伺服器需求持續暢旺，帶動半導體測試、雲端伺服器及AI機櫃供應鏈全面受惠，市場也積極尋找下一波具備成長爆發力的潛力股，鎖定有機會複製緯穎、鴻海成長行情的產業新星。分析師紀緯明",
+      "tags": []
+    },
+    {
+      "title": "【即時新聞】Fed決策前台股大盤量縮收跌343點，伺服器滑軌廠川湖近期股價面臨賣壓",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXlqcjRyQWFBakdtNlVDXzlwczFwUHZQVFVQbXFrLV81X09yRW5EV3ZQRzY0ODgxUUxvOERaYnppb1d5dmIzYTRTLW1OYU91aTBKdjllRkxoNktRenBtbTJTNzFoYXFNaTZqSFhFSzZzUENBdkRLbXRmV1VHM1d3NGJBR2pCZU8waG5MYVVNYTU?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-09T15:55+08:00",
+      "summary": "",
+      "tags": []
+    },
     {
       "title": "恐怖星期四 該如何應對才能趨吉避凶??",
       "url": "https://news.cnyes.com/news/id/6686085",
@@ -21,19 +45,19 @@
       "tags": []
     },
     {
+      "title": "台積電、日月光之後再添布局！中山半導體學院砸4億進駐亞灣",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%97%A5%E6%9C%88%E5%85%89%E4%B9%8B%E5%BE%8C%E5%86%8D%E6%B7%BB%E5%B8%83%E5%B1%80-%E4%B8%AD%E5%B1%B1%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%AD%B8%E9%99%A2%E7%A0%B84%E5%84%84%E9%80%B2%E9%A7%90%E4%BA%9E%E7%81%A3-073243489.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-09T15:32+08:00",
+      "summary": "高雄半導體人才培育再添新據點！中山大學半導體學院今（12/9）與高市府、台灣港務公司高雄分公司簽署合作意向書，宣布投入4億元進駐高雄港棧六庫，打造「亞灣AI晶片先進封測研發人培基地」，規劃使用約600",
+      "tags": []
+    },
+    {
       "title": "台股又跌343點！科技股被錯殺？郭哲榮揭「驚人數據」 再點名11檔潛力股",
       "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8F%88%E8%B7%8C343%E9%BB%9E-%E7%A7%91%E6%8A%80%E8%82%A1%E8%A2%AB%E9%8C%AF%E6%AE%BA-%E9%83%AD%E5%93%B2%E6%A6%AE%E6%8F%AD-%E9%A9%9A%E4%BA%BA%E6%95%B8%E6%93%9A-%E5%86%8D%E9%BB%9E%E5%90%8D11%E6%AA%94%E6%BD%9B%E5%8A%9B%E8%82%A1-072700267.html",
       "source": "Yahoo 股市",
       "published": "2026-12-09T15:27+08:00",
       "summary": "台股收跌343點，郭哲榮認為目前是量縮震盪，科技股獲利預估大幅上修卻遭市場重砍，並點名健鼎、欣興、台達電等AI概念股，看好台股挑戰5萬點，明年甚至上看6萬點。（記者唐家興）",
-      "tags": []
-    },
-    {
-      "title": "精誠11月、前11月營收續寫同期高點，2027年持續深化AI與資安領域",
-      "url": "https://tw.stock.yahoo.com/news/%E7%B2%BE%E8%AA%A011%E6%9C%88-%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E7%BA%8C%E5%AF%AB%E5%90%8C%E6%9C%9F%E9%AB%98%E9%BB%9E-2027%E5%B9%B4%E6%8C%81%E7%BA%8C%E6%B7%B1%E5%8C%96ai%E8%88%87%E8%B3%87%E5%AE%89%E9%A0%98%E5%9F%9F-072215371.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-09T15:22+08:00",
-      "summary": "【財訊快報／記者陳浩寧報導】受惠於AI基建相關軟硬體整合服務業務成長，加上大型專案陸續進入執行階段，精誠(6214)11月營收為49.22億元，年增35.91%；累計今年1-11月營收為548.71億",
       "tags": []
     },
     {
@@ -58,30 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-09T15:09+08:00",
       "summary": "受惠全球AI資料中心擴建潮，台灣IC設計供應鏈迎來強勁成長，聯發科、世芯、創意與力旺等千金股表現最亮眼。研調機構DIGITIMES發布報告指出，隨雲端大廠客製化AI晶片量產，台系IC設計業者第4季合計",
-      "tags": []
-    },
-    {
-      "title": "AI測試設備需求狂飆50.8％ 台積電2奈米點火設備千金股",
-      "url": "https://tw.stock.yahoo.com/news/ai%E6%B8%AC%E8%A9%A6%E8%A8%AD%E5%82%99%E9%9C%80%E6%B1%82%E7%8B%82%E9%A3%8650-8-%E5%8F%B0%E7%A9%8D%E9%9B%BB2%E5%A5%88%E7%B1%B3%E9%BB%9E%E7%81%AB%E8%A8%AD%E5%82%99%E5%8D%83%E9%87%91%E8%82%A1-070125974.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-09T15:01+08:00",
-      "summary": "AI晶片與先進製程擴產力道遠超預期，台灣半導體設備與封測供應鏈迎來長達5年的超級大單潮！SEMI國際半導體產業協會最新預測，受惠高頻寬記憶體（HBM）與先進邏輯晶片投資噴發，今年全球半導體設備銷售額估",
-      "tags": []
-    },
-    {
-      "title": "工業電腦族群11月營收年增近五成研華近翻倍、凌華創新高",
-      "url": "https://news.cnyes.com/news/id/6685942",
-      "source": "鉅亨網",
-      "published": "2026-12-09T15:00+08:00",
-      "summary": "2026年12月09日（優分析／產業數據中心報導）⸺ 已公布11月營收的九家工業電腦業者，單月合計營收340.17億元，年增46.9%。研華(2395-TW)營收年增近一倍，貢獻逾半的營收增額；凌華(6166-TW)也創單月新高，年增逾五成",
-      "tags": []
-    },
-    {
-      "title": "台股會繼續跌？分析師曝「不破底關鍵」嘆：看黃仁勳「連續劇」怎麼演…",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9C%83%E7%B9%BC%E7%BA%8C%E8%B7%8C-%E5%88%86%E6%9E%90%E5%B8%AB%E6%9B%9D-%E4%B8%8D%E7%A0%B4%E5%BA%95%E9%97%9C%E9%8D%B5-%E5%98%86-%E7%9C%8B%E9%BB%83%E4%BB%81%E5%8B%B3-065600361.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-09T14:56+08:00",
-      "summary": "台股近期走勢震盪且成交量連續3日萎縮，市場觀望氣氛濃厚。分析師張陳浩指出，投資人正等待輝達財報、FED利率政策與黃仁勳事件等3大不確定因素釐清。目前市場呈觀望態勢，跌破前低機率不高，短期內不必過度悲觀",
       "tags": []
     }
   ]

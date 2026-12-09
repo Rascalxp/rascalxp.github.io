@@ -1,23 +1,27 @@
 {
   "chips": {
-    "time": "2026-12-09T16:00:52+08:00",
+    "time": "2026-12-09T16:30:48+08:00",
     "ok": true,
-    "errors": [
-      "三大法人抓取失敗：HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/fund/BFI82U?type=day&dayDate=20261209&response=json (Caused by NameResolutionError(\"HTTPSConnection(host='www.twse.com.tw', port=443): Failed to resolve 'www.twse.com.tw' ([Errno -2] Name or service not known)\"))"
-    ]
+    "errors": []
   },
   "news": {
-    "time": "2026-12-09T16:01:12+08:00",
+    "time": "2026-12-09T16:31:05+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-09T16:01:10+08:00",
+    "time": "2026-12-09T16:31:02+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "影片 fYGQd7THmg0 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DfYGQd7THmg0&q=EgQDKdJ5GMSj5NgGIjB23ol-ka6bO24uGYlpLFFs4P_5K1bKpebtqmfa02KxguqHxbAas3GkWxawPvNg5vIyAnJSWgFDYK-m9qeOrvSrswE",
+      "影片 jzq16zXvZVI 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Djzq16zXvZVI&q=EgQDKdJ5GMWj5NgGIjCVJBck26iOSosC48QyLVk2mWzmM1NEIK_5IFtXnoH99X4ItogkN7avLuPtjVhSB2syAnJSWgFDYM60jq6MkrD89AE",
+      "影片 sfOe4dQIZjo 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DsfOe4dQIZjo&q=EgQDKdJ5GMWj5NgGIjCDuopJa4EXKBjoLULH5Xg_148fMBP92nkH_SNJkvx0oIepGZSTTk1X5Zd2qPFVPe8yAnJSWgFDYPvI5NnM5v6YnAE",
+      "影片 vrAUUpLTyFM 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DvrAUUpLTyFM&q=EgQDKdJ5GMaj5NgGIjDsBXckhy2EdJay3twyyBUcQCz3XbyM1IvCaxxKB_pEoU2euOIXu1NFQSqD9-LGOxYyAnJSWgFDYPORyPa-x9L3dg",
+      "影片 wwBf0mZI51E 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DwwBf0mZI51E&q=EgQDKdJ5GMaj5NgGIjCC9mnBM1y745WioAe3OieSTmwXcwh6jJnW97KYBFUk_2i-EK0ns6V9zgFYmd4i0UYyAnJSWgFDYMrKp_DpuZfdpwE"
+    ]
   },
   "sectors": {
-    "time": "2026-12-09T16:01:06+08:00",
+    "time": "2026-12-09T16:31:00+08:00",
     "ok": true,
     "errors": []
   }
