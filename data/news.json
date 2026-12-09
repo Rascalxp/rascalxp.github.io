@@ -1,15 +1,39 @@
 {
-  "updated": "2026-12-10T07:10:58+08:00",
+  "updated": "2026-12-10T07:21:01+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "ea9392e94d72ede0061e47eee114879dbb717116",
+  "candidates_sig": "d00db8a921d48cce2eb875ad99dd9294912a4a0e",
   "items": [
+    {
+      "title": "AI科技股回檔是危機還是轉機？低基期股浮現機會 10檔台股值得關注",
+      "url": "https://tw.news.yahoo.com/ai%E7%A7%91%E6%8A%80%E8%82%A1%E5%9B%9E%E6%AA%94%E6%98%AF%E5%8D%B1%E6%A9%9F%E9%82%84%E6%98%AF%E8%BD%89%E6%A9%9F-%E4%BD%8E%E5%9F%BA%E6%9C%9F%E8%82%A1%E6%B5%AE%E7%8F%BE%E6%A9%9F%E6%9C%83-10%E6%AA%94%E5%8F%B0%E8%82%A1%E5%80%BC%E5%BE%97%E9%97%9C%E6%B3%A8-231200183.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-10T07:12+08:00",
+      "summary": "雜誌官方line＠財經資訊不漏接 市場資金趨緊，加上川普總統所屬的共和黨在中期改選面臨苦戰，市場擔心AI資本支出將受影響，引發AI科技股回檔修正，低基期成長股因此浮現補漲契機。 晶圓代工龍頭台積電（2",
+      "tags": []
+    },
+    {
+      "title": "信邦大舉擴產衝半導體、機器人佈局，明年營收目標雙位數成長創新高",
+      "url": "https://tw.stock.yahoo.com/news/%E4%BF%A1%E9%82%A6%E5%A4%A7%E8%88%89%E6%93%B4%E7%94%A2%E8%A1%9D%E5%8D%8A%E5%B0%8E%E9%AB%94-%E6%A9%9F%E5%99%A8%E4%BA%BA%E4%BD%88%E5%B1%80-%E6%98%8E%E5%B9%B4%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99%E9%9B%99%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7%E5%89%B5%E6%96%B0%E9%AB%98-230903684.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-10T07:09+08:00",
+      "summary": "【財訊快報／記者陳浩寧報導】信邦(3023)目前在半導體訂單需求已經看到2030年，看好半導體訂單未來成長性，公司也積極在台灣擴產因應。信邦表示，半導體將是明年的成長主力，預期明年營收占比有望由今年的",
+      "tags": []
+    },
     {
       "title": "輝達揭台灣出貨涉出口管制風險 單一客戶交易恐面臨「重大」罰款",
       "url": "https://news.cnyes.com/news/id/6687589",
       "source": "鉅亨網",
       "published": "2026-12-10T07:04+08:00",
       "summary": "輝達首度揭露，因向台灣未具名客戶出貨受管制晶片，可能遭美國認定違反出口管制並面臨重大罰款。 輝達稱美國SEC、司法部、商務部及多州政府調查Megaspeed、出口管制、黃仁勳人際關係與公司內控等事項。 截至10月25日的2027會計年度第3",
+      "tags": []
+    },
+    {
+      "title": "汎瑋前11月營收創近4年同期高，AI伺服器與機器人新單放量樂看明年營運",
+      "url": "https://tw.stock.yahoo.com/news/%E6%B1%8E%E7%91%8B%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E5%89%B5%E8%BF%914%E5%B9%B4%E5%90%8C%E6%9C%9F%E9%AB%98-ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%88%87%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%96%B0%E5%96%AE%E6%94%BE%E9%87%8F%E6%A8%82%E7%9C%8B%E6%98%8E%E5%B9%B4%E7%87%9F%E9%81%8B-230309717.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-10T07:03+08:00",
+      "summary": "【財訊快報／記者戴海茜報導】汎瑋材料科技(6967)自結11月合併營收1.17億元，年增8.22%；累計前11月合併營收14.8億元，年增16.80%，續創下近4年同期新高，展現第四季傳統旺季、高附加",
       "tags": []
     },
     {
@@ -58,30 +82,6 @@
       "source": "鉅亨網",
       "published": "2026-12-10T05:10+08:00",
       "summary": "台股盤前要聞 1.證交所9日公告，今(10)日台積電( 2330-TW )及迅得( 6438-TW )等2檔發行量加權股價指數成分股進行除息交易。受此影響，兩檔個股合計減少的發行市值，預計將使台股明日開盤加權股價指數蒸發約55.62點，其中",
-      "tags": []
-    },
-    {
-      "title": "輝達最後衝刺！拚「今天台灣時間6點半」壓線交財報",
-      "url": "https://news.cnyes.com/news/id/6687486",
-      "source": "鉅亨網",
-      "published": "2026-12-10T03:15+08:00",
-      "summary": "輝達週三午盤漲約2%，市場預期可在美東5:30前、台灣週四6:30前補交延後申報的Form 10-Q。 財務團隊正趕工完成文件，部分董事先前對倉促提交有疑慮，擔心財報與內控問題未釐清。 季報可能擴增風險與內控揭露，並調整與新加坡業者Mega",
-      "tags": []
-    },
-    {
-      "title": "ASIC需求超越GPU 台廠5強出列",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbVRJd0JIMk9sbE5MajllcVRhUTZUbWpiTUpqZEhRUXJxdmd6N1d0SlJIM0RCeFBPVUl0R0JZTFMwNFZRRURuQldzZmp6d21tNC1lZWRCVTFqMm1mTmxFZFk3TDBuTFJOWjFreXZhVkhpWFlKd2dJN28zSEpiSnlwMDRVd1dPU2JmeWQwaEhwTnN6SEpjUklQMTV5TzhRTVJzUFdIN09YMTN3OWNVVnNkdTMxQnlGN2Frdl9UOWxsNmV2aDlRd1ZmYWVoNA?oc=5",
-      "source": "Yahoo新聞",
-      "published": "2026-12-10T02:05+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "產官攜手AI人才策略！台積電李俊賢：教育從國小開始，每天一小時用AI做跨領域研究",
-      "url": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E8%83%BD%E6%BA%90%E5%B1%80%E9%95%B7%E6%87%B8%E7%BC%BA-%E7%B6%93%E6%BF%9F%E9%83%A8%E6%93%AC%E6%B4%BE%E5%B7%A5%E6%A5%AD%E5%B1%80%E5%89%AF%E5%B1%80%E9%95%B7%E6%B8%B8%E6%8C%AF%E5%81%89%E6%8E%A5%E4%BB%BB-061040578.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-10T00:04+08:00",
-      "summary": "剛從美國亞利桑那行程返臺，台積電（2330）企業規劃組織資深副總經理李俊賢仍特別出席均一平台教育基金會活動，談臺灣如何因應少子化與 AI 浪潮下的人才培育。他指出，台積電目前在全球布局 19 座晶圓廠",
       "tags": []
     }
   ]
