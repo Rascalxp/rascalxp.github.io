@@ -1,23 +1,21 @@
 {
   "chips": {
-    "time": "2026-12-09T15:30:46+08:00",
+    "time": "2026-12-09T15:37:18+08:00",
     "ok": true,
     "errors": []
   },
   "news": {
-    "time": "2026-12-09T15:31:35+08:00",
+    "time": "2026-12-09T15:37:39+08:00",
     "ok": true,
-    "errors": [
-      "from_cnyes 失敗：HTTPSConnectionPool(host='api.cnyes.com', port=443): Read timed out. (read timeout=30)"
-    ]
+    "errors": []
   },
   "media": {
-    "time": "2026-12-09T15:31:03+08:00",
+    "time": "2026-12-09T15:37:36+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-09T15:30:59+08:00",
+    "time": "2026-12-09T15:37:32+08:00",
     "ok": true,
     "errors": []
   }
