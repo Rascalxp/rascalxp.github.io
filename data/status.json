@@ -1,27 +1,23 @@
 {
   "chips": {
-    "time": "2026-12-10T12:10:32+08:00",
+    "time": "2026-12-10T15:00:56+08:00",
     "ok": true,
-    "errors": [
-      "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
-      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261209\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"4077\"', 'TradingValue(Long)(Thousands):\"31501481\"', 'TradingVolume(Short):\"3938\"', 'TradingValue(Short)(Thousands):\"30432835\"', 'TradingVolume(Net):\"139\"', 'TradingValue(Net)(Thousands):\"1068647\"', 'OpenInterest(Long):\"3073\"', 'ContractValueofOpenInterest(Long)(Thousands):\"23771847\"', 'OpenInterest(Short):\"4766\"', 'ContractValueofOpenInterest(Short)(Thousands):\"36845611\"', 'OpenInterest(Net):\"-1693\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-13073764\"}', '']",
-      "散戶微台：找不到資料"
-    ]
+    "errors": []
   },
   "news": {
-    "time": "2026-12-10T12:10:56+08:00",
+    "time": "2026-12-10T15:01:16+08:00",
     "ok": true,
     "errors": [
       "from_google 失敗：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+AI%E6%A6%82%E5%BF%B5%E8%82%A1+when%3A2d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
     ]
   },
   "media": {
-    "time": "2026-12-10T12:10:54+08:00",
+    "time": "2026-12-10T15:01:14+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-10T12:10:49+08:00",
+    "time": "2026-12-10T15:01:10+08:00",
     "ok": true,
     "errors": []
   }
