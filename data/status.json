@@ -1,25 +1,27 @@
 {
   "chips": {
-    "time": "2026-12-12T04:43:13+08:00",
+    "time": "2026-12-12T07:10:40+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
-      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261210\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"3703\"', 'TradingValue(Long)(Thousands):\"29003299\"', 'TradingVolume(Short):\"4250\"', 'TradingValue(Short)(Thousands):\"33231313\"', 'TradingVolume(Net):\"-547\"', 'TradingValue(Net)(Thousands):\"-4228014\"', 'OpenInterest(Long):\"2577\"', 'ContractValueofOpenInterest(Long)(Thousands):\"20119048\"', 'OpenInterest(Short):\"4864\"', 'ContractValueofOpenInterest(Short)(Thousands):\"37936066\"', 'OpenInterest(Net):\"-2287\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-17817018\"}', '']",
+      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261211\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"10379\"', 'TradingValue(Long)(Thousands):\"76832412\"', 'TradingVolume(Short):\"7766\"', 'TradingValue(Short)(Thousands):\"57254486\"', 'TradingVolume(Net):\"2613\"', 'TradingValue(Net)(Thousands):\"19577926\"', 'OpenInterest(Long):\"4045\"', 'ContractValueofOpenInterest(Long)(Thousands):\"29598930\"', 'OpenInterest(Short):\"3649\"', 'ContractValueofOpenInterest(Short)(Thousands):\"26684965\"', 'OpenInterest(Net):\"396\"', 'ContractValueofOpenInterest(Net)(Thousands):\"2913965\"}', '']",
       "散戶微台：找不到資料"
     ]
   },
   "news": {
-    "time": "2026-12-12T04:43:33+08:00",
+    "time": "2026-12-12T07:10:58+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "from_google 失敗：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+AI%E4%BC%BA%E6%9C%8D%E5%99%A8+OR+CoWoS+OR+%E5%8F%B0%E5%BB%A0+when%3A2d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+    ]
   },
   "media": {
-    "time": "2026-12-12T04:43:30+08:00",
+    "time": "2026-12-12T07:10:55+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-12T04:43:26+08:00",
+    "time": "2026-12-12T07:10:51+08:00",
     "ok": true,
     "errors": []
   }
