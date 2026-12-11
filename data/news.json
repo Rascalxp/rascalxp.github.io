@@ -1,11 +1,75 @@
 {
-  "updated": "2026-12-11T08:03:21+08:00",
+  "updated": "2026-12-11T08:36:23+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "b3ba4e307be63e2f80f04a0fad5189de39540dd9",
+  "candidates_sig": "20fd2514e1195a2805965551eaa0fb1a040c617a",
   "items": [
     {
-      "title": "美股週四下跌，台股週五恐開低",
+      "title": "獨家／輝達機密曝光！駭客罕見受訪全說了 台廠「健策」也遭點名",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOQ1FvdlZiRzR2ZHZRcEh3dHhYTWlURnVFQmFhX3l5S1lsMGpxdHoxRnZNSHdjZzFTcFdjczdoYU5pYXpQb1JQakFGVUVJOVYzbW1jc2tILUc3Yi0xdXFGOWNrcm9sRENRbUxlZnpJRWZTczNTd283NENheHpDR3MxTmQta0prMll0eTNyOHhvSnBXU2NYV0dScmt4UUVHd2Q5YVA5bUFaQ1RpS01tTm9rb0VaNEJvRG4xVzZzR1ZLc19NQU1YbFEzM1FobFRwdE1Gcl9kVkQ2Wl9JVWtRSEYwckRUbzIxUk83UUFaeDhBMXNSYVRfdWdpMHRGTFVaTFJzRXVjbHFxV3pCcVlZeW9uQ1FfMW1NRVI5QXp3SmJIVGcxY0VoU0l4ZUlnNnFMbWt5aS0teW9Uanc5clJMaUpFaVNGRXlMcGJnSm00bmI1ZnVTQ0M5S0k3YTFGNkQ?oc=5",
+      "source": "Yahoo股市",
+      "published": "2026-12-11T08:07+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "12／11盤前｜思科、博通雙喜臨門台鏈概念股商機刷一排- 證券",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nZndXNEJoeEQ0YkVPWHgwSkk5QzJTYzVnWnREcXlfOGJrdFdPOW92ZXF6Tkp5TTJTYXltT1RJeXZYaVF0Ujd4RmhHdmpDSkNleUJ3TUxOclFpWlhRdk80?oc=5",
+      "source": "工商時報",
+      "published": "2026-12-11T08:06+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "台積電ADR跌約5%較台股溢價收斂至約1.5%",
+      "url": "https://news.cnyes.com/news/id/6689914",
+      "source": "鉅亨網",
+      "published": "2026-12-11T08:00+08:00",
+      "summary": "美股半導體股10日遭遇賣壓，台積電(2330-TW)美國存託憑證（ADR）收在約324美元，下跌約5%。以1單位ADR代表5股普通股、美元兌新台幣約33元換算，折合台股約2,140元，較台積電10日收盤價2,110元溢價約1.5%，比前一個",
+      "tags": []
+    },
+    {
+      "title": "【盤前焦點】費半挫4.69% 投顧：台股留意權值股賣壓",
+      "url": "https://tw.stock.yahoo.com/news/%E7%9B%A4%E5%89%8D%E7%84%A6%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E6%8C%AB4-69-%E6%8A%95%E9%A1%A7-%E5%8F%B0%E8%82%A1%E7%95%99%E6%84%8F%E6%AC%8A%E5%80%BC%E8%82%A1%E8%B3%A3%E5%A3%93-235311078.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-11T07:53+08:00",
+      "summary": "（中央社記者何秀玲台北2026年12月11日電）人工智慧（AI）融資疑慮與升息預期夾擊，美股10日重挫，道瓊工業指數下跌逾1500點，費城半導體指數下挫4.69%，台積電ADR下跌4.73%，台指期夜",
+      "tags": []
+    },
+    {
+      "title": "費半挫4.69% 投顧：台股留意權值股賣壓與資金輪動",
+      "url": "https://tw.news.yahoo.com/%E8%B2%BB%E5%8D%8A%E6%8C%AB4-69-%E6%8A%95%E9%A1%A7-%E5%8F%B0%E8%82%A1%E7%95%99%E6%84%8F%E6%AC%8A%E5%80%BC%E8%82%A1%E8%B3%A3%E5%A3%93%E8%88%87%E8%B3%87%E9%87%91%E8%BC%AA%E5%8B%95-235239565.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-11T07:52+08:00",
+      "summary": "（中央社記者何秀玲台北11日電）人工智慧（AI）融資疑慮與升息預期夾擊，美股10日重挫，道瓊工業指數下跌逾1500點，費城半導體指數下挫4.69%，台積電ADR下跌4.73%，台指期夜盤下跌1273點",
+      "tags": []
+    },
+    {
+      "title": "美國晶片禁令發酵！陸行之：記憶體3產業降速 台積電Q4營收難達高標",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4%E7%99%BC%E9%85%B5-%E9%99%B8%E8%A1%8C%E4%B9%8B-%E8%A8%98%E6%86%B6%E9%AB%943%E7%94%A2%E6%A5%AD%E9%99%8D%E9%80%9F-%E5%8F%B0%E7%A9%8D%E9%9B%BBq4%E7%87%9F%E6%94%B6%E9%9B%A3%E9%81%94%E9%AB%98%E6%A8%99-235053199.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-11T07:50+08:00",
+      "summary": "美國晶片禁令提前發酵，知名半導體分析師陸行之表示，美國BIS管制新規或許已有影響，台灣半導體和科技產業鏈11月份營收年增加速的產業，比10月份少了一半，僅CCL/PCB、WiFi晶片、CoWoS先進封",
+      "tags": []
+    },
+    {
+      "title": "AI疑慮與升息夾擊！美股道瓊暴跌1586點失守5萬點 台積電ADR重挫4.73%",
+      "url": "https://tw.news.yahoo.com/ai%E7%96%91%E6%85%AE%E8%88%87%E5%8D%87%E6%81%AF%E5%A4%BE%E6%93%8A-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E6%9A%B4%E8%B7%8C1586%E9%BB%9E%E5%A4%B1%E5%AE%885%E8%90%AC%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%87%8D%E6%8C%AB4-73-234551059.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-11T07:45+08:00",
+      "summary": "[Newtalk新聞] 由於對人工智慧（AI）發展和通膨的疑慮加深，使得AI類股賣壓加劇。美國股市10日暴跌，道瓊工業指數大跌1586.58點、3.13%，失守5萬點大關，創下自11月5日以來的最大單",
+      "tags": []
+    },
+    {
+      "title": "AI疑慮再起！美股收黑 道瓊重挫逾1500點、台積電ADR大跌5%",
+      "url": "https://tw.news.yahoo.com/ai%E7%96%91%E6%85%AE%E5%86%8D%E8%B5%B7-%E7%BE%8E%E8%82%A1%E6%94%B6%E9%BB%91-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB%E9%80%BE1500%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%A4%A7%E8%B7%8C5-232926728.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-11T07:29+08:00",
+      "summary": "華爾街主要股票指數週四（12/10）重挫，人工智慧（AI）相關類股賣壓加劇，主因是市場再度憂心融資問題，且最新通膨數據也未能緩解市場對美國可能進一步升息的疑慮。",
+      "tags": []
+    },
+    {
+      "title": "美股週四重挫，台股週五恐開低",
       "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%80%B1%E5%9B%9B%E4%B8%8B%E8%B7%8C-%E5%8F%B0%E8%82%A1%E9%80%B1%E4%BA%94%E6%81%90%E9%96%8B%E4%BD%8E-232012196.html",
       "source": "Yahoo 股市",
       "published": "2026-12-11T07:20+08:00",
@@ -18,70 +82,6 @@
       "source": "鉅亨網",
       "published": "2026-12-11T07:20+08:00",
       "summary": "KPMG指COP31後企業淨零轉型進入成果檢視，減碳表現已影響融資與訂單決策。 未來需聚焦電氣化、AI賦能與轉型金融，並把公正轉型納入布局。 台灣受國際資本與品牌供應鏈壓力，能源、科技與資金配置須提前調整。",
-      "tags": []
-    },
-    {
-      "title": "AI恐現資金缺口、Fed釋鷹派訊號！道瓊重挫1586點、美股七巨頭全收黑 台積電ADR摔近5%",
-      "url": "https://tw.stock.yahoo.com/news/ai%E6%81%90%E7%8F%BE%E8%B3%87%E9%87%91%E7%BC%BA%E5%8F%A3-fed%E9%87%8B%E9%B7%B9%E6%B4%BE%E8%A8%8A%E8%99%9F-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB1586%E9%BB%9E-%E7%BE%8E%E8%82%A1%E4%B8%83%E5%B7%A8%E9%A0%AD%E5%85%A8%E6%94%B6%E9%BB%91-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%91%94%E8%BF%915-231500718.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-11T07:15+08:00",
-      "summary": "[FTNN新聞網]記者陳宣穎／綜合報導美股週四（10日）全面走弱，主要受到AI概念股賣壓擴大、融資疑慮升溫，以及聯準會（Fed）偏鷹態度等利空衝擊，道瓊工業指數...",
-      "tags": []
-    },
-    {
-      "title": "高盛看好聯發科三大成長動能 維持7,100元目標價",
-      "url": "https://tw.news.yahoo.com/%E9%AB%98%E7%9B%9B%E7%9C%8B%E5%A5%BD%E8%81%AF%E7%99%BC%E7%A7%91%E4%B8%89%E5%A4%A7%E6%88%90%E9%95%B7%E5%8B%95%E8%83%BD-%E7%B6%AD%E6%8C%817-100%E5%85%83%E7%9B%AE%E6%A8%99%E5%83%B9-224606047.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-11T06:46+08:00",
-      "summary": "高盛證券近日在台北舉行「高盛亞洲科技之旅」後，維持對聯發科7,100元目標價、25倍本益比及「買進」評等。高盛看好聯發科有三大成長動能，即特殊應用IC（ASIC）市場滲透率提升、憑藉完整產品線拓展新客",
-      "tags": []
-    },
-    {
-      "title": "聯發科上月營收715億創高 今年美元業績增幅可望優於預期",
-      "url": "https://tw.news.yahoo.com/%E8%81%AF%E7%99%BC%E7%A7%91%E4%B8%8A%E6%9C%88%E7%87%9F%E6%94%B6715%E5%84%84%E5%89%B5%E9%AB%98-%E4%BB%8A%E5%B9%B4%E7%BE%8E%E5%85%83%E6%A5%AD%E7%B8%BE%E5%A2%9E%E5%B9%85%E5%8F%AF%E6%9C%9B%E5%84%AA%E6%96%BC%E9%A0%90%E6%9C%9F-224606626.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-11T06:46+08:00",
-      "summary": "晶片大廠聯發科昨（10）日公布11月營收，在資料中心AI加速器特殊應用IC（ASIC）出貨放量助攻下，單月業績達715.05億元，月增近三成，創單月歷史新高紀錄。該公司先前預期第4季營收將呈現強勁季增",
-      "tags": []
-    },
-    {
-      "title": "美股大跌！台指期夜盤狂瀉1273點 台積電期貨下殺",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%A4%A7%E8%B7%8C-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E7%8B%82%E7%80%891273%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%9C%9F%E8%B2%A8%E4%B8%8B%E6%AE%BA-224235248.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-11T06:42+08:00",
-      "summary": "即時中心／綜合報導受到美國聯準會釋出可能進一步升息的訊號，加上市場對人工智慧基礎建設融資感到擔憂，引發投資人拋售潮，美國股市週四（10日）大幅收黑。受美股震盪影響，台指期夜盤今（11）日下跌1,273",
-      "tags": []
-    },
-    {
-      "title": "【盤前】AI融資警報美股崩跌！台指夜盤殺1273點 台股今恐不妙",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1veGlYYjR6RTNGM2Vpb3RvdElzdFNZaTBHajJlWW80YUp5eEJZYU45MDJUbFdkQ2pFRFFRTmZ5djhVU3VaNHhVcFpVMA?oc=5",
-      "source": "三立新聞",
-      "published": "2026-12-11T06:35+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台積電點名設備商供貨不足 SpaceX自建晶片廠可望受惠",
-      "url": "https://news.cnyes.com/news/id/6689825",
-      "source": "鉅亨網",
-      "published": "2026-12-11T06:01+08:00",
-      "summary": "SpaceX週四逆勢漲0.90%至139.22美元，延續終止與特斯拉合併談判後反彈。 亞利桑那州批准SpaceX 500億美元AI資料中心，預定2027年開工。 魏哲家點名ASML、AMAT、LRCX設備不足；市場指Terafab或受惠，目",
-      "tags": []
-    },
-    {
-      "title": "瀚亞：台股還會創高！AI不再閉眼買 明年拚的是毛利率",
-      "url": "https://tw.news.yahoo.com/%E7%80%9A%E4%BA%9E-%E5%8F%B0%E8%82%A1%E9%82%84%E6%9C%83%E5%89%B5%E9%AB%98-ai%E4%B8%8D%E5%86%8D%E9%96%89%E7%9C%BC%E8%B2%B7-%E6%98%8E%E5%B9%B4%E6%8B%9A%E7%9A%84%E6%98%AF%E6%AF%9B%E5%88%A9%E7%8E%87-213500707.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-11T05:35+08:00",
-      "summary": "瀚亞投信發表2027年投資展望，預估明年台股企業獲利將成長29%，全球升息周期有望在上半年見頂。台股本益比目前處於13至14倍的偏低水準，指數仍有機會突破今年高點創新高。選股策略將由全面擴張轉為基本面",
-      "tags": []
-    },
-    {
-      "title": "〈台股盤前要聞〉台積電11月營收5619億元寫同期高、技嘉回應AI伺服器轉運風波：合法合規、違規依法追究",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16QXBlaHRoRVRqVFZ5ZlJ2ZkM5ZWU1SHloYlFiZlBZOXYzeXJNRWdqdnhZTHBxV1FfS0hnUXA1MzU1RThnbWFHeThoWDAtNTQ?oc=5",
-      "source": "鉅亨網",
-      "published": "2026-12-11T05:12+08:00",
-      "summary": "",
       "tags": []
     }
   ]
