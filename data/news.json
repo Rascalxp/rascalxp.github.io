@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-11T15:01:13+08:00",
+  "updated": "2026-12-11T15:31:05+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "369736761c7c6d16a668234995db62e11bb5fad3",
+  "candidates_sig": "f40af5399020edb56b53725f9498c50afb0663e8",
   "items": [
+    {
+      "title": "台股「股匯雙殺」狂瀉2,065點！外資本周「連5砍」提款近1,300億",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1-%E8%82%A1%E5%8C%AF%E9%9B%99%E6%AE%BA-%E7%8B%82%E7%80%892-065%E9%BB%9E-%E5%A4%96%E8%B3%87%E6%9C%AC%E5%91%A8-072023473.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-11T15:20+08:00",
+      "summary": "[Newtalk新聞] 輝達（NVIDIA）執行長黃仁勳相關風波持續延燒，加上新興雲端服務商（Neocloud）Nscale 因融資問題暫停美國西維吉尼亞州資料中心建設，加深市場對 AI 基建債務融資",
+      "tags": []
+    },
+    {
+      "title": "AI基建融資疑慮延燒，KOSPI週五重挫5.36%，SK海力士、三星電機瀉逾8%",
+      "url": "https://tw.stock.yahoo.com/news/ai%E5%9F%BA%E5%BB%BA%E8%9E%8D%E8%B3%87%E7%96%91%E6%85%AE%E5%BB%B6%E7%87%92-kospi%E9%80%B1%E4%BA%94%E9%87%8D%E6%8C%AB5-36-sk%E6%B5%B7%E5%8A%9B%E5%A3%AB-%E4%B8%89%E6%98%9F%E9%9B%BB%E6%A9%9F%E7%80%89%E9%80%BE8-070951722.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-11T15:09+08:00",
+      "summary": "【財訊快報／陳孟朔】美股上日主要股指急殺3%以上，人工智慧(AI)基建融資疑慮延燒至亞洲。台股週五(11日)急挫5.31%，與下跌5.36%的韓股並稱亞股難兄難弟。韓國綜合股價指數(KOSPI)收盤大",
+      "tags": []
+    },
+    {
+      "title": "【盤後】台股大屠殺！32檔千金股跌停潮 資金轉向傳產、生技與資安",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%A7%E5%B1%A0%E6%AE%BA-32%E6%AA%94%E5%8D%83%E9%87%91%E8%82%A1%E8%B7%8C%E5%81%9C%E6%BD%AE-%E8%B3%87%E9%87%91%E8%BD%89%E5%90%91%E5%82%B3%E7%94%A2-%E7%94%9F%E6%8A%80%E8%88%87%E8%B3%87%E5%AE%89-070100942.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-11T15:01+08:00",
+      "summary": "台股11日重挫2,065.73點收36,814.39點，主因費半重挫及美國參議員提案擬暫停AI資料中心擴建增添變數。電子權值與千金股血崩，PCB、散熱等32檔個股陷跌停潮。資金轉向傳產、生技及資安等避",
+      "tags": []
+    },
     {
       "title": "台股大跌2000點，AI融資疑慮再起，台達電崩8%，摔出千元俱樂部！｜口袋日報｜2026.12.11",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10Y0x0b2VvVVZjRk1vdnBHci1OX0FOTU00UUczT1QwcmVXM3VXcFNJa2lMMnRvQmpqTHBqY0RHSDRUTHFXNDFDU1FubzE3bWNYamVPek9kQmNBNFBJdTBabQ?oc=5",
@@ -18,22 +42,6 @@
       "source": "永豐金證券",
       "published": "2026-12-11T14:37+08:00",
       "summary": "",
-      "tags": []
-    },
-    {
-      "title": "AI疑慮與升息隱憂美股走弱 台股盤中重挫逾2千點",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yUjlFOTJia29fNTl6amE5SHg3M1I4MVFueFFvN1pwd0ZlT3h2RFZIZUZIRE56WFNrSmtrQmt2dzc3MGkwT1FuWUhWT045ZXM?oc=5",
-      "source": "公視新聞",
-      "published": "2026-12-11T14:20+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "星展銀行估台灣明年GDP放緩至6.6%，政策利率為2.125%",
-      "url": "https://tw.stock.yahoo.com/news/%E6%98%9F%E5%B1%95%E9%8A%80%E8%A1%8C%E4%BC%B0%E5%8F%B0%E7%81%A3%E6%98%8E%E5%B9%B4gdp%E6%94%BE%E7%B7%A9%E8%87%B36-6-%E6%94%BF%E7%AD%96%E5%88%A9%E7%8E%87%E7%82%BA2-125-061721488.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-11T14:17+08:00",
-      "summary": "【財訊快報／劉敏夫】外電報導指出，星展銀行於2027年台灣經濟展望報告中指出，儘管全球面臨地緣政治分裂與保護主義升溫，人工智慧(AI)相關貿易與投資仍將是明年全球經濟成長的主要動力，台灣憑藉在AI價值",
       "tags": []
     },
     {
@@ -74,14 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-11T13:49+08:00",
       "summary": "美股週四（10日）哀鴻遍野，人工智慧（AI）雲端業者Nscale因融資問題暫停資料中心建設，引發市場對AI基礎設施投資能否持續的疑慮，加上美國通膨居高不下，聯準會（Fed）後續升息陰影揮之不去，恐慌指",
-      "tags": []
-    },
-    {
-      "title": "黑色星期五來襲！台股崩跌2065點 創史上第6大跌點",
-      "url": "https://tw.stock.yahoo.com/news/%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%BA%94%E4%BE%86%E8%A5%B2-%E5%8F%B0%E8%82%A1%E5%B4%A9%E8%B7%8C2065%E9%BB%9E-%E5%89%B5%E5%8F%B2%E4%B8%8A%E7%AC%AC6%E5%A4%A7%E8%B7%8C%E9%BB%9E-054702306.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-11T13:47+08:00",
-      "summary": "即時中心／綜合報導受到美國聯準會釋出可能進一步升息的訊號，加上市場對人工智慧基礎建設融資感到擔憂，引發投資人拋售潮，美國股市週四（10日）大幅收黑。受美股震盪影響，台股今（11）日早盤下跌1511.8",
       "tags": []
     }
   ]
