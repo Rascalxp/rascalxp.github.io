@@ -1,23 +1,21 @@
 {
   "chips": {
-    "time": "2026-12-11T15:30:45+08:00",
+    "time": "2026-12-11T15:45:31+08:00",
     "ok": true,
-    "errors": [
-      "三大法人抓取失敗：HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/fund/BFI82U?type=day&dayDate=20261211&response=json (Caused by NameResolutionError(\"HTTPSConnection(host='www.twse.com.tw', port=443): Failed to resolve 'www.twse.com.tw' ([Errno -5] No address associated with hostname)\"))"
-    ]
+    "errors": []
   },
   "news": {
-    "time": "2026-12-11T15:31:05+08:00",
+    "time": "2026-12-11T15:45:52+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-11T15:31:02+08:00",
+    "time": "2026-12-11T15:45:48+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-11T15:30:58+08:00",
+    "time": "2026-12-11T15:45:44+08:00",
     "ok": true,
     "errors": []
   }
