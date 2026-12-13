@@ -1,86 +1,86 @@
 {
-  "updated": "2026-12-13T07:10:50+08:00",
+  "updated": "2026-12-13T12:10:50+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "62b6f147e344d1799a5870fc8b9c48c0be2cd4c0",
+  "candidates_sig": "a87dbdf4ffb508f33c74fbd79f5fe8968b3a2a10",
   "items": [
     {
-      "title": "【AI網攻】駭客30分鐘破防台灣6檔資安概念股迎商機| 財經焦點",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84MEN1VndXd3Myc2ZlWFVPQmpVRmZVV1p0RDRSY1FiUzlZWHF5WDhjSjJGN2kwRWxaZXhBS1BtWEpvRUFlR3o0YmpsMXFQWWVLTWVwdzZyd0Y3cEZn?oc=5",
-      "source": "太報 TaiSounds",
-      "published": "2026-12-13T07:00+08:00",
+      "title": "台積電11月營收史上第二高 AI需求外溢成熟製程",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB11%E6%9C%88%E7%87%9F%E6%94%B6%E5%8F%B2%E4%B8%8A%E7%AC%AC%E4%BA%8C%E9%AB%98-ai%E9%9C%80%E6%B1%82%E5%A4%96%E6%BA%A2%E6%88%90%E7%86%9F%E8%A3%BD%E7%A8%8B-035310456.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-13T11:53+08:00",
+      "summary": "火報記者 陶維昇／報導 AI熱潮持續推升台灣晶圓代工業績。據台灣TVBS新聞網英文頻道12月13日報導，台灣四 …",
+      "tags": []
+    },
+    {
+      "title": "台股急跌洗籌碼、本益比低於十年均線 法人看2027年AI應用變現成多空分水嶺",
+      "url": "https://news.cnyes.com/news/id/6692007",
+      "source": "鉅亨網",
+      "published": "2026-12-13T11:26+08:00",
+      "summary": "近期台股受美債殖利率走升、美國通膨壓力，以及市場提前反映2027年美國聯準會可能升息至少兩碼的預期衝擊，加上AI資料中心融資風險與晶片出口管制等不確定因素干擾，使科技股成為這波市場調整的主要焦點。安聯台灣大壩基金經理人蕭惠中指出，台股與美股",
+      "tags": []
+    },
+    {
+      "title": "中芯會變成「中國版台積電」？矢板明夫直言還太早 但1跡象要注意：大客戶開始給晶片生產機會",
+      "url": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8A%AF%E6%9C%83%E8%AE%8A%E6%88%90-%E4%B8%AD%E5%9C%8B%E7%89%88%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E7%9F%A2%E6%9D%BF%E6%98%8E%E5%A4%AB%E7%9B%B4%E8%A8%80%E9%82%84%E5%A4%AA%E6%97%A9-%E4%BD%861%E8%B7%A1%E8%B1%A1%E8%A6%81%E6%B3%A8%E6%84%8F-%E5%A4%A7%E5%AE%A2%E6%88%B6%E9%96%8B%E5%A7%8B%E7%B5%A6%E6%99%B6%E7%89%87%E7%94%9F%E7%94%A2%E6%A9%9F%E6%9C%83-032000142.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-13T11:20+08:00",
+      "summary": "[FTNN新聞網]財經中心／綜合報導受到輝達（NVIDIA）黃仁勳出軌事件如今未平息影響，近期美股、台股表現都震盪不斷，而就在這時中國經濟報導相對友善的《日本...",
+      "tags": []
+    },
+    {
+      "title": "美股走揚助台股反彈 法人：前波低點不宜跌破待量能回流",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%B5%B0%E6%8F%9A%E5%8A%A9%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88-%E6%B3%95%E4%BA%BA-%E5%89%8D%E6%B3%A2%E4%BD%8E%E9%BB%9E%E4%B8%8D%E5%AE%9C%E8%B7%8C%E7%A0%B4%E5%BE%85%E9%87%8F%E8%83%BD%E5%9B%9E%E6%B5%81-015416248.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-13T09:54+08:00",
+      "summary": "（中央社記者潘智義台北13日電）在美國聯準會（Fed）升息、人工智慧（AI）業者融資成本升高及美國加強出口管制力道下，台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.0",
+      "tags": []
+    },
+    {
+      "title": "外籍散戶買台股遇隱形關卡 在台港日韓投資人點3痛點",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E7%B1%8D%E6%95%A3%E6%88%B6%E8%B2%B7%E5%8F%B0%E8%82%A1%E9%81%87%E9%9A%B1%E5%BD%A2%E9%97%9C%E5%8D%A1-%E5%9C%A8%E5%8F%B0%E6%B8%AF%E6%97%A5%E9%9F%93%E6%8A%95%E8%B3%87%E4%BA%BA%E9%BB%9E3%E7%97%9B%E9%BB%9E-014857449.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-13T09:48+08:00",
+      "summary": "（中央社記者高華謙台北2026年12月13日電）受惠於AI產業蓬勃發展，台股成為這波外國人投資關注市場之一，不過在台日韓港籍投資人反映，投資台股遇3痛點，包括開立證券戶程序繁瑣且須臨櫃辦理，其次為外語",
+      "tags": []
+    },
+    {
+      "title": "外國人也瘋全民買股運動 直擊在台日韓港人看台股魅力",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E5%9C%8B%E4%BA%BA%E4%B9%9F%E7%98%8B%E5%85%A8%E6%B0%91%E8%B2%B7%E8%82%A1%E9%81%8B%E5%8B%95-%E7%9B%B4%E6%93%8A%E5%9C%A8%E5%8F%B0%E6%97%A5%E9%9F%93%E6%B8%AF%E4%BA%BA%E7%9C%8B%E5%8F%B0%E8%82%A1%E9%AD%85%E5%8A%9B-014855871.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-13T09:48+08:00",
+      "summary": "（中央社記者高華謙台北2026年12月13日電）剛下班的香港人李先生身穿襯衫、難掩疲憊，但談起人工智慧（AI）、半導體產業及台股前景，眼神亮了起來，他拿起手機展示持股，只見港股、台股雙雙走跌，但台股持",
+      "tags": []
+    },
+    {
+      "title": "特化廠晶呈擴大應用 以氣體蝕刻搶攻先進封裝商機",
+      "url": "https://tw.stock.yahoo.com/news/%E7%89%B9%E5%8C%96%E5%BB%A0%E6%99%B6%E5%91%88%E6%93%B4%E5%A4%A7%E6%87%89%E7%94%A8-%E4%BB%A5%E6%B0%A3%E9%AB%94%E8%9D%95%E5%88%BB%E6%90%B6%E6%94%BB%E5%85%88%E9%80%B2%E5%B0%81%E8%A3%9D%E5%95%86%E6%A9%9F-014853895.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-13T09:48+08:00",
+      "summary": "（中央社記者潘智義台北2026年12月13日電）人工智慧產業中長期發展趨勢明確，先進封裝玻璃鑽孔（TGV）技術成為台廠尋求跨域半導體供應鏈、搶攻AI商機的熱門選擇。特用化學氣體廠晶呈科技(4768)表",
+      "tags": []
+    },
+    {
+      "title": "輝達「只租不賣」卡死晶片走私台廠慘了？資深分析師喊短線利空、長線利多：估值穩定提升只怕1風險",
+      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNY2MyUElGaGNSQzRtRkRraGo4dU4zUThWaHVoSzdvX2VHZUZMSFlaaTRabzZMbHUxQ25rZG1sZnpVaGNoZE45NHE2Ui1oZkNMTnRSTXAtTzZpX1ZRQXpmR0d3X1d5YWp0TnlpVUhtbUd3Z2ZJeXY0V3pQekRoNlk2bTBVdk5pMUV4OUZoMGJlRVZlbmlaNFd5dHZRdlhMNld1aF9pdmY5VVJqUzNqWVZPanVjV01PVEl0bFhCeVF1S3p0STRXZWtjYTRrZ0ljQVFla09zSGNiZE5jVWROblV3dC1lbDdva0NVdlVKZTRKN1JTYWxLM3dNY0hXVTJUdndZeTBJcWRQbll2eG9HZDJCNllIMXQ2Z01sbWlDaWE4RG5BR0QtbGNqWmpWUjNvRWR5Wkl6TlByUjB5MTVwMGFjSjhGaWZYSDJLdnZxMUN0RmZmdHA5YWRqdHcyd2NJWDd5ZWtCemlCRmk3UV8xVFp3MEFBUTl6U3h0WjEtSmVDeTV3cVo3RUNnaEZZc3gwYXRtLXJaVHVTUjg3NlZ6d0wzUmt3NExJOFowZXRYczFEQTh5aXpqRXg3QzdTM1dKOTdvelRWT3dhRzE?oc=5",
+      "source": "Yahoo股市",
+      "published": "2026-12-13T09:47+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "台股週跌10.13％全球最慘！投信：震盪後市仍不悲觀",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E8%B7%8C10-13-%E5%85%A8%E7%90%83%E6%9C%80%E6%85%98-%E6%8A%95%E4%BF%A1-%E9%9C%87%E7%9B%AA%E5%BE%8C%E5%B8%82%E4%BB%8D%E4%B8%8D%E6%82%B2%E8%A7%80-224703792.html",
+      "title": "台股單周狂瀉4,149點全球最慘！AI鏈全倒「過來人淚嘆：今年最後悔買這幾檔」內資悄悄躲進這2大避風港",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%96%AE%E5%91%A8%E7%8B%82%E7%80%894-149%E9%BB%9E%E5%85%A8%E7%90%83%E6%9C%80%E6%85%98-ai%E9%8F%88%E5%85%A8%E5%80%92-%E9%81%8E%E4%BE%86%E4%BA%BA%E6%B7%9A%E5%98%86-%E4%BB%8A%E5%B9%B4%E6%9C%80%E5%BE%8C%E6%82%94%E8%B2%B7%E9%80%99%E5%B9%BE%E6%AA%94-013337546.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-13T06:47+08:00",
-      "summary": "台股遭逢「空襲警報」！一週慘摔跌幅10.13%、是全球股市跌幅最嚴重。投信表示，由於人工智慧（AI）融資疑慮再起等利空夾擊，上週共下挫4,149.07點，收在36,814.39點；不過，展望台股後勢，",
+      "published": "2026-12-13T09:33+08:00",
+      "summary": "台股上周（12月7日至12月11日）遭遇劇烈系統性修正，加權指數單周累計重挫4,149.07點，跌幅高達10.13％，終場收在36,814.39點，創下全球主要股市最重跌幅。全體上市公司總市值單周蒸發",
       "tags": []
     },
     {
-      "title": "廣達 AI伺服器續強",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUVBZdnRmVTRrT2g2TUdmQjZhdkZybEtJcWJEcHM1dUpMdFV1eDNpVl9iN25mV1VkeEd6RVdMVFVfTG9WaXotUml1X1UwTGMyUlN0TGhkMGZ1MzVubkN4a0poWHA0c1JTNmJB?oc=5",
-      "source": "中時新聞網",
-      "published": "2026-12-13T04:10+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "波蘭學者結合AI辨識宇宙粒子 赴台灣發表研究獲研討會獎項",
-      "url": "https://tw.stock.yahoo.com/news/%E6%B3%A2%E8%98%AD%E5%AD%B8%E8%80%85%E7%B5%90%E5%90%88ai%E8%BE%A8%E8%AD%98%E5%AE%87%E5%AE%99%E7%B2%92%E5%AD%90-%E8%B5%B4%E5%8F%B0%E7%81%A3%E7%99%BC%E8%A1%A8%E7%A0%94%E7%A9%B6%E7%8D%B2%E7%A0%94%E8%A8%8E%E6%9C%83%E7%8D%8E%E9%A0%85-195618542.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-13T03:56+08:00",
-      "summary": "圖／本報資料庫商傳媒｜何映辰／台北報導波蘭羅茲大學研究團隊運用神經網路辨識宇宙高能微中子，相關研究成果在台灣雲林縣舉行的國際工程研討會中發表並獲獎。該技術可即時分辨來自外太空的罕見粒子訊號，辨識準確率",
-      "tags": []
-    },
-    {
-      "title": "分析師2027年最看好「這5檔」！台積電、輝達雙雙上榜",
-      "url": "https://tw.news.yahoo.com/%E5%88%86%E6%9E%90%E5%B8%AB2027%E5%B9%B4%E6%9C%80%E7%9C%8B%E5%A5%BD-%E9%80%995%E6%AA%94-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E8%BC%9D%E9%81%94%E9%9B%99%E9%9B%99%E4%B8%8A%E6%A6%9C-181500745.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-13T02:15+08:00",
-      "summary": "AI概念股年底面臨賣壓，但資深分析師德魯里從基本面出發，看好輝達、博通、台積電、美光及SanDisk等五大AI概念股，預期2027年市場信心將回溫且潛力可觀。儘管近期受到走私管制與景氣循環疑慮影響，但",
-      "tags": []
-    },
-    {
-      "title": "下周一台股迎反彈契機？江國中曝「持股4級淘汰術」：這群老AI快減碼",
-      "url": "https://tw.news.yahoo.com/%E4%B8%8B%E5%91%A8-%E5%8F%B0%E8%82%A1%E8%BF%8E%E5%8F%8D%E5%BD%88%E5%A5%91%E6%A9%9F-%E6%B1%9F%E5%9C%8B%E4%B8%AD%E6%9B%9D-%E6%8C%81%E8%82%A14%E7%B4%9A%E6%B7%98%E6%B1%B0%E8%A1%93-%E9%80%99%E7%BE%A4%E8%80%81ai%E5%BF%AB%E6%B8%9B%E7%A2%BC-170700557.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-13T01:07+08:00",
-      "summary": "台股暴跌2,065點後迎來美股強彈與夜盤大漲近800點契機！摩爾投顧分析師江國中強調AI非泡沫，並公開「持股4級淘汰術」，點名台積電等A級股抱緊，鴻海、廣達等老AI與D級股則建議趁反彈減碼換股。（記者",
-      "tags": []
-    },
-    {
-      "title": "【Token經濟學】台廠聯發科技嘉緯創搶蓋算力中心內用成本曝光| 財經焦點",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZld3MFdMZUNNWEpudDZNYWQzdkRYZG44UnZOSWZRUXhZUnJkYjJZX0htU3hkaFlYcXFGSlJnV1p3OGhYdFR5ZlF1Xzc0MFZMZWZ1cGllaFhpbVYt?oc=5",
-      "source": "太報 TaiSounds",
-      "published": "2026-12-13T00:30+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "輝達內控風波 投顧：台股短線震盪長線看多",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80VW42U2lFa0R4cVZPd2s5cHRPWmJZcjZlSVRKNmEzdmY1NzBtX2pTSFo5REVTMGJvTFpJRmdWQ3VRd3ZVWnNsRlhGRDdxZWtvVWFrTVlNbjcxQdIBX0FVX3lxTE0wZEtoRmFNMFBXVGlCUE5xWHBsSXBuRmdNRnVIR3lFRTloUXh2RnZOcU9vS1hqanV2YmZpbHE5SGxmcm05VTFFMHJOMGF3Ym44eFdubGM1YXEzMVEzd3ZF?oc=5",
-      "source": "經濟日報",
-      "published": "2026-12-13T00:24+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台股失守4萬點V轉無望？阮慕驊喊長期抗戰：2027年看好ASIC成主軸",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%B1%E5%AE%884%E8%90%AC%E9%BB%9Ev%E8%BD%89%E7%84%A1%E6%9C%9B-%E9%98%AE%E6%85%95%E9%A9%8A%E5%96%8A%E9%95%B7%E6%9C%9F%E6%8A%97%E6%88%B0-2027%E5%B9%B4%E7%9C%8B%E5%A5%BDasic%E6%88%90%E4%B8%BB%E8%BB%B8-140000191.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-12T22:00+08:00",
-      "summary": "受AI投資回報疑慮、AI監管政策不確定性升溫影響，台股日前近5萬點大關回落，11月6日失守4萬點後指數開始狂跌，11月20日一度下探3萬6,000點，截至11月23日止波段跌幅近28%（依5萬點回落至",
-      "tags": []
-    },
-    {
-      "title": "黃仁勳出席閉門聽證會衝擊台廠？翁履中示警：美管制升級恐加速台灣產業外移 | 許恩祐 | 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lZ0p1SVRHRllyVWtSV3IydFFYOWxXVGVNcVZUNWFIRnNFdmJXSjllYnlhRlBkaUV3SUtvQS15c1l2UGpnS2s2RjBDbUtYZw?oc=5",
-      "source": "風傳媒",
-      "published": "2026-12-12T21:25+08:00",
+      "title": "AI伺服器代工廠明年戰況曝！大摩首選「是它」、機櫃產量暴增88% 鴻海市占率上看43%",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VTmMtVk9qNENWS1o1N0JpZVJrZWIxZXZTSzJka0RxVkNkYnN2X0JHRU1WcGpPR1A5QU5jVm5Mam51Und2WWZXODc3SQ?oc=5",
+      "source": "FTNN 新聞網",
+      "published": "2026-12-13T09:20+08:00",
       "summary": "",
       "tags": []
     }
