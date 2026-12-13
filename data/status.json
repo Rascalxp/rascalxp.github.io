@@ -1,6 +1,6 @@
 {
   "chips": {
-    "time": "2026-12-13T12:18:23+08:00",
+    "time": "2026-12-13T17:58:22+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
@@ -9,17 +9,23 @@
     ]
   },
   "news": {
-    "time": "2026-12-13T12:18:42+08:00",
+    "time": "2026-12-13T17:58:38+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-13T12:18:40+08:00",
+    "time": "2026-12-13T17:58:35+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "影片 VtvOqQFUXQ8 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DVtvOqQFUXQ8&q=EgQDKp2OGMnY-dgGIjCCBsP0Mv3Mlf1rlFcHPnkomiP4gAO6GjCAI2PAOD1nLnRbmR_sC5CkS4FPWb8X1XgyAnJSWgFDYOH0-pCskM6i-QE",
+      "影片 eSkz6lJUES0 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DeSkz6lJUES0&q=EgQDKp2OGMnY-dgGIjD3TCFmqwpStMKwK5wm9aK4bpcPNh512K0k5fKPS3iKL3oWFfGv-5vSUAra2ufsCS8yAnJSWgFDYOPF8OTpntyM1gE",
+      "影片 kRMXWD4MIVI 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DkRMXWD4MIVI&q=EgQDKp2OGMrY-dgGIjBME1CaK0w8XjdAwuCyDZc0i4AgWFUgzW9PuW2moLHvrhtbHteSEpIyHNux-SeVtWcyAnJSWgFDYJfF59yrx7-_lQE",
+      "影片 6pZS3idKA2Y 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3D6pZS3idKA2Y&q=EgQDKp2OGMrY-dgGIjCOPFx9LGwHpdY1i_jdjLsASfmEhlBNuErcTK5IyD54Cu26PwJHEqipBmMqJOMosrwyAnJSWgFDYJSvvc_TgKbfVA",
+      "影片 fiId5GKfIsw 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DfiId5GKfIsw&q=EgQDKp2OGMvY-dgGIjDpIZ-DTlE5abx9BBQ09_PlU8ht4ZPT5s8mVHXZ8KxjK_yfE-D4GFpL5xYF_ey4gpUyAnJSWgFDYNDHvqL49Ort2wE"
+    ]
   },
   "sectors": {
-    "time": "2026-12-13T12:18:36+08:00",
+    "time": "2026-12-13T17:58:32+08:00",
     "ok": true,
     "errors": []
   }
