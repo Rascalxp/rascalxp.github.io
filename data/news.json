@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-15T17:59:29+08:00",
+  "updated": "2026-12-15T20:10:45+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "7ef3c6acb258d0fb9d501511cbb48cf8e8672b42",
+  "candidates_sig": "d625579174c9cef0693518b13c69546a3d216759",
   "items": [
     {
-      "title": "台股轉溫和！華南證：明上半年守3萬3 下半年拼5萬5",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%BD%89%E6%BA%AB%E5%92%8C-%E8%8F%AF%E5%8D%97%E8%AD%89-%E6%98%8E%E4%B8%8A%E5%8D%8A%E5%B9%B4%E5%AE%883%E8%90%AC3-%E4%B8%8B%E5%8D%8A%E5%B9%B4%E6%8B%BC5%E8%90%AC5-093600148.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T17:36+08:00",
-      "summary": "華南永昌證券舉辦2027投資趨勢展望，預估台股將由快牛轉為慢牛格局。上半年受高通膨與利率干擾，大盤呈箱型震盪，防守點位約在33,000點；下半年隨著聯準會重啟降息及AI獲利兌現，指數有望挑戰55,00",
-      "tags": []
-    },
-    {
-      "title": "《鋒燦晶算師》台股震到七葷八素怎麼買？杜金龍年底作帳首選「台塑集團」 曝聯電、富邦金撿便宜心法",
-      "url": "https://tw.stock.yahoo.com/news/%E9%8B%92%E7%87%A6%E6%99%B6%E7%AE%97%E5%B8%AB-%E5%8F%B0%E8%82%A1%E9%9C%87%E5%88%B0%E4%B8%83%E8%91%B7%E5%85%AB%E7%B4%A0%E6%80%8E%E9%BA%BC%E8%B2%B7-%E6%9D%9C%E9%87%91%E9%BE%8D%E5%B9%B4%E5%BA%95%E4%BD%9C%E5%B8%B3%E9%A6%96%E9%81%B8-%E5%8F%B0%E5%A1%91%E9%9B%86%E5%9C%98-%E6%9B%9D%E8%81%AF%E9%9B%BB-093500841.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T17:35+08:00",
-      "summary": "[FTNN新聞網]財經節目中心／台北報導台股近期反覆上演開高走低的劇烈震盪，讓不少投資人直呼「震到七葷八素」，面對年底作帳行情與手邊震盪的AI持股，究竟該...",
-      "tags": []
-    },
-    {
-      "title": "貿聯獲UL Solutions廠內見證測試資格 加速AI資料中心創新布局",
-      "url": "https://news.cnyes.com/news/id/6694404",
+      "title": "力挺輝達！大摩重申260美元目標價：Rubin撐起翻倍上漲空間",
+      "url": "https://news.cnyes.com/news/id/6693766",
       "source": "鉅亨網",
-      "published": "2026-12-15T17:26+08:00",
-      "summary": "貿聯-KY台南新廠實驗室通過UL Solutions評估，取得UL 817、UL 1977、UL 62368-1三項WTDP資格。 未來可在台南新廠由UL人員現場見證測試，縮短認證時程並強化AI資料中心高功率連接方案開發。 貿聯將持續把測試",
+      "published": "2026-12-15T19:00+08:00",
+      "summary": "大摩維持輝達「增持」評等與260美元目標價，認為長期AI算力需求與技術優勢仍穩固。 輝達正審查涉台灣受管制產品是否違反美國出口管制，國會調查與黃仁勳復職爭議持續壓抑情緒。 大摩稱Vera Rubin平台可強化單位電力Token產出，若轉向租",
       "tags": []
     },
     {
-      "title": "利空淬煉底部、AI概念股探底、資安軍工撐盤、國巨、立端、佳能⊕",
-      "url": "https://news.cnyes.com/news/id/6694405",
-      "source": "鉅亨網",
-      "published": "2026-12-15T17:24+08:00",
-      "summary": "台股重挫926.11點、收36102.06點，主因AI資本支出回收疑慮、資安風險與費半跌3.07%。 三大法人合計賣超約298億元，上市融資餘額降至4196億元，上櫃降至1278億元。 AI供應鏈走弱，但資安、軍工及無人機題材逆勢；後續聚焦",
-      "tags": []
-    },
-    {
-      "title": "投信揮史上最大刀！台股摔926點守住3萬6 軍工資安逆勢撐紅傘、機器人族群一起突圍｜Yahoo財經掃描",
-      "url": "https://tw.stock.yahoo.com/news/%E6%8A%95%E4%BF%A1%E6%8F%AE%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%A4%A7%E5%88%80%EF%BC%81%E5%8F%B0%E8%82%A1%E6%91%94926%E9%BB%9E%E5%AE%88%E4%BD%8F3%E8%90%AC6-%E8%BB%8D%E5%B7%A5%E8%B3%87%E5%AE%89%E9%80%86%E5%8B%A2%E6%92%90%E7%B4%85%E5%82%98%E3%80%81%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%97%8F%E7%BE%A4%E4%B8%80%E8%B5%B7%E7%AA%81%E5%9C%8D%EF%BD%9Cyahoo%E8%B2%A1%E7%B6%93%E6%8E%83%E6%8F%8F-092325972.html",
+      "title": "台積電日月光砸逾千億擴廠！AI帶動工業地產 今年交易總額衝3千億創高",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%97%A5%E6%9C%88%E5%85%89%E7%A0%B8%E9%80%BE%E5%8D%83%E5%84%84%E6%93%B4%E5%BB%A0-ai%E5%B8%B6%E5%8B%95%E5%B7%A5%E6%A5%AD%E5%9C%B0%E7%94%A2-%E4%BB%8A%E5%B9%B4%E4%BA%A4%E6%98%93%E7%B8%BD%E9%A1%8D%E8%A1%9D3%E5%8D%83%E5%84%84%E5%89%B5%E9%AB%98-110000016.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-15T17:23+08:00",
-      "summary": "台股重挫926點，收盤守住3萬6！加權指數今(15)日盤中一度下殺1,047.30點，終場下跌926.11點、跌幅2.50%，收在36,102.06點，今日成交金額6,028.02億元。台積電(233",
+      "published": "2026-12-15T19:00+08:00",
+      "summary": "受AI熱潮與企業擴廠需求帶動，2026年全台工業地產交易金額飆破2967億元創歷史新高，台積電與日月光等大廠積極購置廠房。同時，台北商辦市場租金持續上揚，A級與B級商辦空置率雙雙下滑，優質商辦去化量創",
       "tags": []
     },
     {
-      "title": "台股2027快牛變慢牛、挑戰55000點 GPU和ASIC雙軌並行，哪家公司左右逢源？",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZZVZLN0h0bHB1amczNWpuNGxIbDdvbDJ6dWx5azlJQkJrVW1GRWdMQl8ydXVrVlZYcmR6UFJ2QVlQd0xJQ0RqWjUxb0dhdXdMd29MQlNyczN3MFJqVllMSlZjQWJhSGVFV2pPZU1FRTdzblVZelpOVmZmYw?oc=5",
-      "source": "財訊",
-      "published": "2026-12-15T17:10+08:00",
+      "title": "中華電信以IOWN榮獲2026世界通訊大獎「基礎建設獎」金獎「以光代電」打破跨國AI算力疆界",
+      "url": "https://news.cnyes.com/news/id/6684684",
+      "source": "鉅亨網",
+      "published": "2026-12-15T18:48+08:00",
+      "summary": "中華電信(2412-TW)以革命性的次世代光通訊佈局交出震撼世界的成績單，被譽為全球電信產業最高殿堂的「世界通訊大獎(WCA)」日前於英國倫敦揭曉，中華電信憑藉次世代IOWN(Innovative Optical and Wireless ",
+      "tags": []
+    },
+    {
+      "title": "鴻海擴大再生能源布局！ 今豪砸近47億取得台灣和暄綠能100%股權",
+      "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B7%E6%93%B4%E5%A4%A7%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E5%B8%83%E5%B1%80-%E4%BB%8A%E8%B1%AA%E7%A0%B8%E8%BF%9147%E5%84%84%E5%8F%96%E5%BE%97%E5%8F%B0%E7%81%A3%E5%92%8C%E6%9A%84%E7%B6%A0%E8%83%BD100-%E8%82%A1%E6%AC%8A-103600037.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T18:36+08:00",
+      "summary": "【記者李宜儒／台北報導】全球電子代工龍頭廠鴻海今（15日）公告，子公司義和能源以每股價格新台幣104.1651元，交易總金額新台幣約46.74億元，向TAIWAN CUBE SOLAR INVESTM",
+      "tags": []
+    },
+    {
+      "title": "台股AI持股太集中？00998A布局海外金融股 12/16最後買進",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1ai%E6%8C%81%E8%82%A1%E5%A4%AA%E9%9B%86%E4%B8%AD-00998a%E5%B8%83%E5%B1%80%E6%B5%B7%E5%A4%96%E9%87%91%E8%9E%8D%E8%82%A1-12-16%E6%9C%80%E5%BE%8C%E8%B2%B7%E9%80%B2-103427800.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T18:34+08:00",
+      "summary": "台股AI族群震盪之下，有些投資人的持股雖然橫跨電子、金融與傳產，投資地區仍以台灣為主。這時可從兩個方向檢視集中 […]",
+      "tags": []
+    },
+    {
+      "title": "ETF前十大持股攤開看 00998A以歐洲銀行切入台股AI之外的配置",
+      "url": "https://tw.news.yahoo.com/etf%E5%89%8D%E5%8D%81%E5%A4%A7%E6%8C%81%E8%82%A1%E6%94%A4%E9%96%8B%E7%9C%8B-00998a%E4%BB%A5%E6%AD%90%E6%B4%B2%E9%8A%80%E8%A1%8C%E5%88%87%E5%85%A5%E5%8F%B0%E8%82%A1ai%E4%B9%8B%E5%A4%96%E7%9A%84%E9%85%8D%E7%BD%AE-103315444.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T18:33+08:00",
+      "summary": "手上有三、四檔ETF，攤開各檔的前十大持股，可能還是看見同一批台股AI權值股。當半導體、伺服器等供應鏈類股同步 […]",
+      "tags": []
+    },
+    {
+      "title": "利空淬煉底部、AI概念股探底、資安軍工撐盤、國巨、立端、佳能⊕ | 陳學進的貼文",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzM3dEdld5YlUyRTRKSHg4MEliTEEyNDBTSGNxSmE1Z2s2S3hoZEJ6T2k2MHA4cGJaYTRwTktqZG03X1FDLWpmOA?oc=5",
+      "source": "鉅亨號",
+      "published": "2026-12-15T18:27+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "台股小漲後又大跌！投資達人嘆心累 大票共鳴：今年的盤真心看不懂",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B0%8F%E6%BC%B2%E5%BE%8C%E5%8F%88%E5%A4%A7%E8%B7%8C-%E6%8A%95%E8%B3%87%E9%81%94%E4%BA%BA%E5%98%86%E5%BF%83%E7%B4%AF-%E5%A4%A7%E7%A5%A8%E5%85%B1%E9%B3%B4-%E4%BB%8A%E5%B9%B4%E7%9A%84%E7%9B%A4%E7%9C%9F%E5%BF%83%E7%9C%8B%E4%B8%8D%E6%87%82-090931536.html",
+      "title": "台積電、日月光、南亞科擴產猛 南科今年總營收上看4兆",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%97%A5%E6%9C%88%E5%85%89-%E5%8D%97%E4%BA%9E%E7%A7%91%E6%93%B4%E7%94%A2%E7%8C%9B-%E5%8D%97%E7%A7%91%E4%BB%8A%E5%B9%B4%E7%B8%BD%E7%87%9F%E6%94%B6%E4%B8%8A%E7%9C%8B4%E5%85%86-102558754.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-15T17:09+08:00",
-      "summary": "台股周一（14日）收盤上漲213.78點，漲幅僅0.58%。不料今（15）日大跌926點，勉強守住36000點大關。投資達人股海老牛在臉書社群發文嘆道，台股昨日漲幅大幅收斂，美國AI股一片慘綠，這種盤",
+      "published": "2026-12-15T18:25+08:00",
+      "summary": "受惠於全球 AI 應用需求持續噴發，帶動半導體先進製程與先進封裝產能滿載，南部科學園區今年營運再創歷史巔峰。南科管理局局長鄭秀絨表示，由於客戶持續追單、追產能，預估南科今年整體營收將正式突破4兆元大關",
       "tags": []
     },
     {
-      "title": "ASIC 概念股有哪些？台廠 3 層供應鏈、博通邁威爾 2026 財報",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfNDF1aHZPN0ZaY0RIUENnQkF5MFNkN1VVRTVtb0hEM3lEejl6VmYzTHhVUjRJYzVKZWF1Wmw5bXZSWGE1bUpfaEdTYTlXd3pmNWpKNw?oc=5",
-      "source": "Growin Blog",
-      "published": "2026-12-15T17:05+08:00",
-      "summary": "",
+      "title": "台股2027 EPS成長率上看2位數 撿便宜時機到",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A12027-eps%E6%88%90%E9%95%B7%E7%8E%87%E4%B8%8A%E7%9C%8B2%E4%BD%8D%E6%95%B8-%E6%92%BF%E4%BE%BF%E5%AE%9C%E6%99%82%E6%A9%9F%E5%88%B0-100922234.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T18:09+08:00",
+      "summary": "【記者柯安聰台北報導】台新投信總經理葉柱均指出，近期市場利空頻傳，包括：輝達執行長黃仁勳國會調查變數、OpenAI第4季營收恐難達成內部目標等雜音、聯準會12月升息等，衝擊加權指數15日早盤跌破3萬7",
       "tags": []
     },
     {
-      "title": "同拚AI基建卻不同命 鴻海首度受評就拿穆迪A2投資級",
-      "url": "https://tw.news.yahoo.com/%E5%90%8C%E6%8B%9Aai%E5%9F%BA%E5%BB%BA%E5%8D%BB%E4%B8%8D%E5%90%8C%E5%91%BD-%E9%B4%BB%E6%B5%B7%E9%A6%96%E5%BA%A6%E5%8F%97%E8%A9%95%E5%B0%B1%E6%8B%BF%E7%A9%86%E8%BF%AAa2%E6%8A%95%E8%B3%87%E7%B4%9A-090400480.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T17:04+08:00",
-      "summary": "鴻海宣布，獲國際信用評等機構穆迪授予發行人信用評等「A2」，評等展望為「穩定」，這是鴻海首度被穆迪評比即獲投資等級的肯定。穆迪特別強調，本次A2評等反映鴻海在全球電子代工（EMS）產業的主導地位、與產",
-      "tags": []
-    },
-    {
-      "title": "名師操盤》資安成台股少數亮點 合勤控、立端6檔口袋名單",
-      "url": "https://tw.stock.yahoo.com/news/%E5%90%8D%E5%B8%AB%E6%93%8D%E7%9B%A4-%E8%B3%87%E5%AE%89%E6%88%90%E5%8F%B0%E8%82%A1%E5%B0%91%E6%95%B8%E4%BA%AE%E9%BB%9E-%E5%90%88%E5%8B%A4%E6%8E%A7-%E7%AB%8B%E7%AB%AF6%E6%AA%94%E5%8F%A3%E8%A2%8B%E5%90%8D%E5%96%AE-085530281.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T16:55+08:00",
-      "summary": "受AI回報疑慮與資安風險衝擊，美股四大指數、費半及台積電ADR全面走弱。台股昨日開高走低，KD、MACD指標偏弱，加上台指期夜盤大跌，短線恐延續弱勢整理。建議操作保留資金彈性，靜待補量上攻才有機會轉強",
+      "title": "台股又崩，恐迎關鍵變盤！【7717萊德光電-KY】⊕【2374佳能】⊕ 【2359所羅門】⊕【2471資通】⊕",
+      "url": "https://news.cnyes.com/news/id/6694444",
+      "source": "鉅亨網",
+      "published": "2026-12-15T18:06+08:00",
+      "summary": "台股今開低走低，終場跌926.11點至36102.06點，三大法人合計賣超298.42億元。 美股因AI投資回報疑慮與資安攻擊擴大全面收黑，費半重挫3.07%，拖累台積電等權值股。 資安族群相對抗跌；佳能、所羅門、萊德光電-KY等強勢股受關",
       "tags": []
     }
   ]
