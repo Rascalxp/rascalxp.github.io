@@ -1,15 +1,71 @@
 {
-  "updated": "2026-12-15T15:01:15+08:00",
+  "updated": "2026-12-15T15:31:00+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "b59543a033ed95399de1a39db133dbaac408c5fc",
+  "candidates_sig": "53ce3af7d5547f68c6f7a22f8e790ea797f8084b",
   "items": [
     {
-      "title": "輝達推模組化貨櫃資料中心 部署時間砍至14天助攻台廠供應鏈",
-      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPQ1dVSTlha3ZHTG80b05Fdm5hTjVHQzJvQlhERURqVUhRYnViNlA1NjcxbTlwQTU4TkpVWGlmQkJzdW9iNmg2VW9tYVZtNGpJQ09XUWRYak41ZHBfTzZvWXVtS0twSUx6dWh1RDJFdlhjS2Q3UG9EeVo2dTJKYklBMm9nOW0wQkE2R0toWGFRMTV5QTFaS1BpWnFlTlpUR3dqSDZXWG5uY3Jfc084QU91MHZBTjgtX09kSEJmTU1RT2doQmt1dkM1MjZOTTA0TkQ1TzctbGxrN3BSLV9aWkZiVnJLSjREOGlRUURvTXJfTjlqTDZuTnN1NVpMd3pCZk9IYU1MTDFyT3gzYTh6UFl5Q1dMUWdydEFzaDBVYXNKZHZBSlFnOWV4RmszV3dUdmg4d1kyU25LX0lIb1RrY3p1WUhjbnRKWHFPbVRrUEJ2MmFsRUFjUXBRODVjS25UdzVsbGptWm4yQlp3THM4VmozcjlhOWxYbXRtRkRHNTVWNGZ4ZU1IQXlzMDVQSXBCTmF6aldnRUxzRQ?oc=5",
-      "source": "Yahoo股市",
-      "published": "2026-12-15T14:46+08:00",
-      "summary": "",
+      "title": "外媒示警「AI 泡沫」是明年最大風險、台灣最傷？復華投信：短期不至於",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E5%AA%92%E7%A4%BA%E8%AD%A6%E3%80%8Cai-%E6%B3%A1%E6%B2%AB%E3%80%8D%E6%98%AF%E6%98%8E%E5%B9%B4%E6%9C%80%E5%A4%A7%E9%A2%A8%E9%9A%AA%E3%80%81%E5%8F%B0%E7%81%A3%E6%9C%80%E5%82%B7%EF%BC%9F%E5%BE%A9%E8%8F%AF%E6%8A%95%E4%BF%A1%EF%BC%9A%E7%9F%AD%E6%9C%9F%E4%B8%8D%E8%87%B3%E6%96%BC-072813994.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T15:28+08:00",
+      "summary": "外媒《彭博》（Bloomberg）最新發布2027年全球經濟展望報告，將「AI泡沫破裂」列為明年全球八大經濟風險之首，並透過模型推估，一旦熱潮消退，全球經濟恐損失高達1.7兆美元，其中以台灣與南韓等半",
+      "tags": []
+    },
+    {
+      "title": "明昌國際17日以每股42元登興櫃，搶AI與無人機機櫃商機",
+      "url": "https://tw.stock.yahoo.com/news/%E6%98%8E%E6%98%8C%E5%9C%8B%E9%9A%9B17%E6%97%A5%E4%BB%A5%E6%AF%8F%E8%82%A142%E5%85%83%E7%99%BB%E8%88%88%E6%AB%83-%E6%90%B6ai%E8%88%87%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%A9%9F%E6%AB%83%E5%95%86%E6%A9%9F-071901099.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T15:19+08:00",
+      "summary": "【財訊快報／記者戴海茜報導】明昌國際(7978)將於本週四（17日）以每股參考價42元登錄興櫃；董事長張庭維表示，深化專業工具收納與智慧醫療市場，看好商用無人機逐步朝自動化、常態化及規模化營運發展，將",
+      "tags": []
+    },
+    {
+      "title": "央行周四恐升息半碼！國泰金示警：AI降溫恐拖累GDP少0.8%",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%AE%E8%A1%8C%E5%91%A8%E5%9B%9B%E6%81%90%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC%EF%BC%81%E5%9C%8B%E6%B3%B0%E9%87%91%E7%A4%BA%E8%AD%A6%EF%BC%9Aai%E9%99%8D%E6%BA%AB%E6%81%90%E6%8B%96%E7%B4%AFgdp%E5%B0%9108-071025669.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T15:08+08:00",
+      "summary": "國泰金控（2882）今（15）日發布最新經濟展望，維持2027年台灣經濟成長率（GDP）預估5.1%，低於主計總處預測的6.5%。國泰台大產學合作計畫協同主持人徐之強表示，主要是對AI投資前景較為保守",
+      "tags": []
+    },
+    {
+      "title": "AI相關新品出貨轉強，三集瑞-KY Q4營運看增、明年樂觀",
+      "url": "https://tw.stock.yahoo.com/news/ai%E7%9B%B8%E9%97%9C%E6%96%B0%E5%93%81%E5%87%BA%E8%B2%A8%E8%BD%89%E5%BC%B7-%E4%B8%89%E9%9B%86%E7%91%9E-ky-q4%E7%87%9F%E9%81%8B%E7%9C%8B%E5%A2%9E-%E6%98%8E%E5%B9%B4%E6%A8%82%E8%A7%80-070710945.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T15:07+08:00",
+      "summary": "【財訊快報／記者陳浩寧報導】隨AI伺服器拉貨力道成長，三集瑞-KY(6862)第四季營運動能可望優於上季，展望後市，公司看好，在AI伺服器、BBU及電源供應器等新品出貨成長下，將帶動出貨量及ASP持續",
+      "tags": []
+    },
+    {
+      "title": "《價值型投資 最新產業研究報告》國巨 (2327-TW)、華新科 (2492-TW) AI高規電容仍緊，缺貨延伸到部分通用品",
+      "url": "https://news.cnyes.com/news/id/6694174",
+      "source": "鉅亨網",
+      "published": "2026-12-15T15:05+08:00",
+      "summary": "國巨、華新科11月營收亮眼，分別年增47%、54.3%，皆創新高或同期新高。 AI伺服器小尺寸高容量MLCC與高耐壓料仍缺貨，日韓大廠優先排高階訂單，交期拉長。 國巨擴產至2027年底增一成到一成半；華新科中高容量料接轉單，毛利率已回升至2",
+      "tags": []
+    },
+    {
+      "title": "野村投信最新台股看法--【台股操盤人筆記】 評價回落帶來一線AI龍頭布局機會",
+      "url": "https://news.cnyes.com/news/id/6687869",
+      "source": "鉅亨網",
+      "published": "2026-12-15T15:04+08:00",
+      "summary": "輝達重新檢視台灣供應鏈出貨合規性，恐使AI伺服器出貨延後、訂單遞延風險升高。 野村認為先進封裝、高階載板等AI上游較安全，對一線AI供應商2027年獲利成長仍具信心。 經理人稱台股受IMF估台灣2027年GDP成長4.3%、五大CSP資本支",
+      "tags": []
+    },
+    {
+      "title": "【盤後焦點】台股量縮退守36000點 台積電撐住2000元大關",
+      "url": "https://tw.stock.yahoo.com/news/%E7%9B%A4%E5%BE%8C%E7%84%A6%E9%BB%9E-%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E9%80%80%E5%AE%8836000%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%92%90%E4%BD%8F2000%E5%85%83%E5%A4%A7%E9%97%9C-070320247.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T15:03+08:00",
+      "summary": "（中央社記者潘智義台北2026年12月15日電）AI產業疑慮未除，費城半導體指數下挫3.07%，市場觀望美國商務部長盧特尼克17日出席國會聽證會，台股今天持續量縮，盤中跌逾千點，在台積電(2330)力",
+      "tags": []
+    },
+    {
+      "title": "台股量縮退守36000點 台積電撐住2000元大關",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E9%80%80%E5%AE%8836000%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%92%90%E4%BD%8F2000%E5%85%83%E5%A4%A7%E9%97%9C-065928614.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-15T14:59+08:00",
+      "summary": "（中央社記者潘智義台北15日電）AI產業疑慮未除，費城半導體指數下挫3.07%，市場觀望美國商務部長盧特尼克17日出席國會聽證會，台股今天持續量縮，盤中跌逾千點，在台積電力守2000元整數關卡下，台股",
       "tags": []
     },
     {
@@ -21,67 +77,11 @@
       "tags": []
     },
     {
-      "title": "盤後／台股跌926點戰犯是它 買盤進入這9檔",
-      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E8%B7%8C926%E9%BB%9E%E6%88%B0%E7%8A%AF%E6%98%AF%E5%AE%83-%E8%B2%B7%E7%9B%A4%E9%80%B2%E5%85%A5%E9%80%999%E6%AA%94-063400443.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T14:34+08:00",
-      "summary": "受到美股科技股賣壓及AI疑慮影響，台股今（15）日盤中重挫逾千點，終場大跌926點收在36102點。盤面各類股全面收跌，台積電面臨2000元保衛戰，電子與金融股走弱，僅食品、百貨與部分電信金融股相對抗",
-      "tags": []
-    },
-    {
-      "title": "AI賺不到錢？甲骨文爆現金流危機，台股還有救嗎？",
-      "url": "https://news.cnyes.com/news/id/6694132",
-      "source": "鉅亨網",
-      "published": "2026-12-15T14:21+08:00",
-      "summary": "台股今重挫926點至36,102點、成交6,020億元，市場憂甲骨文財報顯示AI巨額投資回收不易。 甲骨文單季營收年增38%、雲端基礎設施營收增146%，但資本支出308億美元、自由現金流負244億美元。 分析師指外資空單回補、年底作帳行情",
-      "tags": []
-    },
-    {
-      "title": "系微 （6231）AI 基礎設施軟體布局有成 Q3營收創歷史新高、前三季EPS 5.62元",
-      "url": "https://tw.news.yahoo.com/%E7%B3%BB%E5%BE%AE-6231-ai-%E5%9F%BA%E7%A4%8E%E8%A8%AD%E6%96%BD%E8%BB%9F%E9%AB%94%E5%B8%83%E5%B1%80%E6%9C%89%E6%88%90-q3%E7%87%9F%E6%94%B6%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-062115520.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T14:21+08:00",
-      "summary": "全球獨立系統韌體（Firmware）供應商系微（6231）受惠AI伺服器與AI PC雙引擎帶動，2026年第三季合併營收衝上4.86億元、改寫歷史新高，年增14%，單季EPS達1.99元；累計前三季營",
-      "tags": []
-    },
-    {
-      "title": "AI成全球貿易命脈！美國銀行業熊市，怎麼回事？金融風暴危機浮現，台股能否順利落底？",
-      "url": "https://news.cnyes.com/news/id/6694126",
-      "source": "鉅亨網",
-      "published": "2026-12-15T14:17+08:00",
-      "summary": "2026年Q3全球半導體貿易額創高6,000億美元，首度超越石油和天然氣。 市場認為AI基建若放緩，將影響全球貿易與2026年經濟成長。 美股資金轉向防禦，KBWB今年跌9.17%，金融股受資安、融資與避險成本拖累。",
-      "tags": []
-    },
-    {
-      "title": "技嘉科技詮釋 AI 落地全貌: 整合運算架構、部署專業與前瞻 AI 運算體驗一次到位",
-      "url": "https://tw.stock.yahoo.com/news/%E6%8A%80%E5%98%89%E7%A7%91%E6%8A%80%E8%A9%AE%E9%87%8B-ai-%E8%90%BD%E5%9C%B0%E5%85%A8%E8%B2%8C-%E6%95%B4%E5%90%88%E9%81%8B%E7%AE%97%E6%9E%B6%E6%A7%8B-%E9%83%A8%E7%BD%B2%E5%B0%88%E6%A5%AD%E8%88%87%E5%89%8D%E7%9E%BB-060500430.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T14:05+08:00",
-      "summary": "台北, December 15, 2026--(美國商業資訊)--全球高效能運算領導品牌技嘉科技 GIGABYTE 將於 CES 2027展示如何從 AI Factory 的場域規劃與硬體建置，到支援",
-      "tags": []
-    },
-    {
-      "title": "凌群（2453）前11月營收70.27億年增9.14% AI轉型＋日本輸出雙引擎點火",
-      "url": "https://tw.news.yahoo.com/%E5%87%8C%E7%BE%A4-2453-%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B670-27%E5%84%84%E5%B9%B4%E5%A2%9E9-14-060402314.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T14:04+08:00",
-      "summary": "老牌系統整合廠凌群電腦（2453）AI轉型開花結果。2026年11月合併營收8.64億元、年增11.56%",
-      "tags": []
-    },
-    {
-      "title": "選後看民調／沉默螺旋成考驗 民調會越做越準？AI虛擬選民成解方？",
-      "url": "https://tw.news.yahoo.com/%E9%81%B8%E5%BE%8C%E7%9C%8B%E6%B0%91%E8%AA%BF-%E6%B2%89%E9%BB%98%E8%9E%BA%E6%97%8B%E6%88%90%E8%80%83%E9%A9%97-%E6%B0%91%E8%AA%BF%E6%9C%83%E8%B6%8A%E5%81%9A%E8%B6%8A%E6%BA%96-ai%E8%99%9B%E6%93%AC%E9%81%B8%E6%B0%91%E6%88%90%E8%A7%A3%E6%96%B9-060000400.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T14:00+08:00",
-      "summary": "選前民調滿天飛，開票結果則一槌定音。在台灣，民調不只是測量民意的科學工具，也被用來決定黨內初選、影響選民棄保，甚至淪為操作選舉的手段。選舉結果揭曉後，有民調業者分析發現存在「非典型沉默螺旋」現象，也有",
-      "tags": []
-    },
-    {
-      "title": "台積電下跌50元 台股收跌926點力守36000點",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%8B%E8%B7%8C50%E5%85%83-%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C926%E9%BB%9E%E5%8A%9B%E5%AE%8836000%E9%BB%9E-055640292.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-15T13:56+08:00",
-      "summary": "（中央社記者潘智義台北15日電）AI融資卡關，產業疑慮未除，費半指數重挫3.07%，拖累台股今天開低走低，盤中大跌逾千點，一度失守36000點大關，終場下挫926.11點，守住36000點之上。",
+      "title": "輝達推模組化貨櫃資料中心 部署時間砍至14天助攻台廠供應鏈",
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPQ1dVSTlha3ZHTG80b05Fdm5hTjVHQzJvQlhERURqVUhRYnViNlA1NjcxbTlwQTU4TkpVWGlmQkJzdW9iNmg2VW9tYVZtNGpJQ09XUWRYak41ZHBfTzZvWXVtS0twSUx6dWh1RDJFdlhjS2Q3UG9EeVo2dTJKYklBMm9nOW0wQkE2R0toWGFRMTV5QTFaS1BpWnFlTlpUR3dqSDZXWG5uY3Jfc084QU91MHZBTjgtX09kSEJmTU1RT2doQmt1dkM1MjZOTTA0TkQ1TzctbGxrN3BSLV9aWkZiVnJLSjREOGlRUURvTXJfTjlqTDZuTnN1NVpMd3pCZk9IYU1MTDFyT3gzYTh6UFl5Q1dMUWdydEFzaDBVYXNKZHZBSlFnOWV4RmszV3dUdmg4d1kyU25LX0lIb1RrY3p1WUhjbnRKWHFPbVRrUEJ2MmFsRUFjUXBRODVjS25UdzVsbGptWm4yQlp3THM4VmozcjlhOWxYbXRtRkRHNTVWNGZ4ZU1IQXlzMDVQSXBCTmF6aldnRUxzRQ?oc=5",
+      "source": "Yahoo股市",
+      "published": "2026-12-15T14:36+08:00",
+      "summary": "",
       "tags": []
     }
   ]
