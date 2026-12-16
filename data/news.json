@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-16T08:14:17+08:00",
+  "updated": "2026-12-16T10:55:55+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "fc37f65954d9635c5e6cb27ff8d2e40ae1b1280e",
+  "candidates_sig": "fc6fa4e1ad83d5bf925d782d6895644482770079",
   "items": [
     {
-      "title": "輝達重挫拖累，台積電ADR週二大跌1.79%連二黑，十週急吐約35%",
-      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E9%87%8D%E6%8C%AB%E6%8B%96%E7%B4%AF-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%80%B1%E4%BA%8C%E5%A4%A7%E8%B7%8C1-79-%E9%80%A3%E4%BA%8C%E9%BB%91-%E5%8D%81%E9%80%B1%E6%80%A5%E5%90%90%E7%B4%8435-000555891.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T08:05+08:00",
-      "summary": "【財訊快報／陳孟朔】輝達(Nvidia)股價週二(15日)重挫3.60%、跌破120美元創19個月新低，AI晶片股承壓，晶圓代工龍頭台積電(2330)的美國存託憑證(ADR，美股代碼TSM)同日下跌5",
-      "tags": []
-    },
-    {
-      "title": "鴻海、廣達、緯穎目標價誰最猛？5大AI伺服器股法人「只買這2檔」 冠軍明年EPS估飆224元",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WbUd2eVFkQWFrV29xY3RRY09PRzlFUWxDYmlrdTN3QkMwdEJUa2IwUGxMdkhBdGxkMlpNYjdsSDZucjBTdkZUaXU5WQ?oc=5",
-      "source": "FTNN 新聞網",
-      "published": "2026-12-16T07:50+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "AI發展與利率前景不明！美股道瓊、那指吐光今年漲幅 台積電ADR跌1.79％",
-      "url": "https://tw.news.yahoo.com/ai%E7%99%BC%E5%B1%95%E8%88%87%E5%88%A9%E7%8E%87%E5%89%8D%E6%99%AF%E4%B8%8D%E6%98%8E-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A-%E9%82%A3%E6%8C%87%E5%90%90%E5%85%89%E4%BB%8A%E5%B9%B4%E6%BC%B2%E5%B9%85-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C1-79-234826895.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T07:48+08:00",
-      "summary": "[Newtalk新聞] 人工智慧（AI）基礎建設融資疑慮未解，加上總經數據不佳、金融環境收緊，AI發展布局和未來利率走向籠罩不確定性，美國股市主要指數15日開高走低，連兩日收跌，道瓊工業指數大跌786",
-      "tags": []
-    },
-    {
-      "title": "道瓊、Nasdaq回吐全年漲幅，台股力圖守住前低",
-      "url": "https://tw.stock.yahoo.com/news/%E9%81%93%E7%93%8A-nasdaq%E5%9B%9E%E5%90%90%E5%85%A8%E5%B9%B4%E6%BC%B2%E5%B9%85-%E5%8F%B0%E8%82%A1%E5%8A%9B%E5%9C%96%E5%AE%88%E4%BD%8F%E5%89%8D%E4%BD%8E-234020382.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T07:40+08:00",
-      "summary": "【財訊快報／黃俊超】美股道瓊12/15下跌1.62%、S&P500下跌1.3%、Nasdaq下跌0.87%、費城半導體下跌0.52%。個股方面，NVIDIA下跌3.56%、微軟下跌1.38%、蘋果下跌",
-      "tags": []
-    },
-    {
-      "title": "技嘉搶攻消費電子展 推外接運算盒與次世代主機板導入AI Agent",
-      "url": "https://tw.stock.yahoo.com/news/%E6%8A%80%E5%98%89%E6%90%B6%E6%94%BB%E6%B6%88%E8%B2%BB%E9%9B%BB%E5%AD%90%E5%B1%95-%E6%8E%A8%E5%A4%96%E6%8E%A5%E9%81%8B%E7%AE%97%E7%9B%92%E8%88%87%E6%AC%A1%E4%B8%96%E4%BB%A3%E4%B8%BB%E6%A9%9F%E6%9D%BF%E5%B0%8E%E5%85%A5ai-agent-232016648.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T07:20+08:00",
-      "summary": "圖／本報資料庫商傳媒｜吳承岳／台北報導電腦硬體大廠技嘉預計於消費電子展（CES 2027）期間，以「AGENTIC IN ACTION」為主題展示最新硬體架構，聚焦 AI 技術從單純問答轉向具備推理、",
-      "tags": []
-    },
-    {
-      "title": "光進銅退恐衝擊PCB？AI高階材料需求仍強 2檔台股成長可期！",
-      "url": "https://tw.news.yahoo.com/%E5%85%89%E9%80%B2%E9%8A%85%E9%80%80%E6%81%90%E8%A1%9D%E6%93%8Apcb-ai%E9%AB%98%E9%9A%8E%E6%9D%90%E6%96%99%E9%9C%80%E6%B1%82%E4%BB%8D%E5%BC%B7-2%E6%AA%94%E5%8F%B0%E8%82%A1%E6%88%90%E9%95%B7%E5%8F%AF%E6%9C%9F-231200116.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T07:12+08:00",
-      "summary": "雜誌官方line＠財經資訊不漏接 市場擔憂資料中心導入光學共封裝（CPO）後，PCB與CCL會降規，但5年內新一代設備尚未成主流，但相應解決方案都已就緒，AI帶動的高規需求，在短期仍可期待。 資料中心",
-      "tags": []
-    },
-    {
-      "title": "美加強管制代理式AI崛起 台廠34檔吃補",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hbDBKMmJkMTRiM1M2LTlhRGJvM1ZYd2ZsWFMyRkF1S1lqSmNrdlFDbHVHSFFKQjRBUV9LYXI3WTVtVS14OHliZk12dw?oc=5",
-      "source": "三立新聞",
-      "published": "2026-12-16T06:50+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "SpaceX算力園區跨步！擬砸1.6兆元打造6GW基建 鴻海、緯創接單可期",
-      "url": "https://tw.news.yahoo.com/spacex%E7%AE%97%E5%8A%9B%E5%9C%92%E5%8D%80%E8%B7%A8%E6%AD%A5-%E6%93%AC%E7%A0%B81-6%E5%85%86%E5%85%83%E6%89%93%E9%80%A06gw%E5%9F%BA%E5%BB%BA-%E9%B4%BB%E6%B5%B7-%E7%B7%AF%E5%89%B5%E6%8E%A5%E5%96%AE%E5%8F%AF%E6%9C%9F-224301490.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T06:43+08:00",
-      "summary": "SpaceX執行長馬斯克擘劃的AI超級算力園區「Colossus 3」建設邁出關鍵一大步，取得亞利桑那州關鍵土地用途批准，該計畫預計投入500億美元（逾新台幣1.6兆元），打造最大規模達6GW（10億",
-      "tags": []
-    },
-    {
-      "title": "【盤前】美股又殺一波輝達股價創低！台指夜盤跌196點 台股3萬6告急",
-      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E7%BE%8E%E8%82%A1%E5%8F%88%E6%AE%BA-%E6%B3%A2%E8%BC%9D%E9%81%94%E8%82%A1%E5%83%B9%E5%89%B5%E4%BD%8E-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E8%B7%8C196%E9%BB%9E-%E5%8F%B0%E8%82%A13%E8%90%AC6%E5%91%8A%E6%80%A5-222800724.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T06:28+08:00",
-      "summary": "美國核心生產者物價漲幅超出預期，加上聯準會（Fed）明年升息疑慮升溫，以及人工智慧（AI）基礎建設融資問題未解，美股四大指數連袂收黑，道瓊重挫786點，輝達跌破120美元，台指期夜盤下跌196點，台積",
-      "tags": []
-    },
-    {
-      "title": "台股韓股領先全球！新興市場拚連3年勝美股 美國資金卻仍死守本土",
-      "url": "https://news.cnyes.com/news/id/6694711",
+      "title": "預言AI泡沬？台股日均量衝1.5兆明年預算只估1.1兆！莊翠雲曝財部有此「考量」",
+      "url": "https://news.cnyes.com/news/id/6694951",
       "source": "鉅亨網",
-      "published": "2026-12-16T06:10+08:00",
-      "summary": "台股、韓股今年漲幅仍居全球前列，MSCI 新興市場指數可望連續 3 年跑贏標普 500。 今年美國資金明顯偏向美股，投入美股 ETF 達 690 億美元，遠高於海外股市的 190 億美元。 大摩投資管理指出，台積電等科技股權重高，若 AI ",
+      "published": "2026-12-16T10:52+08:00",
+      "summary": "彭博示警AI泡沫若破裂，全球恐損失1.7兆美元，台灣與南韓受創最深。 立院關切AI降溫對116年度稅收衝擊，聚焦證交稅、營所稅與營業稅。 莊翠雲稱今年出口、外銷訂單創高，明年證交稅以日均成交值1.1兆元保守估算，財政具抗震韌性。",
+      "tags": []
+    },
+    {
+      "title": "【12/16 產業即時新聞】電子中游-金屬製品族群逆風拉回，AI伺服器滑軌指標股面臨修正壓力",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFYyc0dfOXFFUHJlUnFITEJDZ1lPNkQ1ZUlQZkEwbXlua08tTFNDYXpub25ycktpMW9EUkU1OVhmc3RkTXhBTERZTzRBRkdyU1JneU5yNnZkRW1vdDFKQ0s5dDJxTUNzQmNvX0FoQnJ4NUc4b2JlcF9zNm12ZTF0THl2TS1tR1I3MmRMMktn?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-16T10:50+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "【12/16 產業即時新聞】電子中游-主機板族群強勢走高，麗臺亮燈漲停點火，AI伺服器題材帶動板卡廠反彈",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSk1HOW1xcXBjRHloWWxUYXB3QVRYRHd6dzJNQkxrMWJhVVdmc3J2UE9qeXdBVm1BczRJMU9DTEYwcnBjSnBiQTFDYzlzZ3hDSGVXWUE1NHBNVVloZnIwUllIR3VRSHpyNFpmLWtiaWJTWEZaYXJQelpKd29IUS1OV1NDMEVaZ25JT1dzS213?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-16T10:50+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "吳政忠：AI產業先蹲後跳 台灣產業應把握發展契機",
+      "url": "https://tw.news.yahoo.com/%E5%90%B3%E6%94%BF%E5%BF%A0-ai%E7%94%A2%E6%A5%AD%E5%85%88%E8%B9%B2%E5%BE%8C%E8%B7%B3-%E5%8F%B0%E7%81%A3%E7%94%A2%E6%A5%AD%E6%87%89%E6%8A%8A%E6%8F%A1%E7%99%BC%E5%B1%95%E5%A5%91%E6%A9%9F-023638173.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T10:36+08:00",
+      "summary": "身兼工研院董事長、台灣雲協理事長的吳政忠指出，過去4年全球投入逾2兆美元建置AI基礎設施，若投資回收速度不如預期，市場短期可能出現修正。不過，他認為，AI產業長期發展趨勢不變，修正未必是壞事，台灣應把",
+      "tags": []
+    },
+    {
+      "title": "紐時：黃仁勳認曾與台灣境內女子發生性關係",
+      "url": "https://tw.news.yahoo.com/%E7%B4%90%E6%99%82-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%AA%8D%E6%9B%BE%E8%88%87%E5%8F%B0%E7%81%A3%E5%A2%83%E5%85%A7%E5%A5%B3%E5%AD%90%E7%99%BC%E7%94%9F%E6%80%A7%E9%97%9C%E4%BF%82-023612739.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T10:36+08:00",
+      "summary": "[NOWNEWS今日新聞]輝達（NVIDIA）執行長黃仁勳婚外情及國家安全爭議持續延燒！美國《紐約時報》引述多名知情人士報導，黃仁勳上週在美國眾議院情報委員會的機密聽證會上坦承，曾與先前未曾公開承認的",
+      "tags": []
+    },
+    {
+      "title": "輝達晶片風波持續延燒，利通電子董座請辭股價跌逾9%、阿里巴巴挫逾3%",
+      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%A2%A8%E6%B3%A2%E6%8C%81%E7%BA%8C%E5%BB%B6%E7%87%92-%E5%88%A9%E9%80%9A%E9%9B%BB%E5%AD%90%E8%91%A3%E5%BA%A7%E8%AB%8B%E8%BE%AD%E8%82%A1%E5%83%B9%E8%B7%8C%E9%80%BE9-%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E6%8C%AB%E9%80%BE3-022244548.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T10:22+08:00",
+      "summary": "【財訊快報／劉敏夫】外電報導指出，輝達(Nvidia)晶片風波持續，利通電子和阿里巴巴週三股價聯袂下跌。週三盤中利通電子(603629 CH)在上海的股價一度挫逾9.8%，逼近跌停，此前該公司公告董事",
+      "tags": []
+    },
+    {
+      "title": "神山被擠下去了！台積電跌出全球市值十強 博通成功超車",
+      "url": "https://tw.stock.yahoo.com/news/%E7%A5%9E%E5%B1%B1%E8%A2%AB%E6%93%A0%E4%B8%8B%E5%8E%BB%E4%BA%86%EF%BC%81%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C%E5%87%BA%E5%85%A8%E7%90%83%E5%B8%82%E5%80%BC%E5%8D%81%E5%BC%B7-%E5%8D%9A%E9%80%9A%E6%88%90%E5%8A%9F%E8%B6%85%E8%BB%8A-021400351.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T10:14+08:00",
+      "summary": "AI股賣壓擴大，護國神山台積電（2330）也難以倖免。台積電ADR昨（16）日下跌1.79%、收317.41美元，市值縮水至1.646兆美元，不僅遭美國晶片大廠博通（Broadcom）超車，全球市值排",
+      "tags": []
+    },
+    {
+      "title": "黃仁勳與台灣女子發生性關係！多段新婚外情 恐涉偽證",
+      "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%88%87%E5%8F%B0%E7%81%A3%E5%A5%B3%E5%AD%90%E7%99%BC%E7%94%9F%E6%80%A7%E9%97%9C%E4%BF%82-%E5%A4%9A%E6%AE%B5%E6%96%B0%E5%A9%9A%E5%A4%96%E6%83%85-%E6%81%90%E6%B6%89%E5%81%BD%E8%AD%89-015153593.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T09:51+08:00",
+      "summary": "紐約時報引述知情人士說法，輝達執行長黃仁勳10日在眾議院情報委員會的閉門聽證會上表示，先前承認的婚外情之外，還與一名台灣女性及至少一位的外國女性發生性關係，由於黃仁勳遭質疑推翻先前公開作證的說法，國會",
+      "tags": []
+    },
+    {
+      "title": "台積電創對等關稅股災來新低價 台股台幣還在探底比11月慘",
+      "url": "https://news.cnyes.com/news/id/6694904",
+      "source": "鉅亨網",
+      "published": "2026-12-16T09:50+08:00",
+      "summary": "由於各主要央行恐升息在即，市場尤其關注日本央行的動態，台股今(16)日再度重挫，早盤跌點又超過1100點，不僅破前波黃仁勳風暴下殺後的低點35442點，更跌破35000點大關，而新台幣開盤半小時貶約6.6分至33.184元，也貶超過昨日的低",
+      "tags": []
+    },
+    {
+      "title": "〈焦點股〉牧德首祭庫藏股護盤迎擊賣壓 股價量增逆勢上漲",
+      "url": "https://news.cnyes.com/news/id/6694923",
+      "source": "鉅亨網",
+      "published": "2026-12-16T09:49+08:00",
+      "summary": "牧德首度自12月15日至2027年2月14日買回800張庫藏股，價格區間350至600元。 牧德早盤逆勢上漲，最高496.5元；PCB設備股則普遍重挫。 牧德2026年1-3季營收30.03億元、EPS 14.92元，對應AI需求設備占比約",
       "tags": []
     }
   ]
