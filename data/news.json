@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-16T13:53:36+08:00",
+  "updated": "2026-12-16T15:01:03+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "964d64f85c022a2cd64f0aeeaf19b04883394377",
+  "candidates_sig": "dbbc0dcd3f1be079a611bebe36e40a76a5e37e51",
   "items": [
     {
-      "title": "焦點股：摩洛哥新廠效應＋中國AI建廠潮，彰源橫盤整理待攻",
-      "url": "https://tw.stock.yahoo.com/news/%E7%84%A6%E9%BB%9E%E8%82%A1-%E6%91%A9%E6%B4%9B%E5%93%A5%E6%96%B0%E5%BB%A0%E6%95%88%E6%87%89-%E4%B8%AD%E5%9C%8Bai%E5%BB%BA%E5%BB%A0%E6%BD%AE-%E5%BD%B0%E6%BA%90%E6%A9%AB%E7%9B%A4%E6%95%B4%E7%90%86%E5%BE%85%E6%94%BB-054254673.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T13:42+08:00",
-      "summary": "【財訊快報／研究員周佳蓉】中國半導體被美國制裁後積極推動晶片自製，帶動中國半導體建廠需求，推升不銹鋼管拉貨潮，不鏽鋼管廠彰源(2030)是受惠者之一，彰源於中國江蘇無錫設有廠區，原料多以當地採購為主，",
-      "tags": []
-    },
-    {
-      "title": "台股大洗三溫暖！台積電重返2000元救全場 五大電子權值股全數收紅",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%B4%97%E4%B8%89%E6%BA%AB%E6%9A%96-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E8%BF%942000%E5%85%83%E6%95%91%E5%85%A8%E5%A0%B4-%E4%BA%94%E5%A4%A7%E9%9B%BB%E5%AD%90%E6%AC%8A%E5%80%BC%E8%82%A1%E5%85%A8%E6%95%B8%E6%94%B6%E7%B4%85-054000015.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T13:40+08:00",
-      "summary": "[FTNN新聞網]記者邱梓欣／綜合報導由於美國核心生產者物價漲幅超出預期，紐約聯準銀行總裁威廉斯暗示明年仍有必要升息，加上人工智慧(AI)基礎建設融資疑慮未...",
-      "tags": []
-    },
-    {
-      "title": "千點大逆轉不是國安基金？ 分析師點明「這族群」：轉折訊號來了",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8D%83%E9%BB%9E%E5%A4%A7%E9%80%86%E8%BD%89%E4%B8%8D%E6%98%AF%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91-%E5%88%86%E6%9E%90%E5%B8%AB%E9%BB%9E%E6%98%8E-%E9%80%99%E6%97%8F%E7%BE%A4-%E8%BD%89%E6%8A%98%E8%A8%8A%E8%99%9F%E4%BE%86%E4%BA%86-053700415.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T13:37+08:00",
-      "summary": "台股盤中狂瀉千點後上演大驚奇逆轉，市場熱議是否為政府基金進場護盤。分析師周代運直言，行情轉折關鍵不在護盤單，而是AI晶片鏈率領多頭吹響反攻號角，跨年修復行情訊號已浮現。",
-      "tags": []
-    },
-    {
-      "title": "央行理監事會明舉行 林伯豐主張不應升息",
-      "url": "https://tw.stock.yahoo.com/news/%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83%E6%98%8E%E8%88%89%E8%A1%8C-%E6%9E%97%E4%BC%AF%E8%B1%90%E4%B8%BB%E5%BC%B5%E4%B8%8D%E6%87%89%E5%8D%87%E6%81%AF-052637969.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T13:26+08:00",
-      "summary": "（中央社記者曾筠庭台北2026年12月16日電）中央銀行理監事會議將於明天舉行，外界關注是否升息。三三會理事長林伯豐今天表示，升息應考量台灣整體經濟承受能力，雖然晶片及AI產業表現亮眼，但傳統產業仍面",
-      "tags": []
-    },
-    {
-      "title": "美系大單+PQC佈局，瑞祺電通股價噴兩年新高，營運展現爆發力",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E7%B3%BB%E5%A4%A7%E5%96%AE-pqc%E4%BD%88%E5%B1%80-%E7%91%9E%E7%A5%BA%E9%9B%BB%E9%80%9A%E8%82%A1%E5%83%B9%E5%99%B4%E5%85%A9%E5%B9%B4%E6%96%B0%E9%AB%98-%E7%87%9F%E9%81%8B%E5%B1%95%E7%8F%BE%E7%88%86%E7%99%BC%E5%8A%9B-051645701.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T13:16+08:00",
-      "summary": "【財訊快報／記者王宜弘報導】工業網安大廠瑞祺電通(6416)在AI時代站在資安最前線，今年不但已展開後量子密碼學(PQC)安全機制的佈局，並與國內生態系大廠展開合作洽談，且斬獲美系CSP大廠高階ADC",
-      "tags": []
-    },
-    {
-      "title": "輝達算力「只租不賣」排除四大雲端 經長首承諾 爭取台廠也豁免",
-      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E7%AE%97%E5%8A%9B-%E5%8F%AA%E7%A7%9F%E4%B8%8D%E8%B3%A3-%E6%8E%92%E9%99%A4%E5%9B%9B%E5%A4%A7%E9%9B%B2%E7%AB%AF-%E7%B6%93%E9%95%B7%E9%A6%96%E6%89%BF%E8%AB%BE-%E7%88%AD%E5%8F%96%E5%8F%B0%E5%BB%A0%E4%B9%9F%E8%B1%81%E5%85%8D-045447163.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T12:54+08:00",
-      "summary": "美國政府抓高階 AI 晶片違規轉運，輝達（NVIDIA）AI 運算系統，未來針對海外區域型雲端業者不再「賣斷」，改「只租不賣」，可是對美國四大雲端巨頭排除。立委今（16日）憂心，如此台灣算力基礎建設會",
-      "tags": []
-    },
-    {
-      "title": "代理式AI引爆上行流量飆升5倍 愛立信點名FWA、換機潮成台廠長線紅利",
-      "url": "https://news.cnyes.com/news/id/6695035",
-      "source": "鉅亨網",
-      "published": "2026-12-16T12:50+08:00",
-      "summary": "愛立信估2031年行動網路上行流量將達2025年2至5倍，AI應用帶動5G SA升級。 全球FWA連接數現2.1億戶，2032年估增至3.5億戶；聯發科等台灣供應鏈受惠。 5G SA可延長待機並支援RedCap，愛立信稱將催化AI穿戴與新一",
-      "tags": []
-    },
-    {
-      "title": "和椿：明年營運可強勁成長 美中嚴控機器人影響有限",
-      "url": "https://tw.stock.yahoo.com/news/%E5%92%8C%E6%A4%BF-%E6%98%8E%E5%B9%B4%E7%87%9F%E9%81%8B%E5%8F%AF%E5%BC%B7%E5%8B%81%E6%88%90%E9%95%B7-%E7%BE%8E%E4%B8%AD%E5%9A%B4%E6%8E%A7%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%BD%B1%E9%9F%BF%E6%9C%89%E9%99%90-044526233.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T12:45+08:00",
-      "summary": "（中央社記者鍾榮峰台北2026年12月16日電）AI與機器人自動化解決方案供應商和椿科技(6215)董事長張以昇今天表示，2027年半導體和電子產業應用持續強勁，和椿明年營運可強勁成長，明年機器人業績",
-      "tags": []
-    },
-    {
-      "title": "黃仁勳談美國夢仍遭砲轟！學者揭「隔山打牛」背後盤算 示警台廠：光靠談判恐難說服華府",
-      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNbHBHSG1VdFNwWWZVZDVsQmR6Tm9sd2RtSUhEZW1NblBEZGxGcUNiVDNJc2hjR1VwQnZKTUZrREtQZHNhbEtVN2hObUxPYUZ5ZndmdVlZYldBU0tzZjZfQVItcDBNQlI1a1dtdUc5cDQ0S0NPVGpXeGJGazNVemFQdzY3VFZEYlE1SktSVUNzenl1VGt5bnN5SnBGUFRhc1ZodVBOenl3WThrYmhvV1VteHE0bkxwYUFsbjlQLUh5QW1aLVJ4SXpjQk0yQ0wwRGZrQ0ptZXRrdUxQZU42dHROcXY5UmlwN0ZjRW5VYzh0QUhfUG5GOG1ud3hWMHBJZzZzRmNsSEFJVTJaLWZyNllucVFUd0JVYTdWV0lBVTBvaElVS21RMFdoemp1U1dweDQxQWN1aU9lRkhwNncxMVNHaHNCM3lsYjdGMHFabzVMUV9PUEVOZThtMWxkMnlXc2thWjY2ZEZBbVBNSW1uWlQ1ZU9pX29lTlZoOV9lSkV4NkEwZmc2d2NtUmdZaEllQkEzdzJJb2daVjI?oc=5",
-      "source": "Yahoo股市",
-      "published": "2026-12-16T12:41+08:00",
+      "title": "【即時新聞】分析師看好跌深AI股搶反彈！台達電盤中由黑翻紅一度衝達980元",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHVFZXc1cnFNZFFaazFUQk1zRi1nV29Ua3VHaEE4QzNvNTVBMGlhWmlkWVVLeEhBV05oWDBIUXNCNzV4M3ZaXzQ2WnE5NHRIT1czdEszNDR5NFpCOTBucTNoTTNiM3c2UHFJMnJxVWxBTXdOdG53QlBfRk9HVlkwRTFiQ3BWN183ZHh2X1B4cWk?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-16T14:57+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "〈焦點股〉買盤湧進 緯穎亮紅燈站回1500元關卡拚收復月線",
-      "url": "https://news.cnyes.com/news/id/6684681",
+      "title": "宏碁個人電腦菲律賓市場10月穩居市占第一 電競筆電突破5成市占",
+      "url": "https://news.cnyes.com/news/id/6695065",
       "source": "鉅亨網",
-      "published": "2026-12-16T12:36+08:00",
-      "summary": "大盤今(16)日走勢震盪，緯穎(6669-TW) 早盤以1380元開高後，盤中翻黑走低，但近午盤時買盤湧進，隨後高掛紅燈，鎖死1505元，站回1500元關卡，並同步站回5日線，力拚收復月線。 緯穎今天早盤以1380元開高後，盤中翻黑走低，最",
+      "published": "2026-12-16T14:45+08:00",
+      "summary": "電腦品牌大廠宏碁(2353-TW)今日公布10月菲律賓市場銷售捷報，整體個人消費電腦市占率達43%並穩居市場第一。在當地整體市場年減7%的逆風環境下，宏碁不僅逆勢成長25%，成長幅度更居當地5大電腦品牌之首。 進一步檢視各細分產品線表現，宏",
+      "tags": []
+    },
+    {
+      "title": "輝達不在名單內！美銀點名2027年5大精選晶片股 博通奪首選、2檔調升評等",
+      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E4%B8%8D%E5%9C%A8%E5%90%8D%E5%96%AE%E5%85%A7-%E7%BE%8E%E9%8A%80%E9%BB%9E%E5%90%8D2027%E5%B9%B45%E5%A4%A7%E7%B2%BE%E9%81%B8%E6%99%B6%E7%89%87%E8%82%A1-%E5%8D%9A%E9%80%9A%E5%A5%AA%E9%A6%96%E9%81%B8-2%E6%AA%94%E8%AA%BF%E5%8D%87%E8%A9%95%E7%AD%89-061700820.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T14:17+08:00",
+      "summary": "【財經中心／台北報導】美國銀行（BofA）近日發布2027年美國半導體產業展望報告，在族群整體回檔、AI支出趨勢轉變的背景下，仍推薦買進5檔晶片股，但近日處於輿論焦點的輝達並不在這份名單上。",
+      "tags": []
+    },
+    {
+      "title": "台股現在是「牛市」還是「熊市」？ 財長莊翠雲這樣看",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%8F%BE%E5%9C%A8%E6%98%AF%E3%80%8C%E7%89%9B%E5%B8%82%E3%80%8D%E9%82%84%E6%98%AF%E3%80%8C%E7%86%8A%E5%B8%82%E3%80%8D%EF%BC%9F-%E8%B2%A1%E9%95%B7%E8%8E%8A%E7%BF%A0%E9%9B%B2%E9%80%99%E6%A8%A3%E7%9C%8B-061342032.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T14:13+08:00",
+      "summary": "國民黨立委羅明才今（16）日關切，國安基金修法公聽會將於明（17）日召開，財政部覺得台股現在是「牛市」還是「熊市」？財政部長莊翠雲回應，自己不做股市判斷，但也提到AI的發展是全球的大趨勢，還有很多可以",
+      "tags": []
+    },
+    {
+      "title": "〈房產〉捷運信義安和站聯開案「首泰信義」改寫全台最高單價捷運共構宅",
+      "url": "https://news.cnyes.com/news/id/6695058",
+      "source": "鉅亨網",
+      "published": "2026-12-16T14:06+08:00",
+      "summary": "信義安和站共構豪宅「首泰信義」次頂樓戶10月無貸款成交，總價3.16億元、每坪237萬元，創社區新高 該案為今年台北豪宅交易第6名，也是目前台灣最高價捷運共構宅；22樓以上戶別皆站上200萬元 台北今年豪宅前4名單價皆破250萬元，市場受A",
+      "tags": []
+    },
+    {
+      "title": "AI行情疑慮升溫、外資賣台股逾3兆元 台灣央行陷升息兩難",
+      "url": "https://news.cnyes.com/news/id/6694929",
+      "source": "鉅亨網",
+      "published": "2026-12-16T14:00+08:00",
+      "summary": "外資今年拋售台股逾3兆元，新台幣貶破33元，央行本周四理監事會議面臨升息支撐匯價或按兵不動兩難。 彭博調查29位經濟學家，18人預測央行升息半碼至2.125%，11人估利率不變；台美利差仍壓抑新台幣需求。 央行已賣美元支撐匯價，但外資賣股匯",
+      "tags": []
+    },
+    {
+      "title": "【即時新聞】輝達(NVDA)自高點重挫50%！聯準會升息預期升溫，AI概念股面臨回跌風險",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWUEwdm0wUWRLLXJKLW1CdVZMTlpkTEFQdjFtYWpUSEhONHRDUkZ1YzRHUmx4NG0tWHYtYlVrdmxNTEhkTUtUaV9XWEtqbU9sQjhYbTkxOVhneXJyd0VrMy1mbnlDZ0R4djQ3blhJRWpVNC1xZWdLd3dNNEFXX2RPa3ZjTnFkbUhZOWhKZmpnVUg?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-16T13:57+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "台股收盤／台股狂震2100點！大逆轉收漲764點 ASIC、網通帶動攻勢",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E5%8F%B0%E8%82%A1%E7%8B%82%E9%9C%872100%E9%BB%9E-%E5%A4%A7%E9%80%86%E8%BD%89%E6%94%B6%E6%BC%B2764%E9%BB%9E-asic-%E7%B6%B2%E9%80%9A%E5%B8%B6%E5%8B%95%E6%94%BB%E5%8B%A2-055400468.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T13:54+08:00",
+      "summary": "美國核心生產者物價漲幅超出市場預期，紐約聯準銀行總裁威廉斯暗示明年仍有必要升息，加上人工智慧（AI）基礎建設融資疑慮尚未解除，美股週二（15日）再度開高走低，主要指數連續兩個交易日收黑，道瓊指數重挫逾",
+      "tags": []
+    },
+    {
+      "title": "台股市值前10大洗牌！台積電暴增30倍 4家新崛起 4家消失",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B8%82%E5%80%BC%E5%89%8D10%E5%A4%A7%E6%B4%97%E7%89%8C-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%9A%B4%E5%A2%9E30%E5%80%8D-4%E5%AE%B6%E6%96%B0%E5%B4%9B%E8%B5%B7-4%E5%AE%B6%E6%B6%88%E5%A4%B1-055118403.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T13:51+08:00",
+      "summary": "[Newtalk新聞] 台股市值前10大企業，20年來出現大洗牌！隨著半導體、AI科技產業快速崛起，台灣企業市值排名也出現巨大變化。口袋證券比較2006年底與2026年12月14日台灣上市公司市值前1",
+      "tags": []
+    },
+    {
+      "title": "台股強拉近2100點 終場上漲764點收36866點",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%BC%B7%E6%8B%89%E8%BF%912100%E9%BB%9E-%E7%B5%82%E5%A0%B4%E4%B8%8A%E6%BC%B2764%E9%BB%9E%E6%94%B636866%E9%BB%9E-054623658.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T13:46+08:00",
+      "summary": "（中央社記者鍾榮峰台北16日電）市場對人工智慧AI產業前景仍有疑慮，台股早盤一度大跌逾1200點，跌破35000點關卡，不過台積電赴美國德州投資建廠拍板定案，盤中美股期指翻揚，日韓股市翻紅，買盤逢低承",
       "tags": []
     }
   ]

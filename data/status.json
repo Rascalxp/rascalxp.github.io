@@ -1,26 +1,26 @@
 {
   "chips": {
-    "time": "2026-12-16T13:53:16+08:00",
+    "time": "2026-12-16T15:00:45+08:00",
     "ok": true,
     "errors": [
-      "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
-      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261215\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"9087\"', 'TradingValue(Long)(Thousands):\"66110690\"', 'TradingVolume(Short):\"6539\"', 'TradingValue(Short)(Thousands):\"47592629\"', 'TradingVolume(Net):\"2548\"', 'TradingValue(Net)(Thousands):\"18518061\"', 'OpenInterest(Long):\"4261\"', 'ContractValueofOpenInterest(Long)(Thousands):\"30757052\"', 'OpenInterest(Short):\"3886\"', 'ContractValueofOpenInterest(Short)(Thousands):\"28058577\"', 'OpenInterest(Net):\"375\"', 'ContractValueofOpenInterest(Net)(Thousands):\"2698475\"}', '']",
-      "散戶微台：找不到資料"
+      "三大法人抓取失敗：HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/fund/BFI82U?type=day&dayDate=20261216&response=json (Caused by NameResolutionError(\"HTTPSConnection(host='www.twse.com.tw', port=443): Failed to resolve 'www.twse.com.tw' ([Errno -5] No address associated with hostname)\"))"
     ]
   },
   "news": {
-    "time": "2026-12-16T13:53:36+08:00",
+    "time": "2026-12-16T15:01:03+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-16T13:53:34+08:00",
+    "time": "2026-12-16T15:01:00+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-16T13:53:29+08:00",
+    "time": "2026-12-16T15:00:57+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "上市公司基本資料抓取失敗，改用快取：HTTPSConnectionPool(host='openapi.twse.com.tw', port=443): Max retries exceeded with url: /v1/opendata/t187ap03_L (Caused by NameResolutionError(\"HTTPSConnection(host='openapi.twse.com.tw', port=443): Failed to resolve 'openapi.twse.com.tw' ([Errno -2] Name or service not known)\"))"
+    ]
   }
 }
