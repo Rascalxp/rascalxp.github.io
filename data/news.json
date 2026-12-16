@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-16T12:10:50+08:00",
+  "updated": "2026-12-16T13:53:36+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "7b8247a386aaa4f525548f3dd457cb4ffb4c608d",
+  "candidates_sig": "964d64f85c022a2cd64f0aeeaf19b04883394377",
   "items": [
     {
-      "title": "〈焦點股〉華城11月營收回溫、下半年展望正面 法說前股價暖身亮紅燈",
-      "url": "https://news.cnyes.com/news/id/6684682",
+      "title": "焦點股：摩洛哥新廠效應＋中國AI建廠潮，彰源橫盤整理待攻",
+      "url": "https://tw.stock.yahoo.com/news/%E7%84%A6%E9%BB%9E%E8%82%A1-%E6%91%A9%E6%B4%9B%E5%93%A5%E6%96%B0%E5%BB%A0%E6%95%88%E6%87%89-%E4%B8%AD%E5%9C%8Bai%E5%BB%BA%E5%BB%A0%E6%BD%AE-%E5%BD%B0%E6%BA%90%E6%A9%AB%E7%9B%A4%E6%95%B4%E7%90%86%E5%BE%85%E6%94%BB-054254673.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T13:42+08:00",
+      "summary": "【財訊快報／研究員周佳蓉】中國半導體被美國制裁後積極推動晶片自製，帶動中國半導體建廠需求，推升不銹鋼管拉貨潮，不鏽鋼管廠彰源(2030)是受惠者之一，彰源於中國江蘇無錫設有廠區，原料多以當地採購為主，",
+      "tags": []
+    },
+    {
+      "title": "台股大洗三溫暖！台積電重返2000元救全場 五大電子權值股全數收紅",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%B4%97%E4%B8%89%E6%BA%AB%E6%9A%96-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E8%BF%942000%E5%85%83%E6%95%91%E5%85%A8%E5%A0%B4-%E4%BA%94%E5%A4%A7%E9%9B%BB%E5%AD%90%E6%AC%8A%E5%80%BC%E8%82%A1%E5%85%A8%E6%95%B8%E6%94%B6%E7%B4%85-054000015.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T13:40+08:00",
+      "summary": "[FTNN新聞網]記者邱梓欣／綜合報導由於美國核心生產者物價漲幅超出預期，紐約聯準銀行總裁威廉斯暗示明年仍有必要升息，加上人工智慧(AI)基礎建設融資疑慮未...",
+      "tags": []
+    },
+    {
+      "title": "千點大逆轉不是國安基金？ 分析師點明「這族群」：轉折訊號來了",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8D%83%E9%BB%9E%E5%A4%A7%E9%80%86%E8%BD%89%E4%B8%8D%E6%98%AF%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91-%E5%88%86%E6%9E%90%E5%B8%AB%E9%BB%9E%E6%98%8E-%E9%80%99%E6%97%8F%E7%BE%A4-%E8%BD%89%E6%8A%98%E8%A8%8A%E8%99%9F%E4%BE%86%E4%BA%86-053700415.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T13:37+08:00",
+      "summary": "台股盤中狂瀉千點後上演大驚奇逆轉，市場熱議是否為政府基金進場護盤。分析師周代運直言，行情轉折關鍵不在護盤單，而是AI晶片鏈率領多頭吹響反攻號角，跨年修復行情訊號已浮現。",
+      "tags": []
+    },
+    {
+      "title": "央行理監事會明舉行 林伯豐主張不應升息",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83%E6%98%8E%E8%88%89%E8%A1%8C-%E6%9E%97%E4%BC%AF%E8%B1%90%E4%B8%BB%E5%BC%B5%E4%B8%8D%E6%87%89%E5%8D%87%E6%81%AF-052637969.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T13:26+08:00",
+      "summary": "（中央社記者曾筠庭台北2026年12月16日電）中央銀行理監事會議將於明天舉行，外界關注是否升息。三三會理事長林伯豐今天表示，升息應考量台灣整體經濟承受能力，雖然晶片及AI產業表現亮眼，但傳統產業仍面",
+      "tags": []
+    },
+    {
+      "title": "美系大單+PQC佈局，瑞祺電通股價噴兩年新高，營運展現爆發力",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E7%B3%BB%E5%A4%A7%E5%96%AE-pqc%E4%BD%88%E5%B1%80-%E7%91%9E%E7%A5%BA%E9%9B%BB%E9%80%9A%E8%82%A1%E5%83%B9%E5%99%B4%E5%85%A9%E5%B9%B4%E6%96%B0%E9%AB%98-%E7%87%9F%E9%81%8B%E5%B1%95%E7%8F%BE%E7%88%86%E7%99%BC%E5%8A%9B-051645701.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T13:16+08:00",
+      "summary": "【財訊快報／記者王宜弘報導】工業網安大廠瑞祺電通(6416)在AI時代站在資安最前線，今年不但已展開後量子密碼學(PQC)安全機制的佈局，並與國內生態系大廠展開合作洽談，且斬獲美系CSP大廠高階ADC",
+      "tags": []
+    },
+    {
+      "title": "輝達算力「只租不賣」排除四大雲端 經長首承諾 爭取台廠也豁免",
+      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E7%AE%97%E5%8A%9B-%E5%8F%AA%E7%A7%9F%E4%B8%8D%E8%B3%A3-%E6%8E%92%E9%99%A4%E5%9B%9B%E5%A4%A7%E9%9B%B2%E7%AB%AF-%E7%B6%93%E9%95%B7%E9%A6%96%E6%89%BF%E8%AB%BE-%E7%88%AD%E5%8F%96%E5%8F%B0%E5%BB%A0%E4%B9%9F%E8%B1%81%E5%85%8D-045447163.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-16T12:54+08:00",
+      "summary": "美國政府抓高階 AI 晶片違規轉運，輝達（NVIDIA）AI 運算系統，未來針對海外區域型雲端業者不再「賣斷」，改「只租不賣」，可是對美國四大雲端巨頭排除。立委今（16日）憂心，如此台灣算力基礎建設會",
+      "tags": []
+    },
+    {
+      "title": "代理式AI引爆上行流量飆升5倍 愛立信點名FWA、換機潮成台廠長線紅利",
+      "url": "https://news.cnyes.com/news/id/6695035",
       "source": "鉅亨網",
-      "published": "2026-12-16T12:07+08:00",
-      "summary": "重電廠華城(1519-TW)先前因小部分外銷美國產品延遲，使得營收下滑，不過隨著出貨陸續恢復，11月營收回溫，年月雙成長，華城將於今(16)日召開法說會，法說會前股價先行暖身，盤中上攻亮紅燈。 華城今天早盤以478元開低，並於平盤附近遊走，",
+      "published": "2026-12-16T12:50+08:00",
+      "summary": "愛立信估2031年行動網路上行流量將達2025年2至5倍，AI應用帶動5G SA升級。 全球FWA連接數現2.1億戶，2032年估增至3.5億戶；聯發科等台灣供應鏈受惠。 5G SA可延長待機並支援RedCap，愛立信稱將催化AI穿戴與新一",
       "tags": []
     },
     {
-      "title": "台股長下影線反攻，聯發科領軍ASIC族群成盤面焦點",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%95%B7%E4%B8%8B%E5%BD%B1%E7%B7%9A%E5%8F%8D%E6%94%BB-%E8%81%AF%E7%99%BC%E7%A7%91%E9%A0%98%E8%BB%8Dasic%E6%97%8F%E7%BE%A4%E6%88%90%E7%9B%A4%E9%9D%A2%E7%84%A6%E9%BB%9E-035620806.html",
+      "title": "和椿：明年營運可強勁成長 美中嚴控機器人影響有限",
+      "url": "https://tw.stock.yahoo.com/news/%E5%92%8C%E6%A4%BF-%E6%98%8E%E5%B9%B4%E7%87%9F%E9%81%8B%E5%8F%AF%E5%BC%B7%E5%8B%81%E6%88%90%E9%95%B7-%E7%BE%8E%E4%B8%AD%E5%9A%B4%E6%8E%A7%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%BD%B1%E9%9F%BF%E6%9C%89%E9%99%90-044526233.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-16T11:56+08:00",
-      "summary": "【財訊快報／黃啟乙】台股早盤一度下殺千點破底，隨後展開強勢反攻，指數拉出一根長下影線，短線是否有機會形成「破底翻」走勢，值得進一步觀察。 其中，最具代表性的指標股仍是聯發科(2454)。聯發科盤中一度",
+      "published": "2026-12-16T12:45+08:00",
+      "summary": "（中央社記者鍾榮峰台北2026年12月16日電）AI與機器人自動化解決方案供應商和椿科技(6215)董事長張以昇今天表示，2027年半導體和電子產業應用持續強勁，和椿明年營運可強勁成長，明年機器人業績",
       "tags": []
     },
     {
-      "title": "台積電遭錯殺？高盛逆勢上調獲利預測 目標價喊3500元",
-      "url": "https://news.cnyes.com/news/id/6695017",
-      "source": "鉅亨網",
-      "published": "2026-12-16T11:53+08:00",
-      "summary": "高盛稱台積電估值回落至10.8倍，逆勢上調2027、2028年獲利預測並喊目標價3,500元 預估2026年營收年增48%，2027至2029年營收CAGR約30%，營益率將由51%升至63% 看好1至3奈米占晶圓營收比重2029年升至74",
-      "tags": []
-    },
-    {
-      "title": "快訊／熱錢回來了！台股翻紅勁揚608點 「ASIC三雄」聯手反攻、聯發科漲逾5%、創意、世芯登頂漲停",
-      "url": "https://tw.stock.yahoo.com/news/%E5%BF%AB%E8%A8%8A-%E7%86%B1%E9%8C%A2%E5%9B%9E%E4%BE%86%E4%BA%86-%E5%8F%B0%E8%82%A1%E7%BF%BB%E7%B4%85%E5%8B%81%E6%8F%9A608%E9%BB%9E-asic%E4%B8%89%E9%9B%84-%E8%81%AF%E6%89%8B%E5%8F%8D%E6%94%BB-035200292.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T11:52+08:00",
-      "summary": "[FTNN新聞網]記者陳思穎／綜合報導台股盤中信心回漲！加權指數今（16）日以35875.92點開出，下跌226.14點，早盤賣壓進一步擴大，盤中最低下探34847.88點，挫...",
-      "tags": []
-    },
-    {
-      "title": "和椿看好功能型機器人每年雙位數成長，估明年業績優於今年",
-      "url": "https://tw.stock.yahoo.com/news/%E5%92%8C%E6%A4%BF%E7%9C%8B%E5%A5%BD%E5%8A%9F%E8%83%BD%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%AF%8F%E5%B9%B4%E9%9B%99%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-%E4%BC%B0%E6%98%8E%E5%B9%B4%E6%A5%AD%E7%B8%BE%E5%84%AA%E6%96%BC%E4%BB%8A%E5%B9%B4-034726744.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T11:47+08:00",
-      "summary": "【財訊快報／記者戴海茜報導】和椿(6215)董事長張以昇今天表示，布局功能型機器人及人形機器人並延伸至機器人整合應用，建置的機器人數據採集中心主要客戶以半導體及電子製造業，預計明年首季後逐步展現成果；",
-      "tags": []
-    },
-    {
-      "title": "國泰金上修台灣今年經濟成長率至 13.1% 直逼 48 年來最快增速",
-      "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E6%B3%B0%E9%87%91%E4%B8%8A%E4%BF%AE%E5%8F%B0%E7%81%A3%E4%BB%8A%E5%B9%B4%E7%B6%93%E6%BF%9F%E6%88%90%E9%95%B7%E7%8E%87%E8%87%B3-13-1-%E7%9B%B4%E9%80%BC-48-033427675.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T11:34+08:00",
-      "summary": "圖／示意圖商傳媒｜何映辰／台北報導受惠於全球雲端服務供應商擴大投資人工智慧（AI），台灣出口與供應鏈表現強勁。國泰金融控股公司研究團隊宣布，將台灣今年經濟成長率預測由原先的 11.6% 上修至 13.",
-      "tags": []
-    },
-    {
-      "title": "國安基金護盤逾月，台股為何還跌近 3,600 點？從投信賣壓看到 AI 融資風險",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tb2FlOFRNcmsxT3dGSVZJR2NIQ3cwTEpWR3hBSE9zVERVWk0xWTBvNHNYbGJRUlB2eTJuV1NsYUFIVlNsdzhXV3cySC1yLTNKekp6c0N5bklMdXBiNlpKMzVuNDludw?oc=5",
-      "source": "口袋證券",
-      "published": "2026-12-16T11:22+08:00",
+      "title": "黃仁勳談美國夢仍遭砲轟！學者揭「隔山打牛」背後盤算 示警台廠：光靠談判恐難說服華府",
+      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNbHBHSG1VdFNwWWZVZDVsQmR6Tm9sd2RtSUhEZW1NblBEZGxGcUNiVDNJc2hjR1VwQnZKTUZrREtQZHNhbEtVN2hObUxPYUZ5ZndmdVlZYldBU0tzZjZfQVItcDBNQlI1a1dtdUc5cDQ0S0NPVGpXeGJGazNVemFQdzY3VFZEYlE1SktSVUNzenl1VGt5bnN5SnBGUFRhc1ZodVBOenl3WThrYmhvV1VteHE0bkxwYUFsbjlQLUh5QW1aLVJ4SXpjQk0yQ0wwRGZrQ0ptZXRrdUxQZU42dHROcXY5UmlwN0ZjRW5VYzh0QUhfUG5GOG1ud3hWMHBJZzZzRmNsSEFJVTJaLWZyNllucVFUd0JVYTdWV0lBVTBvaElVS21RMFdoemp1U1dweDQxQWN1aU9lRkhwNncxMVNHaHNCM3lsYjdGMHFabzVMUV9PUEVOZThtMWxkMnlXc2thWjY2ZEZBbVBNSW1uWlQ1ZU9pX29lTlZoOV9lSkV4NkEwZmc2d2NtUmdZaEllQkEzdzJJb2daVjI?oc=5",
+      "source": "Yahoo股市",
+      "published": "2026-12-16T12:41+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "台股鬼故事變多時，指數就可能超跌！陳奕光喊明年33000-55000點，台積電台達電、元大金統一超…怎麼選股一表看",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%AC%BC%E6%95%85%E4%BA%8B%E8%AE%8A%E5%A4%9A%E6%99%82-%E6%8C%87%E6%95%B8%E5%B0%B1%E5%8F%AF%E8%83%BD%E8%B6%85%E8%B7%8C-%E9%99%B3%E5%A5%95%E5%85%89%E5%96%8A%E6%98%8E%E5%B9%B433000-55000%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8F%B0%E9%81%94%E9%9B%BB-031806242.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T11:18+08:00",
-      "summary": "展望明年，富邦投顧董事長陳奕光認為，美國聯準會貨幣政策將「由緊轉鬆」，而受惠AI投資效益持續發酵，有益企業獲利成長，明年高點上看五萬五。",
-      "tags": []
-    },
-    {
-      "title": "AI駭客攻防戰升溫！資安概念股天天飛 中華資安漲逾6%「這3檔全亮燈」",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4RENfcEFOS28zRnJxcjZGQjdYSThJR1JZcWZxNk1PTFNzcVI4eWN5aUZXa0V6dC1xRU5VWFhETE1wVTBUYzVlQVpTMHhRSEE?oc=5",
-      "source": "TVBS新聞",
-      "published": "2026-12-16T11:12+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台股震盪劇烈！蔡明翰揭AI股市崩盤真相：需求才是重心，別被新聞牽著走",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA%E5%8A%87%E7%83%88-%E8%94%A1%E6%98%8E%E7%BF%B0%E6%8F%ADai%E8%82%A1%E5%B8%82%E5%B4%A9%E7%9B%A4%E7%9C%9F%E7%9B%B8-%E9%9C%80%E6%B1%82%E6%89%8D%E6%98%AF%E9%87%8D%E5%BF%83-%E5%88%A5%E8%A2%AB%E6%96%B0%E8%81%9E%E7%89%BD%E8%91%97%E8%B5%B0-030648922.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-16T11:06+08:00",
-      "summary": "美股主要指數全面下挫，進而拖累台股表現，近期台股震盪劇烈，令投資人感到擔憂。資深分析師蔡明翰近日則在節目《財經一路發》分析現況，他認為當前對人工智慧（AI）的關注焦點已經錯誤，但只要對AI的需求了解越",
+      "title": "〈焦點股〉買盤湧進 緯穎亮紅燈站回1500元關卡拚收復月線",
+      "url": "https://news.cnyes.com/news/id/6684681",
+      "source": "鉅亨網",
+      "published": "2026-12-16T12:36+08:00",
+      "summary": "大盤今(16)日走勢震盪，緯穎(6669-TW) 早盤以1380元開高後，盤中翻黑走低，但近午盤時買盤湧進，隨後高掛紅燈，鎖死1505元，站回1500元關卡，並同步站回5日線，力拚收復月線。 緯穎今天早盤以1380元開高後，盤中翻黑走低，最",
       "tags": []
     }
   ]
