@@ -1,25 +1,25 @@
 {
   "chips": {
-    "time": "2026-12-18T01:53:28+08:00",
+    "time": "2026-12-18T07:10:31+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
-      "tmf_from_openapi 失敗：HTTPSConnectionPool(host='openapi.taifex.com.tw', port=443): Read timed out. (read timeout=30)",
+      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261217\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"2941\"', 'TradingValue(Long)(Thousands):\"22288208\"', 'TradingVolume(Short):\"4184\"', 'TradingValue(Short)(Thousands):\"31935808\"', 'TradingVolume(Net):\"-1243\"', 'TradingValue(Net)(Thousands):\"-9647599\"', 'OpenInterest(Long):\"2129\"', 'ContractValueofOpenInterest(Long)(Thousands):\"16421330\"', 'OpenInterest(Short):\"3284\"', 'ContractValueofOpenInterest(Short)(Thousands):\"25329922\"', 'OpenInterest(Net):\"-1155\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-8908592\"}', '']",
       "散戶微台：找不到資料"
     ]
   },
   "news": {
-    "time": "2026-12-18T01:53:50+08:00",
+    "time": "2026-12-18T07:10:52+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-18T01:53:48+08:00",
+    "time": "2026-12-18T07:10:50+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-18T01:53:43+08:00",
+    "time": "2026-12-18T07:10:46+08:00",
     "ok": true,
     "errors": []
   }
