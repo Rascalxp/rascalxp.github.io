@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-17T07:11:05+08:00",
+  "updated": "2026-12-17T11:11:10+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "89b431d5275f6ab2f2aa8815f187737fce6dd790",
+  "candidates_sig": "4f3166f66b7ceab17d14566deeebc95fe7b79cd1",
   "items": [
     {
-      "title": "快新聞／AI股重啟攻勢！台指期夜盤狂飆935點 今台股開盤有望挑戰續攻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KX21hUU16ZXR6YktPVVpfSlhhVzVLbERwdUc2WlVGVkZSVjJDY0o4OE9acGVoTDJ1ZDFRSkZmWGd6ZG5LR3lzUVQyb0FoZF93N2ZJSWFIdjgySUUyNTY4ZGtROHVwUQ?oc=5",
-      "source": "民視財經網",
-      "published": "2026-12-17T06:50+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "鴻海集團軟硬通吃！子公司斥資273億 擴充算力設備",
-      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E9%9B%86%E5%9C%98%E8%BB%9F%E7%A1%AC%E9%80%9A%E5%90%83-%E5%AD%90%E5%85%AC%E5%8F%B8%E6%96%A5%E8%B3%87273%E5%84%84-%E6%93%B4%E5%85%85%E7%AE%97%E5%8A%9B%E8%A8%AD%E5%82%99-224301172.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-17T06:43+08:00",
-      "summary": "鴻海昨（16）日代子公司亞灣超算公司，公告取得戴爾企業AI伺服器算力叢集及相關設備，交易金額273.26億元，顯示出鴻海集團不僅是AI伺服器製造商，也是AI資料中心營運商，軟硬通吃。",
-      "tags": []
-    },
-    {
-      "title": "G20川普同意銷陸更多晶片 AI鏈振奮！鴻海、廣達等受惠",
-      "url": "https://tw.news.yahoo.com/g20%E5%B7%9D%E6%99%AE%E5%90%8C%E6%84%8F%E9%8A%B7%E9%99%B8%E6%9B%B4%E5%A4%9A%E6%99%B6%E7%89%87-ai%E9%8F%88%E6%8C%AF%E5%A5%AE-%E9%B4%BB%E6%B5%B7-%E5%BB%A3%E9%81%94%E7%AD%89%E5%8F%97%E6%83%A0-224301502.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-17T06:43+08:00",
-      "summary": "G20峰會美國時間15日落幕，外媒報導，美國總統川普在與中國大陸國家主席習近平會面後，川普同意將向大陸出口更多晶片，並擴大半導體領域合作。",
-      "tags": []
-    },
-    {
-      "title": "台積電前進德州蓋新廠 邁向「美國製造 2.0」時代",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%89%8D%E9%80%B2%E5%BE%B7%E5%B7%9E%E8%93%8B%E6%96%B0%E5%BB%A0-%E9%82%81%E5%90%91-%E7%BE%8E%E5%9C%8B%E8%A3%BD%E9%80%A0-2-0-224219690.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-17T06:42+08:00",
-      "summary": "台積電將前進德州蓋新廠，業界解讀為台積電邁入「美國製造2.0」時代，並彰顯三大意義，首先是鞏固公司在北美先進製程製造領域地位；其次是串連供應鏈夥伴，於德州在地化建構「AI一條龍」生態系；第三是就近服務",
-      "tags": []
-    },
-    {
-      "title": "【盤前】AI股大反攻費半飆近6%！台指夜盤漲935點 台股今有戲拚續攻",
-      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-ai%E8%82%A1%E5%A4%A7%E5%8F%8D%E6%94%BB%E8%B2%BB%E5%8D%8A%E9%A3%86%E8%BF%916-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%BC%B2935%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%9C%89%E6%88%B2%E6%8B%9A%E7%BA%8C%E6%94%BB-222500259.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-17T06:25+08:00",
-      "summary": "美股四大指數全面收紅，費半狂飆5.99%，台積電ADR漲逾5%，台指期夜盤大漲935點，台股今（17）日開盤可望延續反彈走勢。",
-      "tags": []
-    },
-    {
-      "title": "AI利多激勵！美股全面收漲「道瓊終結連五黑」 台積電ADR大漲5％",
-      "url": "https://tw.stock.yahoo.com/news/ai%E5%88%A9%E5%A4%9A%E6%BF%80%E5%8B%B5-%E7%BE%8E%E8%82%A1%E5%85%A8%E9%9D%A2%E6%94%B6%E6%BC%B2-%E9%81%93%E7%93%8A%E7%B5%82%E7%B5%90%E9%80%A3%E4%BA%94%E9%BB%91-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%A4%A7%E6%BC%B25-222156455.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-17T06:21+08:00",
-      "summary": "即時中心／綜合報導市場傳出Anthropic擬籌資170億美元採購輝達晶片，加上蘋果與美光宣布達成85億美元合作協議，雙重利多帶動半導體族群強勢反攻，美股週三（16日）止跌回升、全面收漲。終場道瓊工業",
-      "tags": []
-    },
-    {
-      "title": "《路透》：SpaceX攜手博通自研AI晶片！擬交台積電代工",
-      "url": "https://news.cnyes.com/news/id/6696070",
+      "title": "盤中速報 - 集中市場加權指數上漲1205.06點至38071.58點，漲幅3.27%",
+      "url": "https://news.cnyes.com/news/id/6696411",
       "source": "鉅亨網",
-      "published": "2026-12-17T06:21+08:00",
-      "summary": "路透稱 SpaceX 與博通合作開發自家 AI 晶片，盼降低對輝達依賴 消息人士指 SpaceX 規劃由台積電代工，最快 2028 年中投產，設計恐到 2029 年完成 SpaceX、博通、輝達未回應；台積電拒評，盤後博通、SpaceX、台",
+      "published": "2026-12-17T10:54+08:00",
+      "summary": "截至台北時間17日10:52，集中市場加權指數上漲1205.06點（或3.27%），暫報38071.58點。 歷史漲跌幅 近 1 週：-4.57% 近 1 月：-10.17% 近 3 月：-19.59% 近 6 月：-19.52% 今年以來",
       "tags": []
     },
     {
-      "title": "【即時新聞】台光電受惠AI伺服器成長及同業轉單效應，11月營收年增逾226%續創新高！",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamVQUUhmYXRYd0JPTS1QTDFXZzV2ZDllY1pLUk5QMDdiZ3ZldXZxZFVhQVJDWjU1YmgwSDhoWnpkRUJETzVVeG1iclJoMXFlbkZ4eDV6TGN2Q2V4TVdnZElXenhUNVFJcm1pN1hGcEllcWd6V2hra2lWeDdmWXlCQnU4azlKbG9uc0hVazZPMUI?oc=5",
-      "source": "CMoney投資網誌",
-      "published": "2026-12-17T06:07+08:00",
-      "summary": "",
+      "title": "盤中速報 - 櫃買市場加權指數上漲11.04點至301.96點，漲幅3.79%",
+      "url": "https://news.cnyes.com/news/id/6696410",
+      "source": "鉅亨網",
+      "published": "2026-12-17T10:53+08:00",
+      "summary": "截至台北時間17日10:52，櫃買市場加權指數上漲11.04點（或3.79%），暫報301.96點。 歷史漲跌幅 近 1 週：-3.71% 近 1 月：-8.84% 近 3 月：-27.13% 近 6 月：-32.39% 今年以來：+5.3",
       "tags": []
     },
     {
-      "title": "台股破底大V轉！摩爾楊育華：鎖定「關鍵一條線」 迎年底擺尾",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%A0%B4%E5%BA%95%E5%A4%A7v%E8%BD%89-%E6%91%A9%E7%88%BE%E6%A5%8A%E8%82%B2%E8%8F%AF-%E9%8E%96%E5%AE%9A-%E9%97%9C%E9%8D%B5-%E6%A2%9D%E7%B7%9A-220500423.html",
+      "title": "【台股盤中】電子權值股領軍 台股飆漲逾1433點重返38000點",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E4%B8%AD-%E9%9B%BB%E5%AD%90%E6%AC%8A%E5%80%BC%E8%82%A1%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E9%A3%86%E6%BC%B2%E9%80%BE1433%E9%BB%9E%E9%87%8D%E8%BF%9438000%E9%BB%9E-025013474.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-17T06:05+08:00",
-      "summary": "台股16日震盪逾兩千點上演大V轉，分析師楊育華指出，輝達腰斬引發AI需求疑慮，但甲骨文財報顯示算力仍供不應求，產業屬強者恆強。隨著外資空單回補、融資創八個月新低，期指結算後將迎來勝率高的年底作帳行情，",
+      "published": "2026-12-17T10:50+08:00",
+      "summary": "（中央社記者吳家豪台北2026年12月17日電）人工智慧（AI）產業相關利空淡化，美股科技與半導體股強勢反彈，激勵台股今天開高走高，盤中最高衝上38299.75點、大漲逾1433點，重返38000點關",
       "tags": []
     },
     {
-      "title": "老AI還在等解套？V怪客示警「贏家不會回頭救散戶」！大戶改卡位IPC 研華、立端＋「這檔黑馬」逆勢守住多頭",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82dE1wdHE0RXNDTkpPWDJUVi02YmUwZWZ6MzJpQVRpWGRQalo1N0ltaE5uSG9seldNbGpaSnFHelZjeVd4OWlRRjNmNDZtYTdWYzdxdTRhbmhfYjdxb21VSW1CcDFPY0ZVSGc?oc=5",
-      "source": "旺得富理財網",
-      "published": "2026-12-17T05:56+08:00",
-      "summary": "",
+      "title": "SpaceX傳攜手博通自研AI晶片 擬交台積電代工",
+      "url": "https://tw.news.yahoo.com/spacex%E5%82%B3%E6%94%9C%E6%89%8B%E5%8D%9A%E9%80%9A%E8%87%AA%E7%A0%94ai%E6%99%B6%E7%89%87-%E6%93%AC%E4%BA%A4%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BB%A3%E5%B7%A5-023315552.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-17T10:33+08:00",
+      "summary": "火報記者 陶維昇／報導 SpaceX才租下大批Nvidia晶片，又傳出找博通設計自家AI晶片，代工可能交給台積 …",
+      "tags": []
+    },
+    {
+      "title": "4千人提早下車「1張少賺553萬元」！股王信驊連2天漲停 鎖12825元一個月最高價",
+      "url": "https://tw.stock.yahoo.com/news/4%E5%8D%83%E4%BA%BA%E6%8F%90%E6%97%A9%E4%B8%8B%E8%BB%8A%E3%80%8C1%E5%BC%B5%E5%B0%91%E8%B3%BA553%E8%90%AC%E5%85%83%E3%80%8D%EF%BC%81%E8%82%A1%E7%8E%8B%E4%BF%A1%E9%A9%8A%E9%80%A32%E5%A4%A9%E6%BC%B2%E5%81%9C-%E9%8E%9612825%E5%85%83%E4%B8%80%E5%80%8B%E6%9C%88%E6%9C%80%E9%AB%98%E5%83%B9-023042180.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-17T10:30+08:00",
+      "summary": "萬金股王信驊（5274）今（17）日延續昨日跌破萬元後急拉漲停的逆轉氣勢，早盤在費半指數大漲與 AI 晶片族群買盤回籠帶動下，開高走高再度強勢鎖住漲停價 12,825 元；連兩日亮燈漲停，也改寫逾一個",
+      "tags": []
+    },
+    {
+      "title": "聯發科傳擬混搭台積CoWoS與英特爾EMIB！Google TPU v10有望率先試水溫",
+      "url": "https://news.cnyes.com/news/id/6696014",
+      "source": "鉅亨網",
+      "published": "2026-12-17T10:30+08:00",
+      "summary": "傳聯發科研議在同一顆AI晶片結合台積電CoWoS與英特爾EMIB，Google TPU v10可望先試驗 報導稱相關消息來自業界人士與聯發科近期專利申請，EMIB搭配CoWoS-L中介層 TPU v10傳於2028年底至2029年Q1問世，",
+      "tags": []
+    },
+    {
+      "title": "高盛看好台積電「目標價3500」樂觀情況上看5000元",
+      "url": "https://tw.stock.yahoo.com/news/%E9%AB%98%E7%9B%9B%E7%9C%8B%E5%A5%BD%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E7%9B%AE%E6%A8%99%E5%83%B93500-%E6%A8%82%E8%A7%80%E6%83%85%E6%B3%81%E4%B8%8A%E7%9C%8B5000%E5%85%83-022900430.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-17T10:29+08:00",
+      "summary": "高盛證券最新出具研究報告指出，台積電（2330）隨著AI資本支出引發的科技股修正而估值回落，目前本益比已具合理成長價值（GARP）吸引力，因此維持「買進」評級，並將12個月目標價由3,300元上調至3",
+      "tags": []
+    },
+    {
+      "title": "東元「輕稀土高功率電動車用直驅動力系統」、「極力一體智慧整合高扭矩關節模組」雙獲台灣精品銀質獎",
+      "url": "https://news.cnyes.com/news/id/6684688",
+      "source": "鉅亨網",
+      "published": "2026-12-17T10:26+08:00",
+      "summary": "東元T Power Pro、UTX-900雙獲台灣精品獎銀質獎，9項參選產品全數獲肯定。 T Power Pro效率98%、最大功率400 kW，可支援7至12米電動巴士並降低供貨風險。 UTX-900整合無框馬達等於單一模組，4.57公斤",
+      "tags": []
+    },
+    {
+      "title": "焦點股：AI網通與低軌衛星雙引擎發威，啟碁展望正向，股價跳空衝漲",
+      "url": "https://tw.stock.yahoo.com/news/%E7%84%A6%E9%BB%9E%E8%82%A1-ai%E7%B6%B2%E9%80%9A%E8%88%87%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F%E9%9B%99%E5%BC%95%E6%93%8E%E7%99%BC%E5%A8%81-%E5%95%9F%E7%A2%81%E5%B1%95%E6%9C%9B%E6%AD%A3%E5%90%91-%E8%82%A1%E5%83%B9%E8%B7%B3%E7%A9%BA%E8%A1%9D%E6%BC%B2-020947847.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-17T10:09+08:00",
+      "summary": "【財訊快報／研究員吳旻蓁】啟碁(6285)受惠AI帶動高速網路基礎建設升級，加上低軌衛星加速部署，衛星地面站及終端設備需求攀升，以及800G交換器開始貢獻營收等成長引擎，11月合併營收達164.51億",
+      "tags": []
+    },
+    {
+      "title": "專家看盤》台股跌深反彈大戲！外資、AI、半導體三大戰線定多空勝負",
+      "url": "https://tw.news.yahoo.com/%E5%B0%88%E5%AE%B6%E7%9C%8B%E7%9B%A4-%E5%8F%B0%E8%82%A1%E8%B7%8C%E6%B7%B1%E5%8F%8D%E5%BD%88%E5%A4%A7%E6%88%B2-%E5%A4%96%E8%B3%87-ai-%E5%8D%8A%E5%B0%8E%E9%AB%94%E4%B8%89%E5%A4%A7%E6%88%B0%E7%B7%9A%E5%AE%9A%E5%A4%9A%E7%A9%BA%E5%8B%9D%E8%B2%A0-020329484.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-17T10:03+08:00",
+      "summary": "[Newtalk新聞] 「台股今天(17日)可望延續跌深反彈！受到川習會正面消息激勵，美股半導體族群全面大漲，電子權值股可望普遍走高，中小型股觀察AI主流股反彈力道。」分析師林漢偉表示，今日三大關鍵：",
       "tags": []
     }
   ]
