@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-17T15:31:00+08:00",
+  "updated": "2026-12-17T15:45:46+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "493d7fbb5fe16da5844693eb7f55c5d906642ac9",
+  "candidates_sig": "551f181bf19f0e3953d9fc18bccd97be2f3a4cce",
   "items": [
+    {
+      "title": "台股「資訊爆炸」故事滿天飛！股民憂看越多賠越多 他曝2方向不隨波逐流",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1-%E8%B3%87%E8%A8%8A%E7%88%86%E7%82%B8-%E6%95%85%E4%BA%8B%E6%BB%BF%E5%A4%A9%E9%A3%9B-%E8%82%A1%E6%B0%91%E6%86%82%E7%9C%8B%E8%B6%8A%E5%A4%9A%E8%B3%A0%E8%B6%8A%E5%A4%9A-%E4%BB%96%E6%9B%9D2%E6%96%B9%E5%90%91%E4%B8%8D%E9%9A%A8%E6%B3%A2%E9%80%90%E6%B5%81-073500080.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-17T15:35+08:00",
+      "summary": "[FTNN新聞網]實習記者林妤蓁／綜合報導社群平台與AI工具興起，投資資訊取得門檻大幅降低，散戶只要透過網路，就能接觸各種市場消息及研究報告。不過，資訊充...",
+      "tags": []
+    },
+    {
+      "title": "多蛙餘孽清除？台股2天急拉3500點 專家揭AI四大利空恐再破底",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%9A%E8%9B%99%E9%A4%98%E5%AD%BD%E6%B8%85%E9%99%A4-%E5%8F%B0%E8%82%A12%E5%A4%A9%E6%80%A5%E6%8B%893500%E9%BB%9E-%E5%B0%88%E5%AE%B6%E6%8F%ADai%E5%9B%9B%E5%A4%A7%E5%88%A9%E7%A9%BA%E6%81%90%E5%86%8D%E7%A0%B4%E5%BA%95-071013533.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-17T15:10+08:00",
+      "summary": "台股昨日上演破底翻V轉，今（17日）續漲走高，短短兩天自低點強拉逾3500點，承通投顧副總陳嘉偉在個人節目示警，近期強彈只是空頭行情中的反彈，空頭趨勢並未結束，他並以「多蛙餘孽清除」及「破底翻回馬槍修",
+      "tags": []
+    },
     {
       "title": "台股強彈1400點 外資反手調節96億、三大法人買超129.5億元",
       "url": "https://news.cnyes.com/news/id/6696646",
@@ -61,27 +77,11 @@
       "tags": []
     },
     {
-      "title": "台股大V翻紅靠政府護盤？ 專家嗅出「味道變了」",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%A7v%E7%BF%BB%E7%B4%85%E9%9D%A0%E6%94%BF%E5%BA%9C%E8%AD%B7%E7%9B%A4-%E5%B0%88%E5%AE%B6%E5%97%85%E5%87%BA-%E5%91%B3%E9%81%93%E8%AE%8A%E4%BA%86-055600710.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-17T13:56+08:00",
-      "summary": "【高沛生／綜合報導】台股昨日強勢翻紅，市場熱議是否靠政府基金護盤。財經專家周代運指出，護盤單頂多墊一下流動性，無法說動法人與空頭同步轉向；真正關鍵在於「味道變了」，由晶片鏈、輝達供應鏈及伺服器PCB等",
-      "tags": []
-    },
-    {
-      "title": "台積電德州設廠 緯創林憲銘：正向看德州發展、晶片管制無太大影響",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BE%B7%E5%B7%9E%E8%A8%AD%E5%BB%A0-%E7%B7%AF%E5%89%B5%E6%9E%97%E6%86%B2%E9%8A%98-%E6%AD%A3%E5%90%91%E7%9C%8B%E5%BE%B7%E5%B7%9E%E7%99%BC%E5%B1%95-%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E7%84%A1%E5%A4%AA%E5%A4%A7%E5%BD%B1%E9%9F%BF-055401481.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-17T13:54+08:00",
-      "summary": "台積電宣布德州設2奈米廠。緯創（3231）董事長林憲銘今天獲頒潘文淵獎，今天受訪表示， 即使德州出現政黨輪替或新州長選後對於外商歡迎投資的態度和興建中資料中心不會阻擋，德州仍會以自身經濟利益為考量，對",
-      "tags": []
-    },
-    {
-      "title": "AI資本支出龐大卻沒錢！法人試算台積電EPS「最慘下修16%」 1情況仍點做防禦股…聯發科、日月光也被喊",
-      "url": "https://tw.stock.yahoo.com/news/ai%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E9%BE%90%E5%A4%A7%E5%8D%BB%E6%B2%92%E9%8C%A2-%E6%B3%95%E4%BA%BA%E8%A9%A6%E7%AE%97%E5%8F%B0%E7%A9%8D%E9%9B%BBeps-%E6%9C%80%E6%85%98%E4%B8%8B%E4%BF%AE16-1%E6%83%85%E6%B3%81%E4%BB%8D%E9%BB%9E%E5%81%9A%E9%98%B2%E7%A6%A6%E8%82%A1-%E8%81%AF%E7%99%BC%E7%A7%91-055000837.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-17T13:50+08:00",
-      "summary": "[FTNN新聞網]財經中心／綜合報導受到升息、融資疑慮等利空，儘管AI資本支出龐大，本土法人在試算風險中發現，若雲端業者2028年資本支出達2.1兆美元，台積電Co...",
+      "title": "欣興景碩漲停鎖死，台光電南電臻鼎…AI揮別鬼故事？PCB概念股瘋漲老手喊選這檔，外資也連5天買它",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWNZNG1qc3RrdHRCT2ZWNWVHLWJ5dFF3MU9vOGIzNlhmbFJDdDhfWl9LUTJlX05QYVRjalZQTWw1OXI4b1RuNm9iOHl3Y2tsaTIzNDlBUXBvX2xRenI0aU5xM0ZYOU1DblV4endCWHVDbmc3RThwRDlGYzNsaElSYg?oc=5",
+      "source": "今周刊",
+      "published": "2026-12-17T14:00+08:00",
+      "summary": "",
       "tags": []
     }
   ]
