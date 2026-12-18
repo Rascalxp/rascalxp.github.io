@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-18T16:31:17+08:00",
+  "updated": "2026-12-18T16:45:50+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "9076ddf52340762bc94780845b16b6ba2b680f40",
+  "candidates_sig": "a92b355ceaa9e2b77ec65bc25099bf193f4b6509",
   "items": [
+    {
+      "title": "統一期貨：科技股領軍，台股收漲，三大法人合計買超205億元",
+      "url": "https://tw.stock.yahoo.com/news/%E7%B5%B1-%E6%9C%9F%E8%B2%A8-%E7%A7%91%E6%8A%80%E8%82%A1%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85205%E5%84%84%E5%85%83-083606556.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-18T16:36+08:00",
+      "summary": "【財訊快報／編輯部】蘋果與美光合作、AI疑慮暫緩，費半強彈帶動台股收漲，台積電領軍科技股上攻，記憶體、光通訊、機器人族群強勢點火，多檔亮燈漲停，留意週五清晨美光財報。綜觀法人籌碼，三大法人合計買超20",
+      "tags": []
+    },
+    {
+      "title": "邊緣AI發酵，建碁營運飆高，產品與應用方案準備就緒，明年拚再締新猷",
+      "url": "https://tw.stock.yahoo.com/news/%E9%82%8A%E7%B7%A3ai%E7%99%BC%E9%85%B5-%E5%BB%BA%E7%A2%81%E7%87%9F%E9%81%8B%E9%A3%86%E9%AB%98-%E7%94%A2%E5%93%81%E8%88%87%E6%87%89%E7%94%A8%E6%96%B9%E6%A1%88%E6%BA%96%E5%82%99%E5%B0%B1%E7%B7%92-%E6%98%8E%E5%B9%B4%E6%8B%9A%E5%86%8D%E7%B7%A0%E6%96%B0%E7%8C%B7-082247766.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-18T16:22+08:00",
+      "summary": "【財訊快報／記者王宜弘報導】隨著AI應用加速延伸至邊緣端，宏碁(2353)旗下IPC廠建碁(3046)今年業績高成長，全年可望突破90億元大關，刷新紀錄。建碁表示，面對AI浪潮，目前產品與應用方案皆已",
+      "tags": []
+    },
+    {
+      "title": "大大寬頻每股53.17元掛牌上市 搶攻AI高速連網商機",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%A7%E5%A4%A7%E5%AF%AC%E9%A0%BB%E6%AF%8F%E8%82%A153-17%E5%85%83%E6%8E%9B%E7%89%8C%E4%B8%8A%E5%B8%82-%E6%90%B6%E6%94%BBai%E9%AB%98%E9%80%9F%E9%80%A3%E7%B6%B2%E5%95%86%E6%A9%9F-081929785.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-18T16:19+08:00",
+      "summary": "（中央社記者潘姿羽台北2026年12月18日電）大大寬頻(7901)今天於台灣證券交易所舉行上市掛牌典禮，以每股承銷價新台幣53.17元正式掛牌交易。大大寬頻董事長張銘志指出，後續將以區域擴張與服務升",
+      "tags": []
+    },
     {
       "title": "大大寬頻今日掛牌上市，終場收小紅，搶攻AI時代高速寬頻商機",
       "url": "https://tw.stock.yahoo.com/news/%E5%A4%A7%E5%A4%A7%E5%AF%AC%E9%A0%BB%E4%BB%8A%E6%97%A5%E6%8E%9B%E7%89%8C%E4%B8%8A%E5%B8%82-%E7%B5%82%E5%A0%B4%E6%94%B6%E5%B0%8F%E7%B4%85-%E6%90%B6%E6%94%BBai%E6%99%82%E4%BB%A3%E9%AB%98%E9%80%9F%E5%AF%AC%E9%A0%BB%E5%95%86%E6%A9%9F-081918671.html",
@@ -13,11 +37,27 @@
       "tags": []
     },
     {
+      "title": "輝達第3季穩居全球IC設計龍頭 聯發科居第5",
+      "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E7%AC%AC3%E5%AD%A3%E7%A9%A9%E5%B1%85%E5%85%A8%E7%90%83ic%E8%A8%AD%E8%A8%88%E9%BE%8D%E9%A0%AD-%E8%81%AF%E7%99%BC%E7%A7%91%E5%B1%85%E7%AC%AC5-081718220.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-18T16:17+08:00",
+      "summary": "（中央社記者張建中新竹2026年12月18日電）市調機構集邦科技統計，第3季全球前10大IC設計廠合計營收達到1685.7億美元，年增81%。其中，輝達（NVIDIA）第3季營收1090.82億美元，",
+      "tags": []
+    },
+    {
       "title": "鴻海攜手樂天醫藥開發AI治療規劃軟體 推進頭頸癌光免疫療法精準化",
       "url": "https://news.cnyes.com/news/id/6698121",
       "source": "鉅亨網",
       "published": "2026-12-18T16:14+08:00",
       "summary": "鴻海攜手日本樂天醫藥，開發導入AI的3D治療規劃軟體，應用於Alluminox頭頸癌光免疫療法。 鴻海主導AI影像分析與平台開發，整合CT、MRI辨識腫瘤與OARs，重建3D模型並模擬雷射照射路徑。 雙方規劃以SaMD申請日本、台灣核准，並",
+      "tags": []
+    },
+    {
+      "title": "《台股盤後》收漲170點、月線得而復失；周K翻紅",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E6%94%B6%E6%BC%B2170%E9%BB%9E-%E6%9C%88%E7%B7%9A%E5%BE%97%E8%80%8C%E5%BE%A9%E5%A4%B1-%E5%91%A8k%E7%BF%BB%E7%B4%85-074100539.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-18T15:41+08:00",
+      "summary": "MoneyDJ新聞 2026-12-18 15:41:22 新聞中心 發佈美股四大指數週四全面跳高，激勵台股今(18)日早盤同步開高、一度大漲逾千點，可惜美光盤後走跌、加上市場定調上日輝達狂飆近12%",
       "tags": []
     },
     {
@@ -42,46 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-18T14:34+08:00",
       "summary": "【財訊快報／記者戴海茜報導】鴻海科技集團(2317)與樂天醫藥（Rakuten Medical, Inc.）今日宣布展開合作，共同開發採用人工智慧技術的3D治療規劃軟體，用於支援樂天醫藥以Allumi",
-      "tags": []
-    },
-    {
-      "title": "2026台灣機器人概念股有哪些？高盛上修出貨、馬斯克背書Optimus？人形機器人量產在即，供應鏈、產業發展一次看｜股市話題｜豐雲學堂2026 年 12 月",
-      "url": "https://news.google.com/rss/articles/CBMisAVBVV95cUxQZ2FPTEhJSERWdzduR3lSeXdCYmxnaWJxQU94MVU1bU5hOHZPRmxkRkZUbUdOcklMRG9XcXVucC1KMWdRNnBIdzgyQk8ta25vNWhqU0FTN1d4MGZKVG1iTm5SckRvRHpjSnkwdGJ5R2lKVmNOQzVMTmlQeGk1b0RlX0VSTUlCMmpfR1I1dGd3VnBGdkJLV2V0dTRJMUVSMUpXMENEX0t0UGhLczZVUXBPc3JRNy11YVdoM3l6RS1zRXhVanhhUXhPVElpMS1kQnhmVUoxOHVTc1J0LTNIOVZTd0phY0ptamNxOW5VTVJsS2otN2R5ZXAxdGZVc0xOSUhNaDJ3cDFhU3kwN2c3UWJsNXFBbFVzdEJzbUFiOHY3ZWhBUnhmYmpNUTJmOS1paXRwVFZla1NDZGhWb2stcnlnb1hkMjd0dkRab3kybnpUYk1Scmx6UVBzNlhEbEVROHpBN3lvZVdXOWxsdjcwM0pwNkxHcktoOUx2Szd2ZjctYldZcU45bnRBcU1pTGMwWHFleTNJbU12c0tEN25HVHNaemZaTXMtRXhUa0o5TzRKQjEyWGVxY2piVVdNTUhlSXJ4elZId29FdzJKUl9aNVFGVkdjRWl6eUtfekdyOWRIUGZMQ1ZfN1VDT0lqYUowVWdmNHpJSjFKRFZ3VE9vOTduLXE5UXQwQnlYWXp0Z1k4QmtYVWVPcEFFU1U1SDFCeUdONmtYR0RyRGZtZm5YSTVDZnJsRnQ2VktwdmVEQlZoZU9oWkEtMzZod0tWSWJTR0szcldnTklObGhGZXRUMm5xMUYwSlNhU3AwVXUxSktpdFltVG5oN3VvR3c3aE42Z2xkS01sQXFncDA4LTh6M1JjeUMzVktBZEpoVGpiVFRMcGxiSnI2WDB0Q2lVbWdrZ2Rn?oc=5",
-      "source": "永豐金證券",
-      "published": "2026-12-18T14:31+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台股回彈「股票沒起色」？邱沁宜曝關鍵原因",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%9B%9E%E5%BD%88-%E8%82%A1%E7%A5%A8%E6%B2%92%E8%B5%B7%E8%89%B2-%E9%82%B1%E6%B2%81%E5%AE%9C%E6%9B%9D%E9%97%9C%E9%8D%B5%E5%8E%9F%E5%9B%A0-062443697.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-18T14:24+08:00",
-      "summary": "財經中心／林官翔報導台股近期走勢宛如雲霄飛車，歷經一波重挫後，短短2天強勢反彈逾2000點。面對2026年跌宕起伏的股市行情，財經主播邱沁宜也有感而發，指出歷經科技股大洗牌後，儘管AI長期發展趨勢未變",
-      "tags": []
-    },
-    {
-      "title": "全球IC設計前十大營收大增81%！輝達獨占近65% 聯發科加速搶攻AI商機",
-      "url": "https://tw.news.yahoo.com/%E5%85%A8%E7%90%83ic%E8%A8%AD%E8%A8%88%E5%89%8D%E5%8D%81%E5%A4%A7%E7%87%9F%E6%94%B6%E5%A4%A7%E5%A2%9E81-%E8%BC%9D%E9%81%94%E7%8D%A8%E5%8D%A0%E8%BF%9165-%E8%81%AF%E7%99%BC%E7%A7%91%E5%8A%A0%E9%80%9F%E6%90%B6%E6%94%BBai%E5%95%86%E6%A9%9F-062300080.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-18T14:23+08:00",
-      "summary": "AI需求持續推升全球IC設計產業規模，根據研調機構TrendForce最新統計，2026年第三季全球前十大無晶圓廠IC設計業者合計營收達1,685.7億美元，年增81%，其中輝達（NVIDIA）、博通",
-      "tags": []
-    },
-    {
-      "title": "鴻海也搶食醫療大餅！宣布攜手樂天醫藥 共同開發3D治療AI軟體",
-      "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B7%E4%B9%9F%E6%90%B6%E9%A3%9F%E9%86%AB%E7%99%82%E5%A4%A7%E9%A4%85%EF%BC%81%E5%AE%A3%E5%B8%83%E6%94%9C%E6%89%8B%E6%A8%82%E5%A4%A9%E9%86%AB%E8%97%A5-%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BC3d%E6%B2%BB%E7%99%82ai%E8%BB%9F%E9%AB%94-062112691.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-18T14:21+08:00",
-      "summary": "國際電子代工龍頭鴻海（2317）與樂天醫藥（Rakuten Medical, Inc.）今日宣布雙方將展開合作，共同開發採用人工智慧技術的3D治療規劃軟體，用於支援樂天醫藥的頭頸癌光免疫療法（Phot",
-      "tags": []
-    },
-    {
-      "title": "大行評級｜小摩：維持台積電台股“增持”評級，CoWoS產能擴張至2028年仍強勁",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lLTdHcTg1ZjhMSGVCaFJqUGwzRHdrUjY2dmRwTS1mZlNRUFNTanFNZTRIcDZMeUNueUY4T0lDU1p2VzhEV2l0YzMtZGdSeUo2OFFwYnkyZlNrNVpOZndaejFlSnVpMTdMOHc?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-18T14:10+08:00",
-      "summary": "",
       "tags": []
     }
   ]
