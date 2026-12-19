@@ -1,15 +1,39 @@
 {
-  "updated": "2026-12-19T17:58:21+08:00",
+  "updated": "2026-12-19T20:10:51+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "4b91673a4465e78b0b7ee0ee20315894c2d47cdd",
+  "candidates_sig": "ef25da3ace8e2a88646921515c03957dcfc2cd89",
   "items": [
     {
-      "title": "PCB大廠股價跌到變注意股？ 董座沈慶芳：看好AI與光通訊前景",
-      "url": "https://tw.stock.yahoo.com/news/pcb%E5%A4%A7%E5%BB%A0%E8%82%A1%E5%83%B9%E8%B7%8C%E5%88%B0%E8%AE%8A%E6%B3%A8%E6%84%8F%E8%82%A1-%E8%91%A3%E5%BA%A7%E6%B2%88%E6%85%B6%E8%8A%B3-%E7%9C%8B%E5%A5%BDai%E8%88%87%E5%85%89%E9%80%9A%E8%A8%8A%E5%89%8D%E6%99%AF-084016076.html",
+      "title": "本週最夯機器人 馬斯克領軍台廠34檔進補",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aYUdSZ2RoeHZKWHhTdXVUR0Z1SFNTQjNpSXB3by1VMVFibFN0OHhvVTU4UFZ2LWxLZlAyUGc0TnV1SWJPWUdUdEQwRQ?oc=5",
+      "source": "三立新聞",
+      "published": "2026-12-19T19:48+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "AI缺電燒出商機 張忠謀一句話點破隱憂！「這1檔」最吃香",
+      "url": "https://tw.stock.yahoo.com/news/ai%E7%BC%BA%E9%9B%BB%E7%87%92%E5%87%BA%E5%95%86%E6%A9%9F-%E5%BC%B5%E5%BF%A0%E8%AC%80-%E5%8F%A5%E8%A9%B1%E9%BB%9E%E7%A0%B4%E9%9A%B1%E6%86%82-%E9%80%991%E6%AA%94-%E6%9C%80%E5%90%83%E9%A6%99-095917636.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-19T16:40+08:00",
-      "summary": "財經中心／綜合報導PCB龍頭臻鼎-KY（4958）董事長沈慶芳於日前受訪，表示AI與光通訊應用成長方向不變，隨著產業結構調整，PCB地位日益重要，尤其是載板，看好「載板還會缺貨很久」，外界談可能缺到2",
+      "published": "2026-12-19T17:59+08:00",
+      "summary": "論壇中心／綜合報導台積電拍板德州建新廠，不少人擔心護國神山外移，但台積電創辦人張忠謀直言，台灣電力不足，部分產能移往美、日、德，某種程度上並非壞事。AI與晶片全球搶缺，電力成了最大瓶頸。台積電今年六月",
+      "tags": []
+    },
+    {
+      "title": "吃電怪獸變太空巨獸？馬斯克砸重金拚算力 台廠握「1關鍵」",
+      "url": "https://tw.stock.yahoo.com/news/%E5%90%83%E9%9B%BB%E6%80%AA%E7%8D%B8%E8%AE%8A%E5%A4%AA%E7%A9%BA%E5%B7%A8%E7%8D%B8-%E9%A6%AC%E6%96%AF%E5%85%8B%E7%A0%B8%E9%87%8D%E9%87%91%E6%8B%9A%E7%AE%97%E5%8A%9B-%E5%8F%B0%E5%BB%A0%E6%8F%A1-1%E9%97%9C%E9%8D%B5-095208006.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-19T17:52+08:00",
+      "summary": "論壇中心／綜合報導輝達攜手SpaceX把AI送上太空！SpaceX年度計畫曝光，2027年起每年發射4500顆衛星，每顆都裝72顆輝達高階晶片。光是買晶片一年就要花近200億美元，比台灣一整年國防預算",
+      "tags": []
+    },
+    {
+      "title": "半年才報案? 鴻佰員工涉走私輝達晶片 專家:內控問題嚴重",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8D%8A%E5%B9%B4%E6%89%8D%E5%A0%B1%E6%A1%88-%E9%B4%BB%E4%BD%B0%E5%93%A1%E5%B7%A5%E6%B6%89%E8%B5%B0%E7%A7%81%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87-%E5%B0%88%E5%AE%B6-%E5%85%A7%E6%8E%A7%E5%95%8F%E9%A1%8C%E5%9A%B4%E9%87%8D-094710485.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-19T17:47+08:00",
+      "summary": "財經中心／陳妍霖 李澤民 新北報導鴻海子公司\"鴻佰科技\"爆內鬼，有員工涉嫌走私、將輝達AI晶片轉賣到中國，數量將近百片、價值超過6000萬，11人被收押，\"反紫光奇遊團\"成員許美華說，偷賣半年才發現，",
       "tags": []
     },
     {
@@ -18,30 +42,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-19T16:39+08:00",
       "summary": "[FTNN新聞網]實習記者周宗怡／綜合報導隨著AI技術與量化交易持續發展，有網友指出程式交易對市場走勢及散戶操作的影響，認為高速交易讓一般投資人的進場難度...",
-      "tags": []
-    },
-    {
-      "title": "搶新商機！「兩半導體廠」南北大擴張",
-      "url": "https://tw.stock.yahoo.com/news/%E6%90%B6%E6%96%B0%E5%95%86%E6%A9%9F-%E5%85%A9%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%BB%A0-%E5%8D%97%E5%8C%97%E5%A4%A7%E6%93%B4%E5%BC%B5-083639476.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-19T16:36+08:00",
-      "summary": "財經中心／綜合報導AI商機延燒不斷，半導體供應鏈南北同步擴張！隨台積電2奈米製程加速放量，關鍵材料在地化需求升溫，聯發科（2454）斥資90億元打造的竹北高鐵辦公大樓亦迎來上樑典禮，預計明年落成，為搶",
-      "tags": []
-    },
-    {
-      "title": "台廠搭AI熱潮籌資暴增近六倍！華爾街投銀搶破頭明年恐沒這麼好借錢| 全球財經| 全球",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90ZExtT20wbzNKUEo3djlfU0ZTYU5DbVF4QS1PTno4VjMwbVc4ZmdUOEZjbW54ejAyQ0J5ZncwVzRZbGdoX21obGN1bWtGcFZM?oc=5",
-      "source": "UDN",
-      "published": "2026-12-19T16:33+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "美增出口管制清單 專家：恐加劇零組件與伺服器代工廠出貨遞延",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%A2%9E%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B8%85%E5%96%AE-%E5%B0%88%E5%AE%B6-%E6%81%90%E5%8A%A0%E5%8A%87%E9%9B%B6%E7%B5%84%E4%BB%B6%E8%88%87%E4%BC%BA%E6%9C%8D%E5%99%A8%E4%BB%A3%E5%B7%A5%E5%BB%A0%E5%87%BA%E8%B2%A8%E9%81%9E%E5%BB%B6-080154073.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-19T16:01+08:00",
-      "summary": "（中央社記者鍾榮峰台北2026年12月19日電）美國今天新增實體出口管制清單，台灣10家企業入列。台灣經濟研究院產經資料庫總監劉佩真分析，美國對台灣半導體及人工智慧AI供應鏈合規審查全面升級，美方重點",
       "tags": []
     },
     {
