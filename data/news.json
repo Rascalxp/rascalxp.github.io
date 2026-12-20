@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-20T20:10:49+08:00",
+  "updated": "2026-12-21T01:13:41+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "3f6cafca8e1a8877ea8e60de7b1d52c1f93f5092",
+  "candidates_sig": "594e94276e172be75716ac77aa5c21f20e8fad18",
   "items": [
     {
-      "title": "輝達、台積電竟落榜！外媒點名「3檔黑馬股」 未來20年仍具爆發力",
-      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%AB%9F%E8%90%BD%E6%A6%9C-%E5%A4%96%E5%AA%92%E9%BB%9E%E5%90%8D-3%E6%AA%94%E9%BB%91%E9%A6%AC%E8%82%A1-%E6%9C%AA%E4%BE%8620%E5%B9%B4%E4%BB%8D%E5%85%B7%E7%88%86%E7%99%BC%E5%8A%9B-120500102.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-20T20:05+08:00",
-      "summary": "美國投資媒體專欄作家齊默曼點名3檔有望一路發展至2046年的長期潛力個股，但AI龍頭輝達與台積電皆未入列。入選企業包含積極拓展雲端、AI與無人機物流的電商巨頭亞馬遜、深耕拉丁美洲並成為數位銀行龍頭的M",
+      "title": "〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底",
+      "url": "https://news.cnyes.com/news/id/6699868",
+      "source": "鉅亨網",
+      "published": "2026-12-21T00:54+08:00",
+      "summary": "台股上周一度跌破35000點後反彈1622點，收復38000點關卡。 外資上周轉買271億元，但期貨淨空單增至104631口，避險情緒濃厚。 法人指耶誕、跨年假期將至，市場料震盪；AI監管不確定性續壓抑估值。",
       "tags": []
     },
     {
-      "title": "美政府將台企長(穎)列黑名單 美媒：AIT數月前曾示警",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%94%BF%E5%BA%9C%E5%B0%87%E5%8F%B0%E4%BC%81%E9%95%B7-%E7%A9%8E-%E5%88%97%E9%BB%91%E5%90%8D%E5%96%AE-%E7%BE%8E%E5%AA%92-ait%E6%95%B8%E6%9C%88%E5%89%8D%E6%9B%BE%E7%A4%BA%E8%AD%A6-113815222.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-20T19:38+08:00",
-      "summary": "（中央社華盛頓2026年12月19日綜合外電報導）美國商務部18日將台灣長(穎)國際貿易公司列入貿易黑名單。美媒CBS報導，AIT官員曾於6個月前透過外交電文示警，長(穎)是一個涉嫌走私輝達晶片網路的",
-      "tags": []
-    },
-    {
-      "title": "華碩澄清AI伺服器出貨正常，設定三位數成長營運目標並成立實體AI事業群-財經焦點情報站",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVdNdEx1WGhJRnFTMnZrbXNfblZ3bF9DaUw0cGxNWTdpY1lQSW9yWkE3VjdWRjRLZHFqZWx1YjNmdTRjTkhBOGRKRmtRNVdzcnZzY2lvbjBwdGhfcUJUS3lsY0h5SXB4OTh3T0VYTjdTbG5FYjc5Y1BTUHFwWURhOUdB?oc=5",
-      "source": "CMoney投資網誌",
-      "published": "2026-12-20T19:20+08:00",
+      "title": "就市論勢／AI 概念股 擇優布局",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MZ2NUMnNCeDY5UzlhMWZRQkxQalBQQ2pVUEFTOU0xUDh2TTMxNTV1MktYUzlaRFBibEQ2aldQWlhzNlgzSmNEcGdXd0Y3aDV4TVdsbHNaZmRfd9IBX0FVX3lxTE1rMF8tNG5ERHdOTlVDeEI2dk52OV92U0YxMkx5R1hJU3JRUE5mc3g3U0VBT1YzUEtndWg4QUR2NEM3MVlpOUdlR3N3bWFrV3UteWFnZFp2WTctNEFJQ1lB?oc=5",
+      "source": "經濟日報",
+      "published": "2026-12-21T00:49+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "杜金龍揭20%潛在空間！點名台股「反彈明燈」 看好明年衝萬元",
-      "url": "https://tw.news.yahoo.com/%E6%9D%9C%E9%87%91%E9%BE%8D%E6%8F%AD20-%E6%BD%9B%E5%9C%A8%E7%A9%BA%E9%96%93-%E9%BB%9E%E5%90%8D%E5%8F%B0%E8%82%A1-%E5%8F%8D%E5%BD%88%E6%98%8E%E7%87%88-%E7%9C%8B%E5%A5%BD%E6%98%8E%E5%B9%B4%E8%A1%9D%E8%90%AC%E5%85%83-111400020.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-20T19:14+08:00",
-      "summary": "台股震盪加劇，資金湧入ASIC族群。資深分析師杜金龍點名創意（3443）為台股反彈明燈，看好其年底作帳行情，預期明年股價挑戰萬元大關，若創新高更可望帶領台股重返5萬點。創意近期完成海外可轉債訂價，轉換",
+      "title": "AI生態改變 央行示警台廠3大考驗",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yOXhkS1RoSjhNM2ZzRXFmOHltRlJwbS1nV3pxZ28zeHVEQlF2Uk9td1ZLdG42VWx1RFNtSkN2RkJEQU40Z3ZnUExRd1dJM2dt0gFWQVVfeXFMUFoyVTVDc09BaTVkMEQ1bE1BeDFYM1dsVkJOLVUwSTI0Y2MybTBZT3VVOVFSbldWeGxFWFQ0eDQtRDUwRVJUaGp6a0dyeFdKOFlLNTN4eXc?oc=5",
+      "source": "UDN",
+      "published": "2026-12-21T00:00+08:00",
+      "summary": "",
       "tags": []
     },
     {
-      "title": "輝達殺逾4成別慌？倫敦機構喊AI過度悲觀：重押美股、點名台積電與2巨頭",
-      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%AE%BA%E9%80%BE4%E6%88%90%E5%88%A5%E6%85%8C-%E5%80%AB%E6%95%A6%E6%A9%9F%E6%A7%8B%E5%96%8Aai%E9%81%8E%E5%BA%A6%E6%82%B2%E8%A7%80-%E9%87%8D%E6%8A%BC%E7%BE%8E%E8%82%A1-%E9%BB%9E%E5%90%8D%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%88%872%E5%B7%A8%E9%A0%AD-110700064.html",
+      "title": "台股明開盤能擺脫賣壓？ 外資籌碼站這16檔",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%98%8E%E9%96%8B%E7%9B%A4%E8%83%BD%E6%93%BA%E8%84%AB%E8%B3%A3%E5%A3%93-%E5%A4%96%E8%B3%87%E7%B1%8C%E7%A2%BC%E7%AB%99%E9%80%9916%E6%AA%94-150500692.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-20T19:07+08:00",
-      "summary": "AI概念股近期面臨賣壓，輝達自高點回落引發科技股修正，但倫敦研究機構TS Lombard指出市場悲觀情緒已過度，逆勢調升美股至加碼，並點名看好擁有強勁現金流的Alphabet、Meta及台灣台積電。報",
+      "published": "2026-12-20T23:05+08:00",
+      "summary": "台股近期震盪且成交量偏低，但外資資金仍聚焦電子與半導體供應鏈。統計顯示本週16檔個股獲外資買超達640.4億元，其中聯發科以76.34億元居冠，瑞昱居次，ABF載板三雄與AI伺服器供應鏈也同步吸金。在",
       "tags": []
     },
     {
-      "title": "華碩尾牙4》華碩將推「人形機器人」！何時亮相？施崇棠賣關子",
-      "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9%E5%B0%BE%E7%89%994%E3%80%8B%E8%8F%AF%E7%A2%A9%E5%B0%87%E6%8E%A8%E3%80%8C%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E3%80%8D%EF%BC%81%E4%BD%95%E6%99%82%E4%BA%AE%E7%9B%B8%EF%BC%9F%E6%96%BD%E5%B4%87%E6%A3%A0%E8%B3%A3%E9%97%9C%E5%AD%90-104145357.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-20T18:41+08:00",
-      "summary": "AI產業競爭從雲端算力延伸至實體AI（Physical AI），人形機器人成為科技大廠競逐的下一戰場。電腦品牌大廠華碩（2357）董事長施崇棠今（20）日受訪時透露，華碩已正式成立Physical A",
+      "title": "外資終結連賣轉買+投信連3買 穩懋季底有望啟動作帳行情",
+      "url": "https://news.cnyes.com/news/id/6699835",
+      "source": "鉅亨網",
+      "published": "2026-12-20T22:59+08:00",
+      "summary": "穩懋上周投信連3買、外資轉買，周成交量20.55萬張創3個多月新高 法人看AI、低軌衛星需求擴大，穩懋明年營運續成長，12月投信已買超24,029張 穩懋第4季營收估增1%至3%、毛利率37%至39%，前三季EPS 8.12元已勝去年全年",
       "tags": []
     },
     {
-      "title": "華碩尾牙3》庫存創高...施崇棠坦言「戰戰兢兢」 祭兩大策略迎戰2027年",
-      "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9%E5%B0%BE%E7%89%993%E3%80%8B%E5%BA%AB%E5%AD%98%E5%89%B5%E9%AB%98%E6%96%BD%E5%B4%87%E6%A3%A0%E5%9D%A6%E8%A8%80%E3%80%8C%E6%88%B0%E6%88%B0%E5%85%A2%E5%85%A2%E3%80%8D-%E7%A5%AD%E5%85%A9%E5%A4%A7%E7%AD%96%E7%95%A5%E8%BF%8E%E6%88%B02027%E5%B9%B4-102947768.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-20T18:29+08:00",
-      "summary": "AI算力需求強勁，牽動全球關鍵零組件供需結構，缺貨漲價及庫存風險成為PC產業邁入2027年的一大挑戰。電腦品牌大廠華碩（2357）董事長施崇棠今（20）日坦言，受到高階AI伺服器營收快速成長，以及因應",
+      "title": "台光電11月營收265億年增226%！AI伺服器撐出「連3月創高」",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2bEZod2M0LXZuWFFJZFhZZ0JiR0l4MTFtcENOZENMZVY5eGU3ZkRwNDFYSHU1VFZ3OFJVc295SXlYLTdxSWY1OEk3d0JIR2pjWFIzOWhLaG95cXVvd3NPUGZwTDhpNzJKRThBS2hIZGg3ZGlzRVJJ?oc=5",
+      "source": "TEEPR 亮新聞",
+      "published": "2026-12-20T22:36+08:00",
+      "summary": "",
       "tags": []
     },
     {
-      "title": "華碩尾牙2》主動暫停東南亞部分AI伺服器出貨！施崇棠：對未來營運成長具高度信心",
-      "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9%E5%B0%BE%E7%89%992%E3%80%8B%E4%B8%BB%E5%8B%95%E6%9A%AB%E5%81%9C%E6%9D%B1%E5%8D%97%E4%BA%9E%E9%83%A8%E5%88%86ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%87%BA%E8%B2%A8%EF%BC%81%E6%96%BD%E5%B4%87%E6%A3%A0%EF%BC%9A%E5%B0%8D%E6%9C%AA%E4%BE%86%E7%87%9F%E9%81%8B%E6%88%90%E9%95%B7%E5%85%B7%E9%AB%98%E5%BA%A6%E4%BF%A1%E5%BF%83-101127266.html",
+      "title": "AI疑慮股市回檔 2027台股估「先蹲後跳」",
+      "url": "https://tw.news.yahoo.com/ai%E7%96%91%E6%85%AE%E8%82%A1%E5%B8%82%E5%9B%9E%E6%AA%94-2027%E5%8F%B0%E8%82%A1%E4%BC%B0-%E5%85%88%E8%B9%B2%E5%BE%8C%E8%B7%B3-143020346.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-20T18:11+08:00",
-      "summary": "美國持續加強先進AI晶片及伺服器出口管制，市場憂心台灣AI供應鏈出貨及明年營運成長動能受到衝擊。電腦品牌大廠華碩（2357）今（20）日在台北南港展覽館舉行歲末聯歡晚會，董事長施崇棠透露，華碩已主動暫",
+      "published": "2026-12-20T22:30+08:00",
+      "summary": "台灣業者今年搭上AI投資熱潮，讓海外籌資金額創下歷史新高，但近來市場對AI投資有疑慮，帶動股市大幅回檔，讓不少投資銀行紛紛預告，明年的企業籌資恐怕不如今年順遂。展望2027年的台股，分析師普遍認為最有",
       "tags": []
     },
     {
-      "title": "華碩看好實體AI、人形機器人，多項產品研發中",
-      "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9%E7%9C%8B%E5%A5%BD%E5%AF%A6%E9%AB%94ai-%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA-%E5%A4%9A%E9%A0%85%E7%94%A2%E5%93%81%E7%A0%94%E7%99%BC%E4%B8%AD-100900733.html",
+      "title": "盧特尼克喊「台灣出事美國就麻煩大了」！郭正亮揭背後盤算：目標就是台積電",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E5%96%8A-%E5%8F%B0%E7%81%A3%E5%87%BA%E4%BA%8B%E7%BE%8E%E5%9C%8B%E5%B0%B1%E9%BA%BB%E7%85%A9%E5%A4%A7%E4%BA%86-%E9%83%AD%E6%AD%A3%E4%BA%AE%E6%8F%AD%E8%83%8C%E5%BE%8C%E7%9B%A4%E7%AE%97-%E7%9B%AE%E6%A8%99%E5%B0%B1%E6%98%AF%E5%8F%B0%E7%A9%8D%E9%9B%BB-143000608.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-20T18:09+08:00",
-      "summary": "MoneyDJ新聞 2026-12-20 18:09:45 張以忠 發佈隨著AI產業發展由生成式AI、Agentic AI進一步延伸至實體AI(Physical AI)，華碩(2357)董事長施崇棠(",
+      "published": "2026-12-20T22:30+08:00",
+      "summary": "針對輝達（NVIDIA）晶片輸往中國爭議，美國商務部長盧特尼克（Howard Lutnick）17日赴參議院聽證會，並強調輝達的圖形處理器（GPU）是在美國研發，實際晶片則是由台積電在台灣製造。並說：",
       "tags": []
     },
     {
-      "title": "施崇棠替黃仁勳抱屈，評輝達租賃模式對台廠影響有限",
-      "url": "https://tw.stock.yahoo.com/news/%E6%96%BD%E5%B4%87%E6%A3%A0%E6%9B%BF%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B1%E5%B1%88-%E8%A9%95%E8%BC%9D%E9%81%94%E7%A7%9F%E8%B3%83%E6%A8%A1%E5%BC%8F%E5%B0%8D%E5%8F%B0%E5%BB%A0%E5%BD%B1%E9%9F%BF%E6%9C%89%E9%99%90-100900890.html",
+      "title": "台股能否站上40K？ 明開盤前3風險",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%83%BD%E5%90%A6%E7%AB%99%E4%B8%8A40k-%E6%98%8E%E9%96%8B%E7%9B%A4%E5%89%8D3%E9%A2%A8%E9%9A%AA-140500886.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-20T18:09+08:00",
-      "summary": "MoneyDJ新聞 2026-12-20 18:09:11 張以忠 發佈近期輝達(NVIDIA)面臨出口管制及市場諸多雜音，華碩(2357)董事長施崇棠(附圖)於尾牙前接受媒體聯訪時，特別為輝達及執行",
+      "published": "2026-12-20T22:05+08:00",
+      "summary": "美股受AI投資疑慮減輕影響連續三天強彈，道瓊與標普指數皆墨。台股週五則開高震盪。法人指出短線跌深反彈格局雖有望延續，但上檔下降趨勢線壓力沉重，成交量須逐步放大才有機會突破弱勢整理。盤面結構以電子權值股",
+      "tags": []
+    },
+    {
+      "title": "台積電還好嗎？小摩2年首砍CoWoS需求預測 輝達2028年降幅最大",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%82%84%E5%A5%BD%E5%97%8E-%E5%B0%8F%E6%91%A92%E5%B9%B4%E9%A6%96%E7%A0%8Dcowos%E9%9C%80%E6%B1%82%E9%A0%90%E6%B8%AC-%E8%BC%9D%E9%81%942028%E5%B9%B4%E9%99%8D%E5%B9%85%E6%9C%80%E5%A4%A7-135100890.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-20T21:51+08:00",
+      "summary": "外資摩根大通近兩年首度下修CoWoS先進封裝需求預測，考量輝達Rubin晶片放量不如預期等因素，2026至2028年需求預估分別調降4%、5%與6%。分析指出，2028年產值增速明顯放緩，供需缺口將逐",
       "tags": []
     }
   ]
