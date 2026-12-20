@@ -1,23 +1,55 @@
 {
-  "updated": "2026-12-20T07:10:52+08:00",
+  "updated": "2026-12-20T09:49:34+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "012f194dbede62d671c8a74b609d76cc6ffee771",
+  "candidates_sig": "9f9880d811a95f35955fb3f2a309e4d8f1ff5c56",
   "items": [
+    {
+      "title": "買ETF不代表分散風險？AI概念股逼近標普500半壁江山 2027年後債市佔比恐達10%",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBveVdxalRkZEgyZWRxTzVRbFhRckFqMlZXTGlGV0pCMEt6Y3kzeGpwMk1sdzM0M21veERCWEtCRWJQTC1qV3E3MV9YckdsR0VERlE?oc=5",
+      "source": "UDN",
+      "published": "2026-12-20T09:28+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "CES明年1月登場！AI伺服器、低軌衛星、機器人3大商機曝光 49檔概念股、5檔ETF一次看",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2d2JmSzdHVElEX1N0NFd2TXdjN2ZlbnBiNjB1Vk1veXZlM0Q5UzdiYnBxR3FmNDJTNWNRM0hqSGZwU0xfYmp4MkRMSQ?oc=5",
+      "source": "FTNN 新聞網",
+      "published": "2026-12-20T09:20+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "台廠AI募資逼近去年6倍！彭博點名鴻海等4廠 外資揭明年展望",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQUzd5ZkwySGNpNjh1bjZXUXRERzdBeXlYZGFUYjhUVUdVQmZpSzFVd3RxTkMxU1ZtUEFnOXFQT3p4T19FMlJfODFqcFNzcGpqWDhFWHRaVWZwRXlTSG1TTXNhOHZBU0dDN21zRzdMNTBpZ2JMOE0zeV94cks4azd2ci10eVJYU3dqd0FMREU4eldWWThueWpmQzRsS0ZVUmhpcWRtWFJrMGxidUZYQjlaRjQxM2JRUGNwd3JWY1JwQzlVd1hSMUJJWUN3b0J2WE1WdXZ1ZFh5ZmxfWGYxN01KZDQyd1BQeGFGcTljVlRsUTV1QXU2R18xSVFpLUUzUUx3Vk93MFVLMzBJOFRFeWxvWEYzanJmXzlVTTFLeThtRG15TVZGYTB6ZUFxQU9FdGdGNTNQcmtHMjFiX0dsY1dxMU5tcUFEM1VoR05EeFZHeWhOMkVzdmwzWHNzZjdkSmoxbDZLMUpHcjNJV1BNZjFmQkhDTlFxLVpRV1ZJ?oc=5",
+      "source": "Yahoo新聞",
+      "published": "2026-12-20T09:14+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "台股轉向基本面檢驗切忌追高 法人：鎖定一線科技股 農曆年前防震盪",
+      "url": "https://news.cnyes.com/news/id/6698803",
+      "source": "鉅亨網",
+      "published": "2026-12-20T09:10+08:00",
+      "summary": "台股近期受美科技股強彈與外部變數牽動，上演千點震盪格局。面對科技股評價調整及2027年產業展望的不確定性，投信法人對短線行情維持中性、審慎看法，預期農曆年前將呈現反彈與震盪交錯。建議投資人切忌盲目追高，應回歸獲利品質與基本面，布局以一線科技",
+      "tags": []
+    },
+    {
+      "title": "台股進入「嚴重超跌區」投信：現在逢低布局良機",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B2%E5%85%A5-%E5%9A%B4%E9%87%8D%E8%B6%85%E8%B7%8C%E5%8D%80-%E6%8A%95%E4%BF%A1-%E7%8F%BE%E5%9C%A8%E9%80%A2%E4%BD%8E%E5%B8%83%E5%B1%80%E8%89%AF%E6%A9%9F-232556797.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-20T07:25+08:00",
+      "summary": "投信機構表示，由於本波大盤修正已達30%，近年幾次歷史重大事件的回檔幅度也約當30%；展望台股後市，AI股在歷經本波大跌後，股價進入嚴重超跌區，短線修正應達滿足：後市可望隨著出貨旺季及作夢行情展開，迎",
+      "tags": []
+    },
     {
       "title": "年底封關行情拚了！鎖定6檔機器人資安強棒 賺2026最後一波",
       "url": "https://tw.stock.yahoo.com/news/%E5%B9%B4%E5%BA%95%E5%B0%81%E9%97%9C%E8%A1%8C%E6%83%85%E6%8B%9A%E4%BA%86-%E9%8E%96%E5%AE%9A6%E6%AA%94%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%B3%87%E5%AE%89%E5%BC%B7%E6%A3%92-%E8%B3%BA2026%E6%9C%80%E5%BE%8C-%E6%B3%A2-210530094.html",
       "source": "Yahoo 股市",
       "published": "2026-12-20T05:05+08:00",
       "summary": "本周台股歷經前波恐慌急殺與反覆測底後，多頭買盤於周四（17日）強勢回流，收復五日與十日均線。受輝達與美股費半強彈激勵，周五（18日）早盤加權指數一度狂飆1,142點、衝上39,409點高點，但隨即遭遇",
-      "tags": []
-    },
-    {
-      "title": "新ETF開募！中信台灣聚焦主押AI供應鏈 ROE選股邏輯一次看 00907永豐優息存股12月23日除息 美國12月23日五大數據登場 升息後PCE走向決定美股方向 中油宣布汽柴油維持原價｜投資早知道",
-      "url": "https://tw.stock.yahoo.com/news/%E6%96%B0etf%E9%96%8B%E5%8B%9F%EF%BC%81%E4%B8%AD%E4%BF%A1%E5%8F%B0%E7%81%A3%E8%81%9A%E7%84%A6%E4%B8%BB%E6%8A%BCai%E4%BE%9B%E6%87%89%E9%8F%88-roe%E9%81%B8%E8%82%A1%E9%82%8F%E8%BC%AF%E4%B8%80%E6%AC%A1%E7%9C%8B-00907%E6%B0%B8%E8%B1%90%E5%84%AA%E6%81%AF%E5%AD%98%E8%82%A112%E6%9C%8823%E6%97%A5%E9%99%A4%E6%81%AF-%E7%BE%8E%E5%9C%8B12%E6%9C%8823%E6%97%A5%E4%BA%94%E5%A4%A7%E6%95%B8%E6%93%9A%E7%99%BB%E5%A0%B4-%E5%8D%87%E6%81%AF%E5%BE%8Cpce%E8%B5%B0%E5%90%91%E6%B1%BA%E5%AE%9A%E7%BE%8E%E8%82%A1%E6%96%B9%E5%90%91-%E4%B8%AD%E6%B2%B9%E5%AE%A3%E5%B8%83%E6%B1%BD%E6%9F%B4%E6%B2%B9%E7%B6%AD%E6%8C%81%E5%8E%9F%E5%83%B9%EF%BD%9C%E6%8A%95%E8%B3%87%E6%97%A9%E7%9F%A5%E9%81%93-163423603.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-20T00:34+08:00",
-      "summary": "本周【投資早知道】聚焦在新ETF開募！中信台灣聚焦主押AI供應鏈，ROE選股邏輯一次看；00907永豐優息存股12月23日除息，存股族最後買進日是12月22日；美國12月23日五大數據登場，升息後PC",
       "tags": []
     },
     {
@@ -29,27 +61,11 @@
       "tags": []
     },
     {
-      "title": "賴清德：AI新十大建設結合智慧醫療 建構臺灣智慧國力",
-      "url": "https://tw.stock.yahoo.com/news/%E8%B3%B4%E6%B8%85%E5%BE%B7-ai%E6%96%B0%E5%8D%81%E5%A4%A7%E5%BB%BA%E8%A8%AD%E7%B5%90%E5%90%88%E6%99%BA%E6%85%A7%E9%86%AB%E7%99%82-%E5%BB%BA%E6%A7%8B%E8%87%BA%E7%81%A3%E6%99%BA%E6%85%A7%E5%9C%8B%E5%8A%9B-144654423.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-19T22:46+08:00",
-      "summary": "總統賴清德19日指出，臺灣智慧醫療已展現國際競爭力，未來應更加深化、精進，讓全國醫療體系共同升級。政府正積極推動「AI新十大建設」，期盼公立醫院持續發揮領航作用，與政府、產業及學研界攜手合作，讓醫療需",
-      "tags": []
-    },
-    {
       "title": "台股狂跌動搖AI投資信心！外媒示警募資潮恐踩煞車 揭2027年三大隱憂",
       "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%8B%82%E8%B7%8C%E5%8B%95%E6%90%96ai%E6%8A%95%E8%B3%87%E4%BF%A1%E5%BF%83-%E5%A4%96%E5%AA%92%E7%A4%BA%E8%AD%A6%E5%8B%9F%E8%B3%87%E6%BD%AE%E6%81%90%E8%B8%A9%E7%85%9E%E8%BB%8A-%E6%8F%AD2027%E5%B9%B4%E4%B8%89%E5%A4%A7%E9%9A%B1%E6%86%82-143000252.html",
       "source": "Yahoo 股市",
       "published": "2026-12-19T22:30+08:00",
       "summary": "[FTNN新聞網]記者周雅琦／綜合報導台灣搭上AI浪潮，今年科技大廠透過可轉換公司債（CB）及海外全球存託憑證（GDR）掀起募資熱潮，募資金額突破276億美元，規...",
-      "tags": []
-    },
-    {
-      "title": "美出口清單僅打台二線商 專家憂後續晶片新規",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%87%BA%E5%8F%A3%E6%B8%85%E5%96%AE%E5%83%85%E6%89%93%E5%8F%B0%E4%BA%8C%E7%B7%9A%E5%95%86-%E5%B0%88%E5%AE%B6%E6%86%82%E5%BE%8C%E7%BA%8C%E6%99%B6%E7%89%87%E6%96%B0%E8%A6%8F-141607050.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-19T22:16+08:00",
-      "summary": "為了管制AI晶片，美國再把12個國家47個實體列入出口管制實體清單，其中台灣就10企業與2個人被點名。對此產業專家咸認為這波都是二線算力商、中小貿易商與物流商，只是端出「小菜」，給國會交代。要小心是後",
       "tags": []
     },
     {
@@ -65,22 +81,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPaGpVSTRwenQ0R0g5VlBQVFJqMFRSYmFUZTZnTUpnSmFVbTBHLW9tSXRaM21lZF9LZDRYMnJNT2JERDFFeUl4VDdWRU9RcjFBRVhfMmhqWHFManFzRzByR3pjTFdacG9Tc0Nyc2VQZTB0aUphQktZVWh0cGhkcGQwWWJNeElVd25jOXdiR1dYdGV1cWg1S1phZU9FVjNFS201dWNHNU9VOE4zZ19vSW9haDM1akt1QXAtcGt2OFJaby1xZVFpZFRPdFZkeXlFSUNzSEhwdjhxd1RrZG5KT1J0Ym9Qc2MyeXc3clVnTk9LTkpkYVg1bHF5SS1IY1NWZm1felc2Y0UtTWExME1EbUV4M3lHUTFTSlZGTzltenBfeUN5TzF6am5BTVQyUzVGMWlHNkFBbkk5bVhwWnUtZG8yY1VxZGd2YUpZV3lCN0c0MEg3ckhDNmtaSE9heXNpM3V3VzVBei1FSEVDblNFMG83Z1lCdVA?oc=5",
       "source": "Yahoo股市",
       "published": "2026-12-19T20:37+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "本週最夯機器人 馬斯克領軍台廠34檔進補",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aYUdSZ2RoeHZKWHhTdXVUR0Z1SFNTQjNpSXB3by1VMVFibFN0OHhvVTU4UFZ2LWxLZlAyUGc0TnV1SWJPWUdUdEQwRQ?oc=5",
-      "source": "三立新聞",
-      "published": "2026-12-19T19:48+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台廠搭AI熱潮籌資暴增近六倍 華爾街投銀搶破頭 明年恐沒這麼好借錢",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kU3dNc1pqNmZ4OVh6TmFqcTljSk9ESHRtd1BwZ1NiNkZyZldjdzVnZnF0VzJySXhDZEZCZFpBZlN2WmkyTWtoRmZ6MHIxQUJ0TXZGWWpSRFMteVI3WWNxMUJEaGdrUHPSAWdBVV95cUxPZFN3TXNaajZmeDlYek5hanE5Y0pPREh0bXdQcGdTYjZGcmZXY3c1Z2ZxdFcyckl4Q2RGQmRaQWZTdlppMk1raEZmejByMUFCdE12RllqUkRTLXlSN1ljcTFCRGhna1Bz?oc=5",
-      "source": "世界新聞網",
-      "published": "2026-12-19T18:46+08:00",
       "summary": "",
       "tags": []
     }
