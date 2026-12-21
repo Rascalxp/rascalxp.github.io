@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-21T12:11:07+08:00",
+  "updated": "2026-12-21T15:01:22+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "d1777dfe65bb7491b28984067f4f386ba01307ff",
+  "candidates_sig": "f044d7ad86f9b2a229ca9f50732da6bd637772fd",
   "items": [
     {
-      "title": "研華營收近翻倍！工業電腦為何成AI新焦點？16檔工業電腦概念股一表看",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFJqZ3o0VEJyVUhmb1NveWpxSjd3V1VFczFteXNpcGxGWG9QV1JsZEJSVl9CR29kYnhLQmpqckhZdFBYZWpycGJkbGlob3NZR29tQllnSmhWVm1qdzNmelhENzk0Q2NGLS1GZ21lZzFEejA1RzNJMFpNeUVkdEZXcDItWUtaZw?oc=5",
-      "source": "數位時代",
-      "published": "2026-12-21T12:00+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "接單再告捷，久昌打入知名機器人品牌大廠，明年霍爾IC出貨衝刺5百萬顆",
-      "url": "https://tw.stock.yahoo.com/news/%E6%8E%A5%E5%96%AE%E5%86%8D%E5%91%8A%E6%8D%B7-%E4%B9%85%E6%98%8C%E6%89%93%E5%85%A5%E7%9F%A5%E5%90%8D%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%93%81%E7%89%8C%E5%A4%A7%E5%BB%A0-%E6%98%8E%E5%B9%B4%E9%9C%8D%E7%88%BEic%E5%87%BA%E8%B2%A8%E8%A1%9D%E5%88%BA5%E7%99%BE%E8%90%AC%E9%A1%86-035148099.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T11:51+08:00",
-      "summary": "【財訊快報／記者張家瑋報導】繼先前打入中國「優必選」仿生機器人後，霍爾磁性IC廠久昌(6720)機器人布局再傳捷報，成功切入中國大陸知名仿生機器人品牌新機種供應鏈，目前正進行驗證中，預計2027上半年",
-      "tags": []
-    },
-    {
-      "title": "台積電衝5000元有機會？不敗教主曝2變數",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%A1%9D5000%E5%85%83%E6%9C%89%E6%A9%9F%E6%9C%83-%E4%B8%8D%E6%95%97%E6%95%99%E4%B8%BB%E6%9B%9D2%E8%AE%8A%E6%95%B8-034617074.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T11:46+08:00",
-      "summary": "財經中心／李汶臻報導AI資本支出疑慮升溫，全球科技股掀拋售潮，台積電（2330）也難逃市場賣壓，但高盛卻逆勢看多。高盛證券發布最新報告，看好台積電未來1年股價上看3500元，最樂觀的情境下更有機會飆上",
-      "tags": []
-    },
-    {
-      "title": "華電網在手大型標案能見度高，PQC資安、AI算力基建助攻明年營運看旺",
-      "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E9%9B%BB%E7%B6%B2%E5%9C%A8%E6%89%8B%E5%A4%A7%E5%9E%8B%E6%A8%99%E6%A1%88%E8%83%BD%E8%A6%8B%E5%BA%A6%E9%AB%98-pqc%E8%B3%87%E5%AE%89-ai%E7%AE%97%E5%8A%9B%E5%9F%BA%E5%BB%BA%E5%8A%A9%E6%94%BB%E6%98%8E%E5%B9%B4%E7%87%9F%E9%81%8B%E7%9C%8B%E6%97%BA-034504703.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T11:45+08:00",
-      "summary": "【財訊快報／記者何美如報導】華電網(6163)今年前11月合併營收達69.43億元，年增47.95%，創歷史新高。營運長暨發言人王榮德表示，除了大型交通、公部門標案在手訂單能見度高，持續挹注2027年",
-      "tags": []
-    },
-    {
-      "title": "野村投信最新台股看法--【台股操盤人筆記】 輝達「只租不賣」，議價能力成獲利分化關鍵",
-      "url": "https://news.cnyes.com/news/id/6696434",
+      "title": "台股機器人吸金！晶片含量逼近L3自駕車 PwC估半導體上看2.69兆美元",
+      "url": "https://news.cnyes.com/news/id/6700349",
       "source": "鉅亨網",
-      "published": "2026-12-21T11:42+08:00",
-      "summary": "輝達自Vera Rubin平台起海外AI伺服器改採「只租不賣」，野村認為對台廠實質衝擊有限。 新制針對亞洲及中東區域型雲端業者，若輝達統一採購整機櫃，供應鏈議價能力與毛利率將成關鍵。 野村看好加權指數2027年EPS年增34%、12個月本益",
+      "published": "2026-12-21T14:53+08:00",
+      "summary": "PwC估2030全球半導體營收上看2.69兆美元，較前次預估大增逾160%，AI晶片需求推升成長 先進封裝成關鍵瓶頸，CoWoS交期12至18個月；HBM供給吃緊，恐排擠一般DRAM 人形機器人半導體含量可望接近L3自駕車，成AI後新藍海，",
       "tags": []
     },
     {
-      "title": "〈焦點股〉00411A、00988A盤中唯二漲逾5% 稱霸主動式ETF",
-      "url": "https://news.cnyes.com/news/id/6700202",
+      "title": "盤後／台股漲1083點成交量卻萎縮 原因是它",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E6%BC%B21083%E9%BB%9E%E6%88%90%E4%BA%A4%E9%87%8F%E5%8D%BB%E8%90%8E%E7%B8%AE-%E5%8E%9F%E5%9B%A0%E6%98%AF%E5%AE%83-064100259.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-21T14:41+08:00",
+      "summary": "美股反彈帶動台股21日跳空大漲1083點，收在39520點，突破月線壓力。盤面受AI信心修復、資安及量子運算題材激勵，低基期網通、低軌衛星、光通訊、機器人與工業電腦等族群表現強勢。國際上美國擴大AI晶",
+      "tags": []
+    },
+    {
+      "title": "輝達「只租不賣」！ 台廠訂單恐洗牌 鴻海緯創受惠、4大廠拉警報",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQMmZuYjl4Y05Sa3BORGxod3NKTlF6azJvbERpSVhJOG9IUEU1bmU1eGdDQVZ3Zk56MDk4NVpzWWxUQnJ0VTRrQkxrcHVqSnpnWWt0dXdleUNBQjhTeUFVckFuNWQyQVVROHRrUVlUcEhNTVJmQ0l4OWlULVNZQ3A4LXp1cU1qb3ozYzJURExaWm43amhUS3RmYjQ0REJSY0dLQnl2RVJiMTZRSXU2ZURZcU5PaU9JWkJib181NDUwOFhjU0NRc2ViWFpLbk1IM0VyY205a25tQVl5UW5UbFBVR2FKZUk3ODR0WTVtRHdyaVBYeWhHbmllMkxrOTloQU5HR2g2TWV0bXNRaUd4NmJVN2tHVWotWE16OTM1bC1hV0JfZGFFTGVOb2YxbzJ6OEJCV1ZVT1YyRkRYZmRhWjA2R0otUWFhcDZVUTNncktnSXhUb2JKYzZGZGJOMmVMWXhKQWgySzlVYWhnV0JyYndsTUhNaXFpak5PSUdjMThrNVJGQQ?oc=5",
+      "source": "Yahoo股市",
+      "published": "2026-12-21T14:33+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "百德:機器人將帶動五軸機需求，台廠有望搶進",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPZmZ5N3JHaVZVbW1veXEzbmVyZFBpcGVSLW1CN05ENVZxN2NMQkNqb0Jjd0tyelU4UU9rTEJYMkVBWGFaRlQ2cjY3OG9qTFJRRWo5dkszcFRFMzZ4YzIyQm1QdnR5QVNzQnlKNTUxTUN3aUkxMlVDcWpQVkpDNXVvMFJqeFRGanoydHl2Z2dJcmN5SjR6Q1U0MHBCeWpLMGxIbmh3bllzd1piZ0RCc1NfQmFjZTJsUzcwRFBBdFQyU216dXVqZ25ieTFpMWo0akYtNkprZVVaeWZyQlJrVDlBUi04Z25OWXVJLXN1YVFSMUk1ck1nUGxiZnVzWlhHRGxVa0h2Q2xSZWZmYThUN1hRTWM5S2RnUGFURTRhYVhaQTFyMkNkY2lmWjRLYTlXMVZGTTlMeUUzLU9rbTRtNjdZT0lB?oc=5",
+      "source": "Yahoo股市",
+      "published": "2026-12-21T14:04+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "台股大漲1083點！資安、機器人點火 聯發科、台達電噴5%",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B21083%E9%BB%9E-%E8%B3%87%E5%AE%89-%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%BB%9E%E7%81%AB-%E8%81%AF%E7%99%BC%E7%A7%91-%E5%8F%B0%E9%81%94%E9%9B%BB%E5%99%B45-060100445.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-21T14:01+08:00",
+      "summary": "台股今（21）日開高走高，尾盤收漲1083點，來到39520點，成功站回39000點，漲幅2.82%，成交量7200億；櫃買指數則來到304.8元，上漲4.64點，漲幅1.55%。",
+      "tags": []
+    },
+    {
+      "title": "〈台股盤後〉電子權值股領軍網通、資安與機器人強勢反攻 大漲1083點重返3萬9",
+      "url": "https://news.cnyes.com/news/id/6700301",
       "source": "鉅亨網",
-      "published": "2026-12-21T11:34+08:00",
-      "summary": "受美股連漲帶動，台股今(21)日盤中強勢大漲千點、站上月線，主動式ETF也是由海外型領漲，主動統一前沿科技(00411A-TW)、主動統一全球創新(00988A-TW)漲幅暫居一、二名，若拉長時間來看，這兩檔ETF也是月漲幅冠亞軍，雙雙打敗",
+      "published": "2026-12-21T14:00+08:00",
+      "summary": "台股今(21)日在台積電等電子權值股走揚帶動下，盤中大漲1183.82點，最高漲至39621.2點，終場在電子權值股全數收紅，加上網通、資安以及機器人族群跟漲，終場大漲1083.31點或2.82%，重返3萬9關卡，並收復月線，成交量7249",
       "tags": []
     },
     {
-      "title": "焦點股》華碩：AI伺服器訂單強勁 站回800元關卡",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNdWt0dmw0dzV2VXJpVWVFNGtkTk9YTklLT2wwRmlfdzVLMzVnb3hoaUFLS01fbmZCbm1HN3NPVzEyZjlrWHpKMDlBOHQ1T0xXbm1PbjZ0WGFIb0FmbmxhbkpSWjJobFdjMTIxeFIyZFFSZVFuQk82NER0WDd5QkRJeXRzZjdSR2J4WXN3Yk13X2ctWUFlZUt4MGV0QmpJaHZNWmtQZ0pxSnRhdUtoZ25MOUhfV2JYRVpVMHBCVzA2Njk0NVBocm0zQ05mSGowOHVxS0lMcm9UYWM3bU5oT25hTlNWeG5HdFYxLVNJdHFhRVc3S2t6eS02TnFVbVdydnRRUWYxdVQ3bUlRNXRnRDdyYWdfX3FOYTlITG4ycVVfNEpkcWtuSlI4Vm9n?oc=5",
-      "source": "Yahoo新聞",
-      "published": "2026-12-21T11:30+08:00",
+      "title": "台股收盤／台積電大漲70元！台股噴1083點 資安這14檔好搶眼",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%A4%A7%E6%BC%B270%E5%85%83-%E5%8F%B0%E8%82%A1%E5%99%B41083%E9%BB%9E-%E8%B3%87%E5%AE%89%E9%80%9914%E6%AA%94%E5%A5%BD%E6%90%B6%E7%9C%BC-055100491.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-21T13:51+08:00",
+      "summary": "人工智慧（AI）領域上週接連傳出利多，抵銷美光財測不如市場期待的衝擊，科技股領軍美股上週五（18日）延續反彈行情，三大指數連續第三個交易日收紅，週線同步收漲，帶動市場投資信心回升。台股今（21）日大漲",
+      "tags": []
+    },
+    {
+      "title": "台股收漲1083.31點 收39520.69點",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B21083-31%E9%BB%9E-%E6%94%B639520-69%E9%BB%9E-053800728.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-21T13:38+08:00",
+      "summary": "台股今日開高走高，加權指數終場收在39520.69點，上漲1083.31點，漲幅2.82%。盤面個股呈現全面走揚，電子與金融權值股表現強勁。 （本篇文章由 AI 協助撰寫，經人工編輯核實審查。資訊來源",
+      "tags": []
+    },
+    {
+      "title": "《DJ在線》AI、能源轉型掀機櫃商機，台廠擴產搶進",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZExjLTU3Z01YS1VPbVRpbUxOcTJrdzBDM1ZyZGZjcGhWUjY1TTV2Z2FOVEwyUEFQSnk0QlNUdXMzRXNpLWEwYWl2eWlQSkVIWTM1cnFySmk0UWJmVkNrYzRxejUzRFZNUDdxd05wQ3BfTG9rdzdySDBXa0QxelhneDBBV3dvbzEyTXZPb2NkVnpKUHpkZ1dGZlZodS1uQlNQcHJMMjdLX3R1RzVrWGhELXlmbmJxejhGYzJCSWVUZFlVSWR2aGJLYW1Lb2NTS2lGdEJFTTZ3WjBjV2wyNzJscnhYMjViLXR2NnpHR0lGdUd1VThaQlpVcWcxVEplZU1hUnpNRFRyMzVmQ3Y3ZkNwb05mOUpNVXU3ZHZ4UmZGd295Z19rb2RkVndJVnlDNzMz?oc=5",
+      "source": "Yahoo股市",
+      "published": "2026-12-21T13:25+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "台積電2200元 台股上漲逾千點 調查：過半民眾看好未來半年股市表現",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB2200%E5%85%83-%E5%8F%B0%E8%82%A1%E4%B8%8A%E6%BC%B2%E9%80%BE%E5%8D%83%E9%BB%9E-%E8%AA%BF%E6%9F%A5-%E9%81%8E%E5%8D%8A%E6%B0%91%E7%9C%BE%E7%9C%8B%E5%A5%BD%E6%9C%AA%E4%BE%86%E5%8D%8A%E5%B9%B4%E8%82%A1%E5%B8%82%E8%A1%A8%E7%8F%BE-032946131.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T11:29+08:00",
-      "summary": "美國科技股止穩、AI指標股回神，台股21日開高走高，台積電早盤一度收復2200元，台股上漲逾千點，指數最高來到3萬9606點，聯發科漲幅逾6％，最高上漲235元、3865元，台達電上漲逾7％，最高來到",
-      "tags": []
-    },
-    {
-      "title": "鴻海首次參展CES 聚焦AI基建、機器人和車用零組件",
-      "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B7%E9%A6%96%E6%AC%A1%E5%8F%83%E5%B1%95ces-%E8%81%9A%E7%84%A6ai%E5%9F%BA%E5%BB%BA-%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%92%8C%E8%BB%8A%E7%94%A8%E9%9B%B6%E7%B5%84%E4%BB%B6-030237054.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T11:02+08:00",
-      "summary": "（中央社記者鍾榮峰台北2026年12月21日電）美國消費性電子展（CES）將於美國時間2027年1月6日起在拉斯維加斯舉行，根據官方網站，鴻海(2317)此次以Hon Hai Technology G",
-      "tags": []
-    },
-    {
-      "title": "機器人點火！研華攻漲停、營收創高 上銀訂單看至明年",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6aFZXWjdUdE9lZ1Q3SjVXT0dTWGpPcFdYOGFjTXpqeFJRUGVTVkZxSlZtZXpkS2YzQnlCSXQ0ZjcwQXMxRUJsLUR1WkFHVDQ?oc=5",
-      "source": "TVBS新聞",
-      "published": "2026-12-21T10:43+08:00",
-      "summary": "",
+      "title": "〈焦點股〉三五族5檔飆漲半根漲停板 受惠切入低軌衛星、光通訊資料中心",
+      "url": "https://news.cnyes.com/news/id/6700283",
+      "source": "鉅亨網",
+      "published": "2026-12-21T13:20+08:00",
+      "summary": "Marvell以1150億美元併購Lumentum，取得磷化銦雷射技術，帶動光電通訊升級 IET-KY、環宇-KY、全新、宏捷科、聯亞等磷化銦磊晶廠盤中漲逾半根停板 法人指矽光仍需磷化銦或GaAs雷射供光源，AI資料中心與低軌衛星推升需求",
       "tags": []
     }
   ]
