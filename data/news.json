@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-21T15:01:22+08:00",
+  "updated": "2026-12-21T15:31:00+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "f044d7ad86f9b2a229ca9f50732da6bd637772fd",
+  "candidates_sig": "1d7b8284e7074802af3798e57f406c8adefa491f",
   "items": [
+    {
+      "title": "鴻海成立52年首度進軍CES，大秀AI、機器人、數位健康與電動車實力",
+      "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B7%E6%88%90%E7%AB%8B52%E5%B9%B4%E9%A6%96%E5%BA%A6%E9%80%B2%E8%BB%8Dces-%E5%A4%A7%E7%A7%80ai-%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%95%B8%E4%BD%8D%E5%81%A5%E5%BA%B7%E8%88%87%E9%9B%BB%E5%8B%95%E8%BB%8A%E5%AF%A6%E5%8A%9B-071750627.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-21T15:17+08:00",
+      "summary": "【財訊快報／記者劉居全報導】鴻海科技集團(2317)宣布將首度參加在美國內華達州拉斯維加斯舉行的CES 2027（消費電子展）。這是鴻海成立52年來，第一次參與突破性科技與全球創新者齊聚的舞台，並一口",
+      "tags": []
+    },
+    {
+      "title": "台股撈月重返3萬9關 外資加碼472億、三大法人聯手買超602.88億元",
+      "url": "https://news.cnyes.com/news/id/6700388",
+      "source": "鉅亨網",
+      "published": "2026-12-21T15:14+08:00",
+      "summary": "台股今(21)日在台積電( 2330-TW ) 等電子權值股走揚帶動下，盤中大漲逾千點，終場在電子權值股全數收紅，加上網通、資安以及機器人族群跟漲，終場收漲1083.31點或2.82%，重返3萬9關卡，並收復月線，成交量7249.96億元；",
+      "tags": []
+    },
+    {
+      "title": "【Follow法人】台股收漲千點！外資買超472億元 連2日回補679億元",
+      "url": "https://tw.stock.yahoo.com/news/%E3%80%90follow%E6%B3%95%E4%BA%BA%E3%80%91%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2%E5%8D%83%E9%BB%9E%EF%BC%81%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85472%E5%84%84%E5%85%83-%E9%80%A32%E6%97%A5%E5%9B%9E%E8%A3%9C679%E5%84%84%E5%85%83-070336980.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-21T15:03+08:00",
+      "summary": "AI利多抵銷美光財測不如預期的衝擊，台股今（21）日終場大漲1,083.31點，連續第四個交易日收紅。三大法人合計買超602.88億元，其中外資買超472.15億元，連續2個交易日回補台股達679.8",
+      "tags": []
+    },
     {
       "title": "台股機器人吸金！晶片含量逼近L3自駕車 PwC估半導體上看2.69兆美元",
       "url": "https://news.cnyes.com/news/id/6700349",
@@ -58,30 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-21T13:51+08:00",
       "summary": "人工智慧（AI）領域上週接連傳出利多，抵銷美光財測不如市場期待的衝擊，科技股領軍美股上週五（18日）延續反彈行情，三大指數連續第三個交易日收紅，週線同步收漲，帶動市場投資信心回升。台股今（21）日大漲",
-      "tags": []
-    },
-    {
-      "title": "台股收漲1083.31點 收39520.69點",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B21083-31%E9%BB%9E-%E6%94%B639520-69%E9%BB%9E-053800728.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T13:38+08:00",
-      "summary": "台股今日開高走高，加權指數終場收在39520.69點，上漲1083.31點，漲幅2.82%。盤面個股呈現全面走揚，電子與金融權值股表現強勁。 （本篇文章由 AI 協助撰寫，經人工編輯核實審查。資訊來源",
-      "tags": []
-    },
-    {
-      "title": "《DJ在線》AI、能源轉型掀機櫃商機，台廠擴產搶進",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZExjLTU3Z01YS1VPbVRpbUxOcTJrdzBDM1ZyZGZjcGhWUjY1TTV2Z2FOVEwyUEFQSnk0QlNUdXMzRXNpLWEwYWl2eWlQSkVIWTM1cnFySmk0UWJmVkNrYzRxejUzRFZNUDdxd05wQ3BfTG9rdzdySDBXa0QxelhneDBBV3dvbzEyTXZPb2NkVnpKUHpkZ1dGZlZodS1uQlNQcHJMMjdLX3R1RzVrWGhELXlmbmJxejhGYzJCSWVUZFlVSWR2aGJLYW1Lb2NTS2lGdEJFTTZ3WjBjV2wyNzJscnhYMjViLXR2NnpHR0lGdUd1VThaQlpVcWcxVEplZU1hUnpNRFRyMzVmQ3Y3ZkNwb05mOUpNVXU3ZHZ4UmZGd295Z19rb2RkVndJVnlDNzMz?oc=5",
-      "source": "Yahoo股市",
-      "published": "2026-12-21T13:25+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "〈焦點股〉三五族5檔飆漲半根漲停板 受惠切入低軌衛星、光通訊資料中心",
-      "url": "https://news.cnyes.com/news/id/6700283",
-      "source": "鉅亨網",
-      "published": "2026-12-21T13:20+08:00",
-      "summary": "Marvell以1150億美元併購Lumentum，取得磷化銦雷射技術，帶動光電通訊升級 IET-KY、環宇-KY、全新、宏捷科、聯亞等磷化銦磊晶廠盤中漲逾半根停板 法人指矽光仍需磷化銦或GaAs雷射供光源，AI資料中心與低軌衛星推升需求",
       "tags": []
     }
   ]
