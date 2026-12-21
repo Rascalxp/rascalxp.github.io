@@ -1,15 +1,63 @@
 {
-  "updated": "2026-12-22T05:00:50+08:00",
+  "updated": "2026-12-22T07:11:11+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "b03d325800e80b8c284e7f7bfe2cf319e5086d2a",
+  "candidates_sig": "8f788ab30f0f938d2f792f63ae9b931c0387587e",
   "items": [
     {
-      "title": "AI概念股炒上港股再漲208點",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMDNZU1pQTFAxZUtZSVIwS1o4bDBON2NKREVXTS1mOFlOdjlQUVhHczQzS21pZWhpVnhUU2xkbUxiRVhLbG9QZUNxOHZWU1Rra2NRbWxpYnpZNERDN3Q1UmtwYS1QZ1ZzajVZSFIxZXBWY3RzMjc0dDFOaDgtY0djMVhfNWY2aGVsN0dFaE9kN2F6Zy1XMjFiV3lBRHVKbzNrekJGdjFCXzg5YjFZamdpWi1iNWxhazFBRW8tSFRxMkhHT1lmZUxWQzhheFdpRGY5aTJyYnF3NXI0VXZC?oc=5",
-      "source": "星島頭條",
-      "published": "2026-12-22T03:00+08:00",
-      "summary": "",
+      "title": "台股上攻但成交量縮 光通訊配防禦21強",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%B8%8A%E6%94%BB%E4%BD%86%E6%88%90%E4%BA%A4%E9%87%8F%E7%B8%AE-%E5%85%89%E9%80%9A%E8%A8%8A%E9%85%8D%E9%98%B2%E7%A6%A621%E5%BC%B7-225000417.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-22T06:50+08:00",
+      "summary": "台股近期震盪整理，法人機構點名科技、金融、營建、航運及傳產等共21檔重點操作標的。科技聚焦AI基建與伺服光通；金融族群看好配息展望；營建新納入長虹並關注高殖利率個股；傳產則布局液冷零組件與高階玻纖布商",
+      "tags": []
+    },
+    {
+      "title": "鴻海處女秀掀話題 AI電動車應用聚焦",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E8%99%95%E5%A5%B3%E7%A7%80%E6%8E%80%E8%A9%B1%E9%A1%8C-ai%E9%9B%BB%E5%8B%95%E8%BB%8A%E6%87%89%E7%94%A8%E8%81%9A%E7%84%A6-224803184.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-22T06:48+08:00",
+      "summary": "2027年美國消費性電子展（CES）將於美國時間2027年1月6日起在拉斯維加斯舉行，台廠出擊大秀肌肉，以鴻海首度參展最受矚目，將透過雙展位形式，展現AI與電動車的垂直整合能力。",
+      "tags": []
+    },
+    {
+      "title": "台股恐慌近尾聲？「31強」回歸多頭",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%81%90%E6%85%8C%E8%BF%91%E5%B0%BE%E8%81%B2-31%E5%BC%B7-%E5%9B%9E%E6%AD%B8%E5%A4%9A%E9%A0%AD-223500246.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-22T06:35+08:00",
+      "summary": "台股受AI與輝達風暴重挫，最大跌幅達3成。本土法人指出，隨著美國政策調整空間浮現、輝達風險未惡化及估值有支撐等三大底部條件浮現，恐慌性殺盤接近尾聲。建議聚焦國安基金指標、遭錯殺的AI績優股及IPC防禦",
+      "tags": []
+    },
+    {
+      "title": "【盤前】晶片管制法案通過費半收黑！台指夜盤跌12點 台股今拚反彈續航",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E9%80%9A%E9%81%8E%E8%B2%BB%E5%8D%8A%E6%94%B6%E9%BB%91-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E8%B7%8C12%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%8B%9A%E5%8F%8D%E5%BD%88%E7%BA%8C%E8%88%AA-222700969.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-22T06:27+08:00",
+      "summary": "市場對人工智慧（AI）投資前景的信心逐漸回溫，Alphabet領漲大型科技股，美股週一（21日）三大指數同步連四紅，為聖誕節短交易週迎來開門紅，標普500指數收復12月以來所有失地，創下2025年4月",
+      "tags": []
+    },
+    {
+      "title": "台股反攻2劇本！機器人、資安、低軌衛星強 10檔指標股",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8F%8D%E6%94%BB2%E5%8A%87%E6%9C%AC-%E6%A9%9F%E5%99%A8%E4%BA%BA-%E8%B3%87%E5%AE%89-%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F%E5%BC%B7-10%E6%AA%94%E6%8C%87%E6%A8%99%E8%82%A1-220530333.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-22T06:05+08:00",
+      "summary": "上週台股先破底再反攻，週三盤中一度下探34847點，而當天立刻就拉回36500點之上。回顧上週的文章我們才跟大家分享【36500點】非常關鍵，因為這邊不只是沉澱籌碼，更是修正後的第一個轉勢處，因此只要",
+      "tags": []
+    },
+    {
+      "title": "這波不是空頭！法銀「3理由」撐盤 科技股評價已經變便宜",
+      "url": "https://tw.news.yahoo.com/%E9%80%99%E6%B3%A2%E4%B8%8D%E6%98%AF%E7%A9%BA%E9%A0%AD-%E6%B3%95%E9%8A%80-3%E7%90%86%E7%94%B1-%E6%92%90%E7%9B%A4-%E7%A7%91%E6%8A%80%E8%82%A1%E8%A9%95%E5%83%B9%E5%B7%B2%E7%B6%93%E8%AE%8A%E4%BE%BF%E5%AE%9C-215000223.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-22T05:50+08:00",
+      "summary": "法國巴黎銀行財富管理最新報告指出，全球股市近期修正非空頭，維持全球股票加碼建議，持續看好台灣、南韓、中國及美國股市，並對AI科技股評價具信心。不過，報告示警聯準會過度升息為最大風險，預估升息循環可能於",
+      "tags": []
+    },
+    {
+      "title": "黃仁勳給台灣一堂非常珍貴的課！企業站錯邊代價有多大？謝金河：賺中國錢是「刀口舔血」",
+      "url": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%B5%A6%E5%8F%B0%E7%81%A3-%E5%A0%82%E9%9D%9E%E5%B8%B8%E7%8F%8D%E8%B2%B4%E7%9A%84%E8%AA%B2-%E4%BC%81%E6%A5%AD%E7%AB%99%E9%8C%AF%E9%82%8A%E4%BB%A3%E5%83%B9%E6%9C%89%E5%A4%9A%E5%A4%A7-%E8%AC%9D%E9%87%91%E6%B2%B3-%E8%B3%BA%E4%B8%AD%E5%9C%8B%E9%8C%A2%E6%98%AF-210001719.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-22T05:00+08:00",
+      "summary": "輝達執行長黃仁勳因涉晶片違規轉運中國疑雲，在美國國會聽證會被連番質疑，輝達股價從高點243.37美元腰斬至123.88美元，3個月市值蒸發3兆美元。 財信傳媒集團董事長謝金河在周日(12/20)播出的",
       "tags": []
     },
     {
@@ -18,22 +66,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-22T01:04+08:00",
       "summary": "【記者柯安聰台北報導】台新投信總經理葉柱均指出，近期AI利空頻傳引發股價重挫，包括：輝達海外市場出售轉租賃、新興雲端業者Nscale傳出融資未到位暫停部分資料中心工程、美國部分政界反對AI基建與德州電",
-      "tags": []
-    },
-    {
-      "title": "AI支出放緩也不怕！美銀看好這族群迎「新黃金時代」 點名7大受惠股",
-      "url": "https://tw.stock.yahoo.com/news/ai%E6%94%AF%E5%87%BA%E6%94%BE%E7%B7%A9%E4%B9%9F%E4%B8%8D%E6%80%95-%E7%BE%8E%E9%8A%80%E7%9C%8B%E5%A5%BD%E9%80%99%E6%97%8F%E7%BE%A4%E8%BF%8E-%E6%96%B0%E9%BB%83%E9%87%91%E6%99%82%E4%BB%A3-%E9%BB%9E%E5%90%8D7%E5%A4%A7%E5%8F%97%E6%83%A0%E8%82%A1-170010481.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-22T01:00+08:00",
-      "summary": "美銀稱AI支出無論加速或放緩，網安都可望受惠，視為「反向AI交易」。 預估全球網路安全市場將由2025年2,090億美元增至2030年4,120億美元，2027年支出將明顯攀升。 美銀點名NET、CR",
-      "tags": []
-    },
-    {
-      "title": "美眾院辯論落幕！對中晶片管制案預計台灣周二清晨5時表決",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E7%9C%BE%E9%99%A2%E8%BE%AF%E8%AB%96%E8%90%BD%E5%B9%95-%E5%B0%8D%E4%B8%AD%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%A1%88%E9%A0%90%E8%A8%88%E5%8F%B0%E7%81%A3%E5%91%A8%E4%BA%8C%E6%B8%85%E6%99%A85%E6%99%82%E8%A1%A8%E6%B1%BA-170010506.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-22T01:00+08:00",
-      "summary": "美眾院周一表決《2026年出口管制現代化法案》，參院已一致通過，若眾院照案過關將送川普簽署。 法案要求先進晶片銷中須提前15天通報國會，並在一年內建立晶片追查機制，防非法轉運。 輝達晶片疑流入中國引發",
       "tags": []
     },
     {
@@ -50,38 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-21T23:44+08:00",
       "summary": "鴻海（2317）今（21）日宣布，將首度參加2027年美國消費電子展（CES）。鴻海表示，這是集團成立52年來第一次參展，將在拉斯維加斯會展中心（LVCC）設兩個展位。北館展示AI基礎設施、機器人與數",
-      "tags": []
-    },
-    {
-      "title": "美股早盤／台股回4萬再等等？美股四指僅費半跌逾1% Anthropic重挫8%、台積電ADR反漲近1%",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E6%97%A9%E7%9B%A4-%E5%8F%B0%E8%82%A1%E5%9B%9E4%E8%90%AC%E5%86%8D%E7%AD%89%E7%AD%89-%E7%BE%8E%E8%82%A1%E5%9B%9B%E6%8C%87%E5%83%85%E8%B2%BB%E5%8D%8A%E8%B7%8C%E9%80%BE1-anthropic%E9%87%8D%E6%8C%AB8-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%8F%8D%E6%BC%B2%E8%BF%911-144800620.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T22:48+08:00",
-      "summary": "[FTNN新聞網]記者王凱暄／綜合報導鄰近年底，美股傳統「聖誕行情」時間段即將來臨，但適逢目前AI股估值修正走向，市場也關注今年聖誕行情是否會如約而至；美...",
-      "tags": []
-    },
-    {
-      "title": "快訊／美股開盤那指繼續紅 台積電ADR也漲1.74%、台指期夜盤一度攻上40K",
-      "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E7%BE%8E%E8%82%A1%E9%96%8B%E7%9B%A4%E9%82%A3%E6%8C%87%E7%B9%BC%E7%BA%8C%E7%B4%85-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E4%B9%9F%E6%BC%B21-74-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4-144300310.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T22:43+08:00",
-      "summary": "美股近期延續震盪後連三紅走勢，市場聚焦21日開盤表現。美國眾議院正審議加強AI監督與出口管制的法案，本週重點經濟數據PCE將於23日公布。個股方面，Anthropic正式納入那斯達克100指數，特斯拉",
-      "tags": []
-    },
-    {
-      "title": "台積電上榜！外媒點名12月必抱「3檔股票」跌越兇反被看好",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%8A%E6%A6%9C-%E5%A4%96%E5%AA%92%E9%BB%9E%E5%90%8D12%E6%9C%88%E5%BF%85%E6%8A%B1-3%E6%AA%94%E8%82%A1%E7%A5%A8-%E8%B7%8C%E8%B6%8A%E5%85%87%E5%8F%8D%E8%A2%AB%E7%9C%8B%E5%A5%BD-133600962.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T21:36+08:00",
-      "summary": "隨著人工智慧高速發展，市場對先進晶片與網路傳輸需求激增。外媒分析指出，台積電、Arista Networks與Ciena等三家AI關鍵基礎設施供應商具備難以取代的地位，且2027年展望正向、估值相對溫",
-      "tags": []
-    },
-    {
-      "title": "鴻海成立52年首登CES 雙展位強攻這三大領域",
-      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E6%88%90%E7%AB%8B52%E5%B9%B4%E9%A6%96%E7%99%BBces-%E9%9B%99%E5%B1%95%E4%BD%8D%E5%BC%B7%E6%94%BB%E9%80%99%E4%B8%89%E5%A4%A7%E9%A0%98%E5%9F%9F-131100284.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T21:11+08:00",
-      "summary": "鴻海宣布將參加在美國CES 2027，這是鴻海成立52年來首度與會，鴻海也透露，適逢2027將是成立60週年，將一口氣以雙展位形式參展，以完整展現鴻海在AI伺服器、電動車的垂直整合能力。",
       "tags": []
     }
   ]
