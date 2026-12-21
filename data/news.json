@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-22T02:05:17+08:00",
+  "updated": "2026-12-22T05:00:50+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "f528797c379da00cb25b0af45be428ecff9febaf",
+  "candidates_sig": "b03d325800e80b8c284e7f7bfe2cf319e5086d2a",
   "items": [
+    {
+      "title": "AI概念股炒上港股再漲208點",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMDNZU1pQTFAxZUtZSVIwS1o4bDBON2NKREVXTS1mOFlOdjlQUVhHczQzS21pZWhpVnhUU2xkbUxiRVhLbG9QZUNxOHZWU1Rra2NRbWxpYnpZNERDN3Q1UmtwYS1QZ1ZzajVZSFIxZXBWY3RzMjc0dDFOaDgtY0djMVhfNWY2aGVsN0dFaE9kN2F6Zy1XMjFiV3lBRHVKbzNrekJGdjFCXzg5YjFZamdpWi1iNWxhazFBRW8tSFRxMkhHT1lmZUxWQzhheFdpRGY5aTJyYnF3NXI0VXZC?oc=5",
+      "source": "星島頭條",
+      "published": "2026-12-22T03:00+08:00",
+      "summary": "",
+      "tags": []
+    },
     {
       "title": "AI算力缺口擴大 台股中小主動ETF反彈空間大",
       "url": "https://tw.news.yahoo.com/ai%E7%AE%97%E5%8A%9B%E7%BC%BA%E5%8F%A3%E6%93%B4%E5%A4%A7-%E5%8F%B0%E8%82%A1%E4%B8%AD%E5%B0%8F%E4%B8%BB%E5%8B%95etf%E5%8F%8D%E5%BD%88%E7%A9%BA%E9%96%93%E5%A4%A7-170450090.html",
@@ -45,27 +53,11 @@
       "tags": []
     },
     {
-      "title": "廣達伺服器事業交棒 研發出身趙茂贊明年1/5接任",
-      "url": "https://tw.stock.yahoo.com/news/%E5%BB%A3%E9%81%94%E4%BC%BA%E6%9C%8D%E5%99%A8%E4%BA%8B%E6%A5%AD%E4%BA%A4%E6%A3%92-%E7%A0%94%E7%99%BC%E5%87%BA%E8%BA%AB%E8%B6%99%E8%8C%82%E8%B4%8A%E6%98%8E%E5%B9%B41-5%E6%8E%A5%E4%BB%BB-153219188.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T23:32+08:00",
-      "summary": "（中央社記者吳家豪台北2026年12月21日電）代工大廠廣達(2382)執行副總經理暨雲達科技總經理楊麒令主掌伺服器事業，今天下午向內部員工發出信件，宣布將於2027年1月4日退休。廣達管理層晚間發出",
-      "tags": []
-    },
-    {
       "title": "美股早盤／台股回4萬再等等？美股四指僅費半跌逾1% Anthropic重挫8%、台積電ADR反漲近1%",
       "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E6%97%A9%E7%9B%A4-%E5%8F%B0%E8%82%A1%E5%9B%9E4%E8%90%AC%E5%86%8D%E7%AD%89%E7%AD%89-%E7%BE%8E%E8%82%A1%E5%9B%9B%E6%8C%87%E5%83%85%E8%B2%BB%E5%8D%8A%E8%B7%8C%E9%80%BE1-anthropic%E9%87%8D%E6%8C%AB8-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%8F%8D%E6%BC%B2%E8%BF%911-144800620.html",
       "source": "Yahoo 股市",
       "published": "2026-12-21T22:48+08:00",
       "summary": "[FTNN新聞網]記者王凱暄／綜合報導鄰近年底，美股傳統「聖誕行情」時間段即將來臨，但適逢目前AI股估值修正走向，市場也關注今年聖誕行情是否會如約而至；美...",
-      "tags": []
-    },
-    {
-      "title": "震撼彈！廣達AI大將楊麒令28年職涯告終 明年1月4日卸任退休",
-      "url": "https://tw.stock.yahoo.com/news/%E9%9C%87%E6%92%BC%E5%BD%88-%E5%BB%A3%E9%81%94ai%E5%A4%A7%E5%B0%87%E6%A5%8A%E9%BA%92%E4%BB%A428%E5%B9%B4%E8%81%B7%E6%B6%AF%E5%91%8A%E7%B5%82-%E6%98%8E%E5%B9%B41%E6%9C%884%E6%97%A5%E5%8D%B8%E4%BB%BB%E9%80%80%E4%BC%91-144654418.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T22:46+08:00",
-      "summary": "廣達AI伺服器業務傳出高層人事異動，執行副總經理、雲達科技總經理楊麒令無預警宣布退休，將於2027年1月4日正式卸任，結束近28年的廣達職涯。由於消息宣布至退休日僅約半個月，伺服器部門最高負責人目前尚",
       "tags": []
     },
     {
@@ -77,11 +69,19 @@
       "tags": []
     },
     {
-      "title": "天品（6199）AI 伺服器零件清洗訂單看到明年第二季，擴產卡在哪裡？｜2026 年 12 月法說重點｜財報狗",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pT1NoVkkyTmRicXFwMEtEVFNUQUllR0x0d3loak1HTlBPLXF1bVlubFhxdTV4ZzNwTWo4bl9KdEFXN2VUcl9obDNCTzVCVEE2YnBIUEItZXVocjNhQlpn?oc=5",
-      "source": "Kuai.Media",
-      "published": "2026-12-21T21:43+08:00",
-      "summary": "",
+      "title": "台積電上榜！外媒點名12月必抱「3檔股票」跌越兇反被看好",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%8A%E6%A6%9C-%E5%A4%96%E5%AA%92%E9%BB%9E%E5%90%8D12%E6%9C%88%E5%BF%85%E6%8A%B1-3%E6%AA%94%E8%82%A1%E7%A5%A8-%E8%B7%8C%E8%B6%8A%E5%85%87%E5%8F%8D%E8%A2%AB%E7%9C%8B%E5%A5%BD-133600962.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-21T21:36+08:00",
+      "summary": "隨著人工智慧高速發展，市場對先進晶片與網路傳輸需求激增。外媒分析指出，台積電、Arista Networks與Ciena等三家AI關鍵基礎設施供應商具備難以取代的地位，且2027年展望正向、估值相對溫",
+      "tags": []
+    },
+    {
+      "title": "鴻海成立52年首登CES 雙展位強攻這三大領域",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E6%88%90%E7%AB%8B52%E5%B9%B4%E9%A6%96%E7%99%BBces-%E9%9B%99%E5%B1%95%E4%BD%8D%E5%BC%B7%E6%94%BB%E9%80%99%E4%B8%89%E5%A4%A7%E9%A0%98%E5%9F%9F-131100284.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-21T21:11+08:00",
+      "summary": "鴻海宣布將參加在美國CES 2027，這是鴻海成立52年來首度與會，鴻海也透露，適逢2027將是成立60週年，將一口氣以雙展位形式參展，以完整展現鴻海在AI伺服器、電動車的垂直整合能力。",
       "tags": []
     }
   ]
