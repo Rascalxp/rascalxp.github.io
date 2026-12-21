@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-22T00:50:34+08:00",
+  "updated": "2026-12-22T01:09:38+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "b3d20e61e99f80720ac98e813b01e7276850c081",
+  "candidates_sig": "93bd55223b369f5d95dd7ce16b5c8b3c086fc725",
   "items": [
+    {
+      "title": "AI算力缺口擴大 台股中小主動ETF反彈空間大",
+      "url": "https://tw.news.yahoo.com/ai%E7%AE%97%E5%8A%9B%E7%BC%BA%E5%8F%A3%E6%93%B4%E5%A4%A7-%E5%8F%B0%E8%82%A1%E4%B8%AD%E5%B0%8F%E4%B8%BB%E5%8B%95etf%E5%8F%8D%E5%BD%88%E7%A9%BA%E9%96%93%E5%A4%A7-170450090.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-22T01:04+08:00",
+      "summary": "【記者柯安聰台北報導】台新投信總經理葉柱均指出，近期AI利空頻傳引發股價重挫，包括：輝達海外市場出售轉租賃、新興雲端業者Nscale傳出融資未到位暫停部分資料中心工程、美國部分政界反對AI基建與德州電",
+      "tags": []
+    },
     {
       "title": "記憶體、機器人、資安輪番漲！陳重銘揭題材股操作心法 台股回彈波就看「1數據」 揭曉",
       "url": "https://tw.stock.yahoo.com/news/%E8%A8%98%E6%86%B6%E9%AB%94-%E6%A9%9F%E5%99%A8%E4%BA%BA-%E8%B3%87%E5%AE%89%E8%BC%AA%E7%95%AA%E6%BC%B2-%E9%99%B3%E9%87%8D%E9%8A%98%E6%8F%AD%E9%A1%8C%E6%9D%90%E8%82%A1%E6%93%8D%E4%BD%9C%E5%BF%83%E6%B3%95-%E5%8F%B0%E8%82%A1%E5%9B%9E%E5%BD%88%E6%B3%A2%E5%B0%B1%E7%9C%8B-154500135.html",
@@ -74,14 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-21T21:36+08:00",
       "summary": "隨著人工智慧高速發展，市場對先進晶片與網路傳輸需求激增。外媒分析指出，台積電、Arista Networks與Ciena等三家AI關鍵基礎設施供應商具備難以取代的地位，且2027年展望正向、估值相對溫",
-      "tags": []
-    },
-    {
-      "title": "鴻海成立52年首登CES 雙展位強攻這三大領域",
-      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E6%88%90%E7%AB%8B52%E5%B9%B4%E9%A6%96%E7%99%BBces-%E9%9B%99%E5%B1%95%E4%BD%8D%E5%BC%B7%E6%94%BB%E9%80%99%E4%B8%89%E5%A4%A7%E9%A0%98%E5%9F%9F-131100284.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-21T21:11+08:00",
-      "summary": "鴻海宣布將參加在美國CES 2027，這是鴻海成立52年來首度與會，鴻海也透露，適逢2027將是成立60週年，將一口氣以雙展位形式參展，以完整展現鴻海在AI伺服器、電動車的垂直整合能力。",
       "tags": []
     }
   ]
