@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-23T07:10:59+08:00",
+  "updated": "2026-12-23T11:16:19+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "c0b80884f995926cd3cec18785828f5db75072c0",
+  "candidates_sig": "0b848b6175a1745d191913264baa10b45049fc64",
   "items": [
     {
-      "title": "OpenAI最強機器人代理模型問世 鴻海、廣達、緯創可望受惠",
-      "url": "https://tw.news.yahoo.com/openai%E6%9C%80%E5%BC%B7%E6%A9%9F%E5%99%A8%E4%BA%BA%E4%BB%A3%E7%90%86%E6%A8%A1%E5%9E%8B%E5%95%8F%E4%B8%96-%E9%B4%BB%E6%B5%B7-%E5%BB%A3%E9%81%94-%E7%B7%AF%E5%89%B5%E5%8F%AF%E6%9C%9B%E5%8F%97%E6%83%A0-224040858.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-23T06:40+08:00",
-      "summary": "全球AI競賽進入新戰局！OpenAI宣布推出「航行者」（Voyager）計畫，首款機器人代理模型GPT-Ada，不僅能設計晶片、直接操控機器人，甚至讓機器人在20分鐘內就學會彈一手好鋼琴，宣告AI應用",
-      "tags": []
-    },
-    {
-      "title": "【盤前】輝達遭降評費半重挫4.57%！台指夜盤殺334點 台股恐續探底",
-      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E9%81%AD%E9%99%8D%E8%A9%95%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB4-57-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%AE%BA334%E9%BB%9E-%E5%8F%B0%E8%82%A1%E6%81%90%E7%BA%8C%E6%8E%A2%E5%BA%95-223200031.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-23T06:32+08:00",
-      "summary": "美國加嚴晶片出口管制、輝達遭降評，美股四大指數全面收黑，台指期夜盤跌334點、外資賣超158.1億元，台股今（23）日恐延續跌勢。",
-      "tags": []
-    },
-    {
-      "title": "謝金河：台股與輝達命運同步 揭露1台廠高層將退休",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrb2xSbU5QOFVQb0FlNEwwRzA2bjhzdHpfMS00akNPWWstYUUyRFl5WW5JbnduMDNWdHFETU4xV3c5YkxycUhCdDRtUTQtcWEyQUHSAVBBVV95cUxQWkt6R3dKbzNKNjA4TTJxN0lUcVBtSVVTdlEwb2NkNjE1VlVubW5mcXJnMGxNV3FXdXE4SkpzNnhMRFVsVC1sTzFfWExUMjZmMg?oc=5",
-      "source": "ETtoday財經雲",
-      "published": "2026-12-23T06:07+08:00",
+      "title": "台股盤中暴跌逾1300點！AI概念股大失血 資安生技強勢突圍",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kUWd0Z3VscFNNX3EyMl9TV1hjWTJrSXZ3ZWYydWEwZUowSW1jakVwNWk5RFhTVG4zOHlzcTctZG5ROUtpOTlsMDl2VnA?oc=5",
+      "source": "聚財網",
+      "published": "2026-12-23T11:08+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "中鋼股價跌回24年前！129萬人仍苦撐 散戶最慘狀況曝光",
-      "url": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E9%8B%BC%E8%82%A1%E5%83%B9%E8%B7%8C%E5%9B%9E24%E5%B9%B4%E5%89%8D-129%E8%90%AC%E4%BA%BA%E4%BB%8D%E8%8B%A6%E6%92%90-%E6%95%A3%E6%88%B6%E6%9C%80%E6%85%98%E7%8B%80%E6%B3%81%E6%9B%9D%E5%85%89-220531918.html",
+      "title": "【台股盤中】重挫1300點後跌勢收斂 暫失38000點關卡",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E4%B8%AD-%E9%87%8D%E6%8C%AB1300%E9%BB%9E%E5%BE%8C%E8%B7%8C%E5%8B%A2%E6%94%B6%E6%96%82-%E6%9A%AB%E5%A4%B138000%E9%BB%9E%E9%97%9C%E5%8D%A1-025955618.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-23T06:05+08:00",
-      "summary": "台股在10月6日衝上49968點的歷史高點，隨後歷經三次劇烈回檔，至波段低點34847點，一共跌掉15481點跌幅超過30%，半導體與人工智慧題材成為殺盤重心，傳產相對抗跌，但中鋼沒躲過狙擊，一口氣殺",
+      "published": "2026-12-23T10:59+08:00",
+      "summary": "（中央社記者鍾榮峰台北2026年12月23日電）美股費半指數挫跌，人工智慧AI晶片大廠輝達（NVIDIA）遭降評，美晶片出口管制升級，美股期指電子盤翻黑，日韓股市震盪，台股開低震盪走弱，盤中跌破380",
       "tags": []
     },
     {
-      "title": "台股失守月線！「86檔」強弱大PK",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%B1%E5%AE%88%E6%9C%88%E7%B7%9A-86%E6%AA%94-%E5%BC%B7%E5%BC%B1%E5%A4%A7pk-213500274.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-23T05:35+08:00",
-      "summary": "台股受晶片管制與權值股拖累重挫853點失守月線，櫃買指數則力守月線。本土法人表示，資金自高檔AI撤出，轉向MCU、新藥及汽車零組件等族群輪動。盤面震盪下殺但未全面潰散，操作建議控制節奏，關注下方五、十",
-      "tags": []
-    },
-    {
-      "title": "馬斯克：靠太陽能運行的人工智慧將達人類萬兆倍 SpaceX推「星智」計畫",
-      "url": "https://news.cnyes.com/news/id/6701146",
+      "title": "當算力走出資料中心，台灣下一波產業機會在哪裡？",
+      "url": "https://news.cnyes.com/news/id/6702410",
       "source": "鉅亨網",
-      "published": "2026-12-23T05:10+08:00",
-      "summary": "馬斯克預言數位智慧將遠超生物智慧，若高效轉化太陽能為智慧，規模可達人類「萬兆倍」；人類將成AI引導程式與備援 SpaceX推動「星智」計畫，擬建太陽能衛星兼資料中心；FCC上月已批准最多1百萬顆衛星部署 SpaceX與輝達設計太空運算硬體，",
+      "published": "2026-12-23T10:58+08:00",
+      "summary": "實體AI走進物流倉儲，AI Agent可查庫存、調整出貨；邊緣運算能即時判斷貨物位置與障礙，減少雲端往返 亞馬遜Vulcan機器人靠觸覺回饋移障，約可處理75%商品；AI應用從數位延伸至實體世界 台廠迎邊緣運算、機器視覺、關節驅動與精密傳動",
       "tags": []
     },
     {
-      "title": "凱基投顧：恐慌性殺盤近尾聲 台股可望重返多頭",
-      "url": "https://tw.news.yahoo.com/%E5%87%B1%E5%9F%BA%E6%8A%95%E9%A1%A7-%E6%81%90%E6%85%8C%E6%80%A7%E6%AE%BA%E7%9B%A4%E8%BF%91%E5%B0%BE%E8%81%B2-%E5%8F%B0%E8%82%A1%E5%8F%AF%E6%9C%9B%E9%87%8D%E8%BF%94%E5%A4%9A%E9%A0%AD-192534332.html",
+      "title": "穿過黃仁勳皮衣的男人要退了！專家揭敏感訊號：台股進入盤整期",
+      "url": "https://tw.news.yahoo.com/%E7%A9%BF%E9%81%8E%E9%BB%83%E4%BB%81%E5%8B%B3%E7%9A%AE%E8%A1%A3%E7%9A%84%E7%94%B7%E4%BA%BA%E8%A6%81%E9%80%80%E4%BA%86-%E5%B0%88%E5%AE%B6%E6%8F%AD%E6%95%8F%E6%84%9F%E8%A8%8A%E8%99%9F-%E5%8F%B0%E8%82%A1%E9%80%B2%E5%85%A5%E7%9B%A4%E6%95%B4%E6%9C%9F-024810830.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-23T03:25+08:00",
-      "summary": "【記者柯安聰台北報導】台股近期受到美國AI晶片出口管制政策影響，市場擔憂輝達及台灣AI供應鏈訂單與獲利遭受衝擊，引發恐慌性賣壓。凱基投顧指出，本波台股修正主要來自外部政策不確定性，而非AI產業基本面出",
+      "published": "2026-12-23T10:48+08:00",
+      "summary": "2023年台北國際電腦展（COMPUTEX）上，輝達（NVIDIA）執行長黃仁勳親手脫下招牌皮衣、套在廣達總經理楊麒令身上的經典畫面，至今仍是科技圈熱議的佳話，也象徵兩人與台廠的緊密交情。然而，財信傳",
       "tags": []
     },
     {
-      "title": "台股崩853點網通卻噴紅！周代運揭黃仁勳「這布局」：新賽道來了",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B4%A9853%E9%BB%9E%E7%B6%B2%E9%80%9A%E5%8D%BB%E5%99%B4%E7%B4%85-%E5%91%A8%E4%BB%A3%E9%81%8B%E6%8F%AD%E9%BB%83%E4%BB%81%E5%8B%B3-%E9%80%99%E5%B8%83%E5%B1%80-%E6%96%B0%E8%B3%BD%E9%81%93%E4%BE%86%E4%BA%86-190500517.html",
+      "title": "晶片管制連累台股跌超千點 撐盤王者曝",
+      "url": "https://tw.news.yahoo.com/%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E9%80%A3%E7%B4%AF%E5%8F%B0%E8%82%A1%E8%B7%8C%E8%B6%85%E5%8D%83%E9%BB%9E-%E6%92%90%E7%9B%A4%E7%8E%8B%E8%80%85%E6%9B%9D-024800554.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-23T03:05+08:00",
-      "summary": "台股今（22）日重挫853.20點，網通族群卻逆勢走強！市場資深分析師周代運指出，受惠黃仁勳GTC柏林提出的「AI-RAN」願景，安瑞-KY（3664）、中磊（5388）、智易（3596）等台系網通廠",
+      "published": "2026-12-23T10:48+08:00",
+      "summary": "美國升級晶片出口管制並傳出輝達遭降信評，引發美股費半指數重挫，加上外資進入耶誕長假，台股盤中大跌逾千點，權值股與高價股全面走弱。不過，盤面資金轉向資安與生技族群避險，藥華藥與多檔生技、資安股逆勢大漲。",
       "tags": []
     },
     {
-      "title": "抱緊台積電大腿！「這大廠」在手訂單飆1709億 目標價上看400元",
-      "url": "https://tw.news.yahoo.com/%E6%8A%B1%E7%B7%8A%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%A4%A7%E8%85%BF-%E9%80%99%E5%A4%A7%E5%BB%A0-%E5%9C%A8%E6%89%8B%E8%A8%82%E5%96%AE%E9%A3%861709%E5%84%84-%E7%9B%AE%E6%A8%99%E5%83%B9%E4%B8%8A%E7%9C%8B400%E5%85%83-180500192.html",
+      "title": "劍麟散熱分歧管小量出貨，波蘭明年新專案及訂單有望增加",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8A%8D%E9%BA%9F%E6%95%A3%E7%86%B1%E5%88%86%E6%AD%A7%E7%AE%A1%E5%B0%8F%E9%87%8F%E5%87%BA%E8%B2%A8-%E6%B3%A2%E8%98%AD%E6%98%8E%E5%B9%B4%E6%96%B0%E5%B0%88%E6%A1%88%E5%8F%8A%E8%A8%82%E5%96%AE%E6%9C%89%E6%9C%9B%E5%A2%9E%E5%8A%A0-023720285.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-23T02:05+08:00",
-      "summary": "無塵室工程大廠帆宣搭上海內外擴廠列車，在手訂單飆破1709億元，近4個月新進帳逾600億元。受惠台積電先進製程擴產、美國廠建廠、資料中心專案及先進封裝設備代理三方挹注，法人看好營運一路旺到2027年，",
+      "published": "2026-12-23T10:37+08:00",
+      "summary": "【財訊快報／記者戴海茜報導】劍麟(2228)AI伺服器散熱分歧管已小量出貨，公司指出，新世代AI伺服器散熱架構及產品規格持續演進，目前試樣訂單出貨，除與客戶針對不同世代AI伺服器散熱產品的合作外，也針",
       "tags": []
     },
     {
-      "title": "鴻海旗下廣宇攜日本川崎重工在台籌組AI機器人公司！首攻半人形機器人進軍工廠、醫院",
-      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E6%97%97%E4%B8%8B%E5%BB%A3%E5%AE%87%E6%94%9C%E6%97%A5%E6%9C%AC%E5%B7%9D%E5%B4%8E%E9%87%8D%E5%B7%A5%E5%9C%A8%E5%8F%B0%E7%B1%8C%E7%B5%84ai%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8-%E9%A6%96%E6%94%BB%E5%8D%8A%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%80%B2%E8%BB%8D%E5%B7%A5%E5%BB%A0-%E9%86%AB%E9%99%A2-173610752.html",
+      "title": "Rti精選專題導讀／美晶片監管採「連坐」台廠只能買單？",
+      "url": "https://tw.news.yahoo.com/rti%E7%B2%BE%E9%81%B8%E5%B0%88%E9%A1%8C%E5%B0%8E%E8%AE%80-%E7%BE%8E%E6%99%B6%E7%89%87%E7%9B%A3%E7%AE%A1%E6%8E%A1-%E9%80%A3%E5%9D%90-%E5%8F%B0%E5%BB%A0%E5%8F%AA%E8%83%BD%E8%B2%B7%E5%96%AE-023000280.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-23T01:36+08:00",
-      "summary": "AI機器人的商機，正從硬體製造延伸至軟體服務與數據應用。鴻海（2317）及旗下廣宇（2328）今（22）日宣布，廣宇與日本川崎重工（東證：7012）簽署合作備忘錄（MOU），規劃在台灣成立AI機器人合",
+      "published": "2026-12-23T10:30+08:00",
+      "summary": "美國參、眾兩院通過加強先進人工智慧(AI)晶片出口管制法案，要求業者必須追蹤晶片流向，防堵走私中國，且採取「連坐法」，若合作夥伴違規，將波及整體供應鏈的合規資格。此外，美國商務部稍早也公布最新出口管制",
+      "tags": []
+    },
+    {
+      "title": "黃仁勳野心曝光 美國AI霸權靠台灣撐腰",
+      "url": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%87%8E%E5%BF%83%E6%9B%9D%E5%85%89-%E7%BE%8E%E5%9C%8Bai%E9%9C%B8%E6%AC%8A%E9%9D%A0%E5%8F%B0%E7%81%A3%E6%92%90%E8%85%B0-022805294.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-23T10:28+08:00",
+      "summary": "[NOWNEWS今日新聞]美國國會剛以壓倒性票數通過史上最嚴格的晶片出口管制法案，輝達（Nvidia）執行長黃仁勳隔天就公開喊話：美國必須在AI的每一層都領先全球，並希望美國的AI技術堆疊最終能拿下全",
+      "tags": []
+    },
+    {
+      "title": "〈焦點股〉美股科技股重挫、稀土股逆勢狂飆 中信009830漲逾1%",
+      "url": "https://news.cnyes.com/news/id/6702377",
+      "source": "鉅亨網",
+      "published": "2026-12-23T10:27+08:00",
+      "summary": "美國國會通過晶片出口管制法案，國際信評機構又調降輝達信用評等，美股22日四大指數同步收黑。費城半導體指數重挫4.57%，失守萬點大關。不過，金屬礦業股在一片賣壓中逆勢走揚，帶動追蹤美國金屬礦業的中信金屬及礦業(009830-TW)今(23)",
+      "tags": []
+    },
+    {
+      "title": "利多消息不敵大盤賣壓！廣宇開紅秒翻黑跌逾1% 機器人概念股也全倒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iLXNIRkpqWGpRZFNyVGcyenY3dkQ4U3Z5el9nc3lZVWliZmtlSjdqT1VhbGw0b1FFSW9udVdrYkpveXJkVWYtNy1mbldRY0E?oc=5",
+      "source": "TVBS新聞",
+      "published": "2026-12-23T10:18+08:00",
+      "summary": "",
       "tags": []
     }
   ]
