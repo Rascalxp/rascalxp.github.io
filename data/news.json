@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-24T23:50:03+08:00",
+  "updated": "2026-12-25T02:40:34+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "3e65713a66c6d06e4011156254dd31fe0c6b33c2",
+  "candidates_sig": "5dac42c1cf7ca53d8fd24fc37b25ea355059ff9d",
   "items": [
+    {
+      "title": "2027年股債配置比75比25 法人正向看美股、中立看台股",
+      "url": "https://tw.news.yahoo.com/2027%E5%B9%B4%E8%82%A1%E5%82%B5%E9%85%8D%E7%BD%AE%E6%AF%9475%E6%AF%9425-%E6%B3%95%E4%BA%BA%E6%AD%A3%E5%90%91%E7%9C%8B%E7%BE%8E%E8%82%A1-%E4%B8%AD%E7%AB%8B%E7%9C%8B%E5%8F%B0%E8%82%A1-163052210.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-25T00:30+08:00",
+      "summary": "2027年AI仍是牽動全球股市的重要投資主軸，但各國股市的投資機會卻不盡相同。「鉅亨買基金」發布2027年第一季投資展望指出，隨著AI產業持續擴張，企業融資成本、投資回收效益及市場估值，將成為左右股市",
+      "tags": []
+    },
+    {
+      "title": "國安基金也救不起台股？金管會揭護盤2個月「跌了這麼多」 東亞這兩國反漲",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E4%B9%9F%E6%95%91%E4%B8%8D%E8%B5%B7%E5%8F%B0%E8%82%A1-%E9%87%91%E7%AE%A1%E6%9C%83%E6%8F%AD%E8%AD%B7%E7%9B%A42%E5%80%8B%E6%9C%88-%E8%B7%8C%E4%BA%86%E9%80%99%E9%BA%BC%E5%A4%9A-%E6%9D%B1%E4%BA%9E%E9%80%99%E5%85%A9%E5%9C%8B%E5%8F%8D%E6%BC%B2-162137865.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-25T00:21+08:00",
+      "summary": "台股近期震盪不斷，面對全球AI股劇烈下跌，國安基金在11月6日宣布啟動史上第10次護盤，外界也關注護盤成效與台股漲跌。金管會統計顯示，自11月9日至12月23日為止，台股一共下跌6.12%；其他亞股方",
+      "tags": []
+    },
     {
       "title": "聯發科蔡力行獲《經濟學人》肯定，市值突破2,000億美元！轉型績效顯現，2027年AI ASIC營收目標160億美元",
       "url": "https://tw.news.yahoo.com/%E8%81%AF%E7%99%BC%E7%A7%91%E8%94%A1%E5%8A%9B%E8%A1%8C%E7%8D%B2-%E7%B6%93%E6%BF%9F%E5%AD%B8%E4%BA%BA-%E8%82%AF%E5%AE%9A-%E5%B8%82%E5%80%BC%E7%AA%81%E7%A0%B42-000%E5%84%84%E7%BE%8E%E5%85%83-144310678.html",
@@ -61,26 +77,10 @@
       "tags": []
     },
     {
-      "title": "台積電綠電跳票警報？ 經濟部：今年再生能源發電量破400億度、供應能滿足產業需求",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%B6%A0%E9%9B%BB%E8%B7%B3%E7%A5%A8%E8%AD%A6%E5%A0%B1-%E7%B6%93%E6%BF%9F%E9%83%A8-%E4%BB%8A%E5%B9%B4%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E7%99%BC%E9%9B%BB%E9%87%8F%E7%A0%B4400%E5%84%84%E5%BA%A6-%E4%BE%9B%E6%87%89%E8%83%BD%E6%BB%BF%E8%B6%B3%E7%94%A2%E6%A5%AD%E9%9C%80%E6%B1%82-111315772.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-24T19:13+08:00",
-      "summary": "經濟部表示，隨著半導體、AI等高科技產業發展，以及國際供應鏈減碳要求提高，綠電已是台灣產業維持國際競爭力、爭取國際訂單及持續在台投資的重要基礎，中小企業也持續認購綠電。經濟部21日公布的「2026年企",
-      "tags": []
-    },
-    {
-      "title": "台股還能再創高？ 專家「3理由」看好：下半年恐變天",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%82%84%E8%83%BD%E5%86%8D%E5%89%B5%E9%AB%98-%E5%B0%88%E5%AE%B6-3%E7%90%86%E7%94%B1-%E7%9C%8B%E5%A5%BD-%E4%B8%8B%E5%8D%8A%E5%B9%B4%E6%81%90%E8%AE%8A%E5%A4%A9-105100379.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-24T18:51+08:00",
-      "summary": "展望2027年，市場多空看法分歧。CMoney《股市爆料同學會》擁有逾20萬名追蹤者的人氣財經作者老簡認為，近期股市修正與產業基本面表現出現落差，在「價值修復、風險時間錯位、AI創富」三大力量帶動下，",
-      "tags": []
-    },
-    {
-      "title": "機器人供貨跟不上、衛星PCB產能吃緊！3檔台廠新商機 -蔡誠圃",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnJhRU1OMk5SMUI4MFZWWF9DVTZJdlpFZThpTFJlSlJJQWo4dDBMczh5SEtqSzZKb0JFc2VFY2ZXZUY3QWh1SU05czRfOF9lNGJNQ200MDR6NDZ0aFJkNURNdTlVd1NoUmJSNmlHLUwtWjlXaTB2LWJKelRIR0pBcw?oc=5",
-      "source": "CMoney投資網誌",
-      "published": "2026-12-24T18:35+08:00",
+      "title": "AI伺服器傳暫停出貨！集邦罕見二度下修明年預測，廣達、鴻海等5台廠待觀察",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83UTBWU21zTlNHYWJZMVhtOTZwR2doMWRqOG5wdUgwN29KaHZvejZTU2c2cENfZjQ1VnlLbzhXdHRPeFhJVEk3Vm5QSWlZVWZNQmRmS3RfNVNfcnlrVUJFR1pCSmZLbHFBQjBNTkdTX0VweUE?oc=5",
+      "source": "加密城市CryptoCity",
+      "published": "2026-12-24T19:25+08:00",
       "summary": "",
       "tags": []
     }
