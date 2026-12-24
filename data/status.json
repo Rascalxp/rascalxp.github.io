@@ -1,27 +1,25 @@
 {
   "chips": {
-    "time": "2026-12-24T19:22:20+08:00",
+    "time": "2026-12-24T20:10:30+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "tmf_from_taifex 失敗：403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown",
+      "tmf_from_openapi 失敗：403 Client Error: Forbidden for url: https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
+      "散戶微台：找不到資料"
+    ]
   },
   "news": {
-    "time": "2026-12-24T19:22:35+08:00",
+    "time": "2026-12-24T20:10:48+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-24T19:22:33+08:00",
+    "time": "2026-12-24T20:10:46+08:00",
     "ok": true,
-    "errors": [
-      "影片 4jq_upPM7kc 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3D4jq_upPM7kc&q=EgQDKp1vGPeAtNkGIjBFhIOB3czaLTr4J9mCzNHu3TBmdY63ghRNKLJKX2-ngY8RxcIZ1OHJY1vjTbSfAPMyAnJSWgFDYNWL9byhspWImQE",
-      "影片 BhOXdNSIyxA 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DBhOXdNSIyxA&q=EgQDKp1vGPeAtNkGIjB_mrWm2s-im-bWV4preh0qT2ay2mFynE1GhYogxIGQTWEXKB0BxfvRDxC4GssrvicyAnJSWgFDYMjk_srD3NX_qwE",
-      "影片 zqkSiqR3Y4Y 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DzqkSiqR3Y4Y&q=EgQDKp1vGPeAtNkGIjA6slgeLM2lH8wElnzL0cxrFCKCnCExl-XVk1pc59Ko_C5lkwdHGV1oTKpC_G7VOLoyAnJSWgFDYMuQlp2bxfqu4QE",
-      "影片 IB7k7SNeQLw 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DIB7k7SNeQLw&q=EgQDKp1vGPiAtNkGIjA7gCdhh7bMQIpBYbcK-YmLModjeeQC0fxiTgUP-W4nO-kXgTb5M-4aZEGtpj7ftXoyAnJSWgFDYNKB6tbLkrn9zQE",
-      "影片 VsqlbubKY6Q 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DVsqlbubKY6Q&q=EgQDKp1vGPiAtNkGIjBidwx7OYiW9HkfBSI4RpeaGrNx9UfRyBXhX-2LKDp92xYivAcFNR9wqjS_QCPBkuYyAnJSWgFDYObp8Nz7oaHiWg"
-    ]
+    "errors": []
   },
   "sectors": {
-    "time": "2026-12-24T19:22:30+08:00",
+    "time": "2026-12-24T20:10:42+08:00",
     "ok": true,
     "errors": []
   }
