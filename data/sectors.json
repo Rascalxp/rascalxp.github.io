@@ -1832,14 +1832,14 @@
       "prev_value": 4063819250,
       "share": 0.35,
       "share_change": -0.28,
-      "count": 51,
+      "count": 52,
       "up": 29,
-      "down": 13,
+      "down": 14,
       "leader": {
         "code": "8033",
         "name": "雷虎",
         "change_pct": -1.83,
-        "value_share": 34.0
+        "value_share": 33.9
       },
       "top": [
         {
@@ -3321,5 +3321,5 @@
       ]
     }
   ],
-  "updated": "2026-12-24T19:22:30+08:00"
+  "updated": "2026-12-25T07:10:49+08:00"
 }
