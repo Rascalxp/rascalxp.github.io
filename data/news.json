@@ -1,9 +1,41 @@
 {
-  "updated": "2026-12-25T16:45:54+08:00",
+  "updated": "2026-12-25T19:27:29+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "63a54afb097d40816a48a99a78eacf69f74286ce",
+  "candidates_sig": "71f6c6fbf0e68620116ee140269f7293b988eebd",
   "items": [
+    {
+      "title": "台積電JASM帶旺熊本卻陷人才荒 日本銀行、地方攜手「救火」",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BBjasm%E5%B8%B6%E6%97%BA%E7%86%8A%E6%9C%AC%E5%8D%BB%E9%99%B7%E4%BA%BA%E6%89%8D%E8%8D%92-%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C-%E5%9C%B0%E6%96%B9%E6%94%9C%E6%89%8B-%E6%95%91%E7%81%AB-102935453.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-25T18:29+08:00",
+      "summary": "台積電進駐日本熊本，帶動當地半導體投資熱潮，人才短缺卻成為產業發展的一大挑戰。日本財經媒體《日經 Business》推出的企業合作特別節目《AI半導體的地殼變動》中，有受訪者指出，赴台積電累積技術經驗",
+      "tags": []
+    },
+    {
+      "title": "瞄準日本餐飲缺工 致伸攜手鴻海打造45公分走道送餐機器人",
+      "url": "https://tw.stock.yahoo.com/news/%E7%9E%84%E6%BA%96%E6%97%A5%E6%9C%AC%E9%A4%90%E9%A3%B2%E7%BC%BA%E5%B7%A5-%E8%87%B4%E4%BC%B8%E6%94%9C%E6%89%8B%E9%B4%BB%E6%B5%B7%E6%89%93%E9%80%A045%E5%85%AC%E5%88%86%E8%B5%B0%E9%81%93%E9%80%81%E9%A4%90%E6%A9%9F%E5%99%A8%E4%BA%BA-092911826.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-25T17:29+08:00",
+      "summary": "圖／示意圖商傳媒｜何映辰／台北報導面對日本餐飲業嚴重的缺工困境，台灣科技大廠決定攜手出擊。致伸科技股份有限公司與鴻海科技集團於週四（24日）宣布展開策略合作，聯手研發並量產專為日本市場量身打造的餐飲服",
+      "tags": []
+    },
+    {
+      "title": "全球AI熱潮推升台灣半導體訂單翻倍 外資激辯重複下單風險",
+      "url": "https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83ai%E7%86%B1%E6%BD%AE%E6%8E%A8%E5%8D%87%E5%8F%B0%E7%81%A3%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%A8%82%E5%96%AE%E7%BF%BB%E5%80%8D-%E5%A4%96%E8%B3%87%E6%BF%80%E8%BE%AF%E9%87%8D%E8%A4%87%E4%B8%8B%E5%96%AE%E9%A2%A8%E9%9A%AA-091541397.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-25T17:15+08:00",
+      "summary": "圖／示意圖商傳媒｜何映辰／台北報導全球人工智慧熱潮持續發酵，帶動台灣半導體出口展現強勁動能。根據外媒《NEWS.am TECH》報導，台灣11月外銷訂單金額較去年同期大幅攀升79.4%，遠超出分析師預",
+      "tags": []
+    },
+    {
+      "title": "AI晶片管制升級 對台廠反而是利多？總經專家曝2027年關鍵轉機",
+      "url": "https://tw.stock.yahoo.com/news/ai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E5%8D%87%E7%B4%9A-%E5%B0%8D%E5%8F%B0%E5%BB%A0%E5%8F%8D%E8%80%8C%E6%98%AF%E5%88%A9%E5%A4%9A-%E7%B8%BD%E7%B6%93%E5%B0%88%E5%AE%B6%E6%9B%9D2027%E5%B9%B4%E9%97%9C%E9%8D%B5%E8%BD%89%E6%A9%9F-083601873.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-25T16:36+08:00",
+      "summary": "美國總統川普透露將簽署限制大陸取得AI晶片的法案，令市場擔憂，如果大陸接下來祭出反制措施，以及半導體原物料可能進一步受到限制，都將牽動台灣供應鏈。但總體經濟學家吳嘉隆在臉書發文指出，美國通過晶片安全法",
+      "tags": []
+    },
     {
       "title": "買好幾檔卻像同一籃？主動新兵00430A切入美台日韓AI鏈 破解台股ETF同質化",
       "url": "https://tw.news.yahoo.com/%E8%B2%B7%E5%A5%BD%E5%B9%BE%E6%AA%94%E5%8D%BB%E5%83%8F%E5%90%8C-%E7%B1%83-%E4%B8%BB%E5%8B%95%E6%96%B0%E5%85%B500430a%E5%88%87%E5%85%A5%E7%BE%8E%E5%8F%B0%E6%97%A5%E9%9F%93ai%E9%8F%88-%E7%A0%B4%E8%A7%A3%E5%8F%B0%E8%82%A1etf%E5%90%8C%E8%B3%AA%E5%8C%96-082058125.html",
@@ -21,6 +53,14 @@
       "tags": []
     },
     {
+      "title": "【盤後焦點】AI伺服器資金轉強，「10檔概念股」強勢上攻！",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xSkNwRF9qLW90ZGo5dzJaMHBXM1dqNlFUelpuRFIwU0hQNExyci1GdEQzRkhnUnZ2ZDJqRHo4ZXcwM2VlY1N2dHJURW5LbEw4SS02enRxenNYc2plUEJaX2ktZk9xZ3YyV3hZRENZV1ZlRnV3a1pxM1dNNUdOUQ?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-25T15:12+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "〈熱門股〉台泥再祭4.3萬張庫藏股護盤 股價帶量收復月線",
       "url": "https://news.cnyes.com/news/id/6704838",
       "source": "鉅亨網",
@@ -29,59 +69,19 @@
       "tags": []
     },
     {
+      "title": "鴻海股價225元休市拚機器人！3天2筆合作2027年量產，AI伺服器外新引擎嗎？",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mN1p6X1I1T29ETS1uNFZEbnlEUXByOTVCNzU4SUVKMktLYlpYZFZuWVVpT2xFWG9MRnNUR2ZfWXh3VlE1SUN1blJUMl9XLXhLR2pfWEU0Q2pMaUgyT3fSAWNBVV95cUxPWGt4R243ZFdmbDVGaWlwZXY5MkF5dVpPcGI5emV5eVJZLWtkYnN5dDNpeWJXaGtscDNxei1uc2JUVHU4ZTlCc09tYjJ0a3FyNGJab3hYeXVEWEtUTktYNHpKZms?oc=5",
+      "source": "vocus.cc",
+      "published": "2026-12-25T13:18+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "環球晶明年展望超預期、外銷訂單連22紅、台灣11月失業率3.31% 本周大事回顧",
       "url": "https://news.cnyes.com/news/id/6704416",
       "source": "鉅亨網",
       "published": "2026-12-25T12:10+08:00",
       "summary": "環球晶周一(21日)召開股臨會，董事長徐秀蘭表示，明年展望超越原先預期；經濟部周二(22日)公布11月外銷訂單金額達1309.8億元，連4個月超越千億美元，連22紅；主計總處周三(23日)公布台灣11月失業率為3.31%，創近26年同期新低",
-      "tags": []
-    },
-    {
-      "title": "台積電高層用真金白銀表態！5名董事、副總及家屬砸逾4,400萬買股",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%AB%98%E5%B1%A4%E7%94%A8%E7%9C%9F%E9%87%91%E7%99%BD%E9%8A%80%E8%A1%A8%E6%85%8B-5%E5%90%8D%E8%91%A3%E4%BA%8B-%E5%89%AF%E7%B8%BD%E5%8F%8A%E5%AE%B6%E5%B1%AC%E7%A0%B8%E9%80%BE4-400%E8%90%AC%E8%B2%B7%E8%82%A1-034018405.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-25T11:40+08:00",
-      "summary": "[Newtalk新聞] 市場對 AI 投資放緩及美國晶片出口管制的疑慮升溫，台積電（2330）股價近期震盪加劇，公司內部人及其家屬卻逆勢加碼。根據美國證券交易委員會（SEC）申報資料，11 月以來，台",
-      "tags": []
-    },
-    {
-      "title": "川普將簽晶片出口管制法案 分析師：對台積電影響有限 留意台廠客戶結構",
-      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%B0%87%E7%B0%BD%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%B0%8D%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BD%B1%E9%9F%BF%E6%9C%89%E9%99%90-%E7%95%99%E6%84%8F%E5%8F%B0%E5%BB%A0%E5%AE%A2%E6%88%B6%E7%B5%90%E6%A7%8B-024607268.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-25T10:46+08:00",
-      "summary": "美國總統川普（Donald Trump）24日表示，很快將簽署晶片出口管制法案，以加強限制中國取得美國的先進人工智慧（AI）晶片。分析師指出，對台積電等以美系客戶為主的業者直接影響有限，應關注中國與東",
-      "tags": []
-    },
-    {
-      "title": "〈熱門股〉奧義賽博-KY創樂搭資安順風車 周漲幅逾4成",
-      "url": "https://news.cnyes.com/news/id/6704500",
-      "source": "鉅亨網",
-      "published": "2026-12-25T10:30+08:00",
-      "summary": "資安業者奧義賽博-KY創(7823-TW)近期積極打入無人機防禦市場，且旗下100%持股子公司奧義智慧更獲政府補助款3000萬元，將依規定認列為業外收入，後市發展受到投資人關注，本周股價狂飆46%，回升至2月上旬掛牌創新板的價位。 奧義智慧",
-      "tags": []
-    },
-    {
-      "title": "台灣之光再創紀錄！聯發科蔡力行奪《經濟學人》全球CEO第4名",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E4%B9%8B%E5%85%89%E5%86%8D%E5%89%B5%E7%B4%80%E9%8C%84-%E8%81%AF%E7%99%BC%E7%A7%91%E8%94%A1%E5%8A%9B%E8%A1%8C%E5%A5%AA-%E7%B6%93%E6%BF%9F%E5%AD%B8%E4%BA%BA-%E5%85%A8%E7%90%83ceo%E7%AC%AC4%E5%90%8D-022900560.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-25T10:29+08:00",
-      "summary": "聯發科技副董事長暨執行長蔡力行榮獲《經濟學人》2026年全球最佳CEO評選第4名，憑藉卓越股東報酬與AI策略轉型備受肯定。聯發科市值在2026年突破2000億美元，品牌價值更躍升「台灣最佳國際品牌」第",
-      "tags": []
-    },
-    {
-      "title": "Anthropic、Meta瘋狂掃描實體書訓練AI！亞洲狂買逾850噸 南韓、日本、台灣出版業掀採購潮",
-      "url": "https://news.cnyes.com/news/id/6704414",
-      "source": "鉅亨網",
-      "published": "2026-12-25T10:00+08:00",
-      "summary": "Anthropic、Meta大買實體書做AI訓練，切除書脊掃描後銷毀原書，衝擊二手書與出版供應鏈。 Anthropic代號Project Panama，自南韓、日本、台灣累計買逾850噸圖書；Meta截至2025年10月稱已購/訂239萬冊",
-      "tags": []
-    },
-    {
-      "title": "博通傳驗證三星次世代面板級封裝 抗衡台積電產能爭取議價籌碼",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8D%9A%E9%80%9A%E5%82%B3%E9%A9%97%E8%AD%89%E4%B8%89%E6%98%9F%E6%AC%A1%E4%B8%96%E4%BB%A3%E9%9D%A2%E6%9D%BF%E7%B4%9A%E5%B0%81%E8%A3%9D-%E6%8A%97%E8%A1%A1%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%94%A2%E8%83%BD%E7%88%AD%E5%8F%96%E8%AD%B0%E5%83%B9%E7%B1%8C%E7%A2%BC-010334696.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-25T09:03+08:00",
-      "summary": "商傳媒｜吳承岳／台北報導傳出網通晶片大廠博通（Broadcom）正透過南韓三星（Samsung）的產線，驗證次世代 XPU 晶片的面板級封裝技術。投資機構 Wedbush Securities 分析指",
       "tags": []
     }
   ]
