@@ -1,6 +1,6 @@
 {
   "chips": {
-    "time": "2026-12-25T22:44:45+08:00",
+    "time": "2026-12-25T23:07:06+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown",
@@ -9,17 +9,17 @@
     ]
   },
   "news": {
-    "time": "2026-12-25T22:45:05+08:00",
+    "time": "2026-12-25T23:07:29+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-25T22:45:03+08:00",
+    "time": "2026-12-25T23:07:26+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-25T22:44:59+08:00",
+    "time": "2026-12-25T23:07:22+08:00",
     "ok": true,
     "errors": []
   }
