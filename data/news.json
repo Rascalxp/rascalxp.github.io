@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-25T15:01:00+08:00",
+  "updated": "2026-12-25T15:31:00+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "6e2149923b16655a2b4ead59fd50bee12022f225",
+  "candidates_sig": "3f08d32efbb7a1ddfdb689cfd4280fbc938bd828",
   "items": [
     {
-      "title": "「女股神」AI持股大洗牌！輝達遭砍逾4成 台積電獲近2,000萬美元加碼",
+      "title": "「女股神」AI持股大洗牌！砸近2,000萬美元加碼台積電 輝達持股近腰斬",
       "url": "https://tw.news.yahoo.com/%E5%A5%B3%E8%82%A1%E7%A5%9E-ai%E6%8C%81%E8%82%A1%E5%A4%A7%E6%B4%97%E7%89%8C-%E8%BC%9D%E9%81%94%E9%81%AD%E7%A0%8D%E9%80%BE4%E6%88%90-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%8D%B2%E8%BF%912-000%E8%90%AC%E7%BE%8E%E5%85%83%E5%8A%A0%E7%A2%BC-064449741.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-25T14:44+08:00",
-      "summary": "[Newtalk新聞] 在美國國會推動收緊 AI 晶片出口管制，且輝達（NVIDIA）遭信評機構調降信用評等的雙重壓力之際，有「女股神」之稱的美國投資人伍德（Cathie Wood）近期也調整旗下方舟",
+      "published": "2026-12-25T15:15+08:00",
+      "summary": "[Newtalk新聞] 有「女股神」之稱的美國投資人伍德（Cathie Wood）近期調整旗下方舟投資（ARK Invest）的半導體持股配置，短短 8 天內兩度加碼台積電的美國存託憑證（ADR）；與",
+      "tags": []
+    },
+    {
+      "title": "【盤後焦點】AI伺服器資金轉強，「10檔概念股」強勢上攻！",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xSkNwRF9qLW90ZGo5dzJaMHBXM1dqNlFUelpuRFIwU0hQNExyci1GdEQzRkhnUnZ2ZDJqRHo4ZXcwM2VlY1N2dHJURW5LbEw4SS02enRxenNYc2plUEJaX2ktZk9xZ3YyV3hZRENZV1ZlRnV3a1pxM1dNNUdOUQ?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-25T15:12+08:00",
+      "summary": "",
       "tags": []
     },
     {
@@ -18,6 +26,14 @@
       "source": "鉅亨網",
       "published": "2026-12-25T14:07+08:00",
       "summary": "台泥(1101-TW)本周公告再度祭出庫藏股捍衛股價，擬自12月24日至明年2月23日買回4.3萬張，消息激勵下，台泥周四股價走強，上漲3.4%、收24.25元，站回月線之上，成交量也翻倍放大至2.1萬張。 根據台泥公告，此次為第八次買回庫",
+      "tags": []
+    },
+    {
+      "title": "鴻海股價225元休市拚機器人！3天2筆合作2027年量產，AI伺服器外新引擎嗎？",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mN1p6X1I1T29ETS1uNFZEbnlEUXByOTVCNzU4SUVKMktLYlpYZFZuWVVpT2xFWG9MRnNUR2ZfWXh3VlE1SUN1blJUMl9XLXhLR2pfWEU0Q2pMaUgyT3fSAWNBVV95cUxPWGt4R243ZFdmbDVGaWlwZXY5MkF5dVpPcGI5emV5eVJZLWtkYnN5dDNpeWJXaGtscDNxei1uc2JUVHU4ZTlCc09tYjJ0a3FyNGJab3hYeXVEWEtUTktYNHpKZms?oc=5",
+      "source": "vocus.cc",
+      "published": "2026-12-25T13:18+08:00",
+      "summary": "",
       "tags": []
     },
     {
@@ -66,22 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-25T10:29+08:00",
       "summary": "聯發科技副董事長暨執行長蔡力行榮獲《經濟學人》2026年全球最佳CEO評選第4名，憑藉卓越股東報酬與AI策略轉型備受肯定。聯發科市值在2026年突破2000億美元，品牌價值更躍升「台灣最佳國際品牌」第",
-      "tags": []
-    },
-    {
-      "title": "Anthropic、Meta瘋狂掃描實體書訓練AI！亞洲狂買逾850噸 南韓、日本、台灣出版業掀採購潮",
-      "url": "https://news.cnyes.com/news/id/6704414",
-      "source": "鉅亨網",
-      "published": "2026-12-25T10:00+08:00",
-      "summary": "Anthropic、Meta大買實體書做AI訓練，切除書脊掃描後銷毀原書，衝擊二手書與出版供應鏈。 Anthropic代號Project Panama，自南韓、日本、台灣累計買逾850噸圖書；Meta截至2025年10月稱已購/訂239萬冊",
-      "tags": []
-    },
-    {
-      "title": "博通傳驗證三星次世代面板級封裝 抗衡台積電產能爭取議價籌碼",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8D%9A%E9%80%9A%E5%82%B3%E9%A9%97%E8%AD%89%E4%B8%89%E6%98%9F%E6%AC%A1%E4%B8%96%E4%BB%A3%E9%9D%A2%E6%9D%BF%E7%B4%9A%E5%B0%81%E8%A3%9D-%E6%8A%97%E8%A1%A1%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%94%A2%E8%83%BD%E7%88%AD%E5%8F%96%E8%AD%B0%E5%83%B9%E7%B1%8C%E7%A2%BC-010334696.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-25T09:03+08:00",
-      "summary": "商傳媒｜吳承岳／台北報導傳出網通晶片大廠博通（Broadcom）正透過南韓三星（Samsung）的產線，驗證次世代 XPU 晶片的面板級封裝技術。投資機構 Wedbush Securities 分析指",
       "tags": []
     }
   ]
