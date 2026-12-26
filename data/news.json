@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-27T01:38:10+08:00",
+  "updated": "2026-12-27T07:10:58+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "9d2c9b685038821ef945222c0fae5d8b15fd982c",
+  "candidates_sig": "dd7f29169658b160684623ff8d45bad2a7caa033",
   "items": [
+    {
+      "title": "十大投顧看2027台股 盤面五大族群躍主流",
+      "url": "https://tw.news.yahoo.com/%E5%8D%81%E5%A4%A7%E6%8A%95%E9%A1%A7%E7%9C%8B2027%E5%8F%B0%E8%82%A1-%E7%9B%A4%E9%9D%A2%E4%BA%94%E5%A4%A7%E6%97%8F%E7%BE%A4%E8%BA%8D%E4%B8%BB%E6%B5%81-221730141.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-27T06:17+08:00",
+      "summary": "台股2026年在AI需求持續強勁、ETF募集等有利因素推動，行情有望以歷史新高亮麗作收。展望2027年，隨法人圈普遍看好指數將攻破5萬點大關、再創歷史新高，看好AI、生技、重電、鋼鐵、高現金殖利率等族",
+      "tags": []
+    },
+    {
+      "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點",
+      "url": "https://tw.news.yahoo.com/%E5%8D%81%E5%A4%A7%E6%8A%95%E9%A1%A7-%E5%8F%B0%E8%82%A12027%E5%B9%B4%E5%85%88%E6%8A%91%E5%BE%8C%E6%8F%9A-%E6%A8%82%E8%A7%80%E6%83%85%E5%A2%83%E8%A1%9D6%E8%90%AC%E9%BB%9E-221730002.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-27T06:17+08:00",
+      "summary": "台股受惠AI需求強勁，2026年行情有望以歷史新高收官。展望2027年，國內十大投顧認為，在美國經濟維持韌性，消費與AI投資支撐成長下，將是機會與風險並存的一年，普遍預測指數將再創歷史新高，有機會將挑",
+      "tags": []
+    },
+    {
+      "title": "2027大預測》 記憶體飆5倍後恐翻車？半導體大洗牌 誰是下一輪贏家",
+      "url": "https://tw.stock.yahoo.com/news/2027%E5%A4%A7%E9%A0%90%E6%B8%AC-%E8%A8%98%E6%86%B6%E9%AB%94%E9%A3%865%E5%80%8D%E5%BE%8C%E6%81%90%E7%BF%BB%E8%BB%8A-%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%A4%A7%E6%B4%97%E7%89%8C-%E8%AA%B0%E6%98%AF%E4%B8%8B-%E8%BC%AA%E8%B4%8F%E5%AE%B6-220530301.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-27T06:05+08:00",
+      "summary": "2027年將至，全球半導體產業正站上新一輪洗牌關口。在台積電先進製程擴產、聯發科與千金股客製化晶片（ASIC）放量，以及高頻寬記憶體（HBM）高檔續航3股動能帶動下，台灣半導體產值明年估首度跨過10兆",
+      "tags": []
+    },
+    {
+      "title": "AI錢荒》帳上現金逾3.6兆 權王台積電也是台股現金王",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OTXlmN241djBsWktvanJ6UzVLNllPRDMzX2Y4ek1NMHJaMVFZam4tczVCdWJORHpOV2NUS3Z0YlBUUHRiNXhkcTZuWDY?oc=5",
+      "source": "聚財網",
+      "published": "2026-12-27T05:39+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "AI錢荒》自由現金流轉負 台股逾30檔AI股借很大也賺很大",
+      "url": "https://tw.news.yahoo.com/ai%E9%8C%A2%E8%8D%92-%E8%87%AA%E7%94%B1%E7%8F%BE%E9%87%91%E6%B5%81%E8%BD%89%E8%B2%A0-%E5%8F%B0%E8%82%A1%E9%80%BE30%E6%AA%94ai%E8%82%A1%E5%80%9F%E5%BE%88%E5%A4%A7%E4%B9%9F%E8%B3%BA%E5%BE%88%E5%A4%A7-213000700.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-27T05:30+08:00",
+      "summary": "根據二〇二六年前三季台股上市財報，排除併購或金融資產進出造成的統計誤差後，上市電子股中營業現金流轉負或資本支出大於本業現金流入、自由現金流轉負的AI相關供應鏈廠商逾三十檔。但這波現金流缺口並非營運惡化",
+      "tags": []
+    },
+    {
+      "title": "【名師專欄】台股千點洗盤後迎年底封關！下週資金輪動聚焦防疫、金融支付與後量子資安",
+      "url": "https://tw.stock.yahoo.com/news/%E5%90%8D%E5%B8%AB%E5%B0%88%E6%AC%84-%E5%8F%B0%E8%82%A1%E5%8D%83%E9%BB%9E%E6%B4%97%E7%9B%A4%E5%BE%8C%E8%BF%8E%E5%B9%B4%E5%BA%95%E5%B0%81%E9%97%9C-%E4%B8%8B%E9%80%B1%E8%B3%87%E9%87%91%E8%BC%AA%E5%8B%95%E8%81%9A%E7%84%A6%E9%98%B2%E7%96%AB-%E9%87%91%E8%9E%8D%E6%94%AF%E4%BB%98%E8%88%87%E5%BE%8C%E9%87%8F%E5%AD%90%E8%B3%87%E5%AE%89-210530466.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-27T05:05+08:00",
+      "summary": "本周適逢行憲紀念日連假，台股僅有四個交易日，盤勢呈現先攻後震格局。周初大漲逾千點收復月線，惟受美國晶片出口管制升級及輝達信用評等遭調降衝擊，連續兩個交易日重挫逾 2,200 點，24 日則在科技股反彈",
+      "tags": []
+    },
+    {
+      "title": "下周封關倒數4天！別管外資放假 「這6檔題材股」誰能扛跨年？",
+      "url": "https://tw.stock.yahoo.com/news/%E4%B8%8B%E5%91%A8%E5%B0%81%E9%97%9C%E5%80%92%E6%95%B84%E5%A4%A9-%E5%88%A5%E7%AE%A1%E5%A4%96%E8%B3%87%E6%94%BE%E5%81%87-%E9%80%996%E6%AA%94%E9%A1%8C%E6%9D%90%E8%82%A1-%E8%AA%B0%E8%83%BD%E6%89%9B%E8%B7%A8%E5%B9%B4-210530439.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-27T05:05+08:00",
+      "summary": "本周適逢行憲紀念日連假，台股僅有四個交易日，盤勢呈現先攻後震格局。周初大漲逾千點收復月線，惟受美國晶片出口管制升級及輝達信用評等遭調降衝擊，連續兩個交易日重挫逾 2,200 點，24 日則在科技股反彈",
+      "tags": []
+    },
+    {
+      "title": "別只盯台積電！AI商機遍布各地 它掌握全球AI布局",
+      "url": "https://tw.news.yahoo.com/%E5%88%A5%E5%8F%AA%E7%9B%AF%E5%8F%B0%E7%A9%8D%E9%9B%BB-ai%E5%95%86%E6%A9%9F%E9%81%8D%E5%B8%83%E5%90%84%E5%9C%B0-%E5%AE%83%E6%8E%8C%E6%8F%A1%E5%85%A8%E7%90%83ai%E5%B8%83%E5%B1%80-202500237.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-27T04:25+08:00",
+      "summary": "儘管今年全球投資市場歷經不小波動，不過表現相對強勢的台股仍有逾3成的漲幅，以台股為投資範圍的ETF自然成了台灣投資人掌握投資成長機會的首選。截至10月底，在所有台灣ETF受益人當中，台股ETF以1,9",
+      "tags": []
+    },
+    {
+      "title": "陸反制打光通訊台廠 台股元月續低",
+      "url": "https://tw.news.yahoo.com/%E9%99%B8%E5%8F%8D%E5%88%B6%E6%89%93%E5%85%89%E9%80%9A%E8%A8%8A%E5%8F%B0%E5%BB%A0-%E5%8F%B0%E8%82%A1%E5%85%83%E6%9C%88%E7%BA%8C%E4%BD%8E-201000310.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-27T04:10+08:00",
+      "summary": "美國總統川普表態簽署AI晶片管制法案，引發美股英特爾、美光等半導體族群賣壓，台指期夜盤急轉直下，跌299點、38K失守；專家示警，大陸如果以管制稀土、磷化銦出口反制，光通訊供應鏈就要緊張了，最後連美國",
+      "tags": []
+    },
     {
       "title": "2027年算力變現+企業付費成關鍵降本提效4台廠有看頭| 財經焦點",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0ZUpMZDVpRGpkdGpaT2l1Tk1MZWtsVTV4NE5ZZzhRM29NV1IzZkUwcWREWDM4ek1oMmtndjRzSlZhYUpkRDdZbmN1VlMyVU9lSFQ2MUVHaHVIdnBl?oc=5",
       "source": "太報 TaiSounds",
       "published": "2026-12-27T00:30+08:00",
       "summary": "",
-      "tags": []
-    },
-    {
-      "title": "TWNIC報告逾52%民眾使用生成式AI 店家推薦成消費新管道",
-      "url": "https://tw.stock.yahoo.com/news/twnic%E5%A0%B1%E5%91%8A%E9%80%BE52-%E6%B0%91%E7%9C%BE%E4%BD%BF%E7%94%A8%E7%94%9F%E6%88%90%E5%BC%8Fai-%E5%BA%97%E5%AE%B6%E6%8E%A8%E8%96%A6%E6%88%90%E6%B6%88%E8%B2%BB%E6%96%B0%E7%AE%A1%E9%81%93-135551029.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-26T21:55+08:00",
-      "summary": "消費者取得商家資訊與做決策的管道正在發生轉變，生成式 AI 正逐步重塑實體店家的搜尋流量。根據財團法人台灣網路資訊中心（TWNIC）公布的《2026 年度台灣網路報告》，52.45% 的民眾在最近 3",
-      "tags": []
-    },
-    {
-      "title": "台積電產能利用率逼近97%！外媒爆明年Q1先進製程漲價5至10%",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%94%A2%E8%83%BD%E5%88%A9%E7%94%A8%E7%8E%87%E9%80%BC%E8%BF%9197-%E5%A4%96%E5%AA%92%E7%88%86%E6%98%8E%E5%B9%B4q1%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E6%BC%B2%E5%83%B95%E8%87%B310-124100183.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-26T20:41+08:00",
-      "summary": "全球AI熱潮推升資料中心需求，台積電產能利用率飆升至97%逼近滿載。市場傳出，台積電不僅握有定價主導權，最快更將於2027年起調漲先進製程價格5至10%，急單與HPC額外訂單恐加收高額附加費。同時，台",
-      "tags": []
-    },
-    {
-      "title": "外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點",
-      "url": "https://news.cnyes.com/news/id/6705440",
-      "source": "鉅亨網",
-      "published": "2026-12-26T20:10+08:00",
-      "summary": "台積電2026年Q1全球晶圓代工市占72.3%，遠高於三星6.6%，差距65.7個百分點。 AI晶片需求推升先進製程重要性，台積電2奈米、3奈米市占約90%，產線長期滿載。 台積電規劃A16於2027年量產、1.4奈米2028上半年量產，三",
-      "tags": []
-    },
-    {
-      "title": "AI伺服器淪提款機！外資出清「這2檔」6.5萬張 連賣鴻海2週帶走167億元",
-      "url": "https://tw.stock.yahoo.com/news/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%B7%AA%E6%8F%90%E6%AC%BE%E6%A9%9F-%E5%A4%96%E8%B3%87%E5%87%BA%E6%B8%85-%E9%80%992%E6%AA%94-6-5%E8%90%AC%E5%BC%B5-115000030.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-26T19:50+08:00",
-      "summary": "[FTNN新聞網]記者陳献朋／綜合報導台股加權指數本週（12/21~12/24）收在38040.02點，週跌397.36點、跌幅1.03%。根據證交所資料，外資週買超704.85億元，觀察...",
-      "tags": []
-    },
-    {
-      "title": "國巨（2327）財報圖解｜AI 占營收不到兩成，怎麼貢獻了約一半的季增額？",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsa0hVaFRVLTh2SW5VczFEd2gtdWR5TnhMUHBLT3Y3b3M0clRyc1NRN29FREhCdzlLREg1ZW1fVlFpVzVOUDBSakJ1MnhsaXNWSHY4Z1ZHbEg4azNUanfSAWNBVV95cUxQbVNqYlYycmNVR19VLXFEc1l6R3pOQU43NVFYbFp1YmU0MF9hTWFld2JNWno3TnI4cTBCbUQ1eXA2bzg0RWo1QVBVM0FHcDV2eEd2dDR5Rzg1TmJZOVc5WkhuTHc?oc=5",
-      "source": "vocus.cc",
-      "published": "2026-12-26T19:30+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "日本151.7兆日圓預算案！2027年AI投資潮，台股迎來新商機，還是資金撤退潮？",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HVC03NTZ5c0RWNlRKWWVNT1p1aXdleUoxcEFkUURoR0lIbkhtdGx3bWkwbW5hb2EtS3A2amgzNldzZWRwZzllSDNXUEtkVXpkVDNKQ0RzbUFYZkY4V3fSAWNBVV95cUxOeW8xUGltUm5DUy1hcm0zZjJyWEpVaHNoMVZieU90aFJmRURrMXRCdXJINlNYanRFMGlucTRwZ2VDU2thT2JUaWdISG9YYnJCWjlLeGhCekpWekUzNWx4RHN3NTA?oc=5",
-      "source": "vocus.cc",
-      "published": "2026-12-26T19:14+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台灣DRAM出口墨西哥暴增！AI伺服器重塑北美供應鏈，記憶體價格飆漲300%",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPcjZtT3p0MjFvN3VwbkptNGlpZnFXQ1hYZEpvek42WXFqZXNuajdVa3QzV1pxZVJiTE9pZ3BtWmFPM2pTSlBjal80TXU5STlnOVh4VjlIbkRUeTdqeUZHNnJacGtNMFlrODFXbzIzaXk5Rm1HZ0pEUmdEcjVLOThIcnhzbWFUM0owdHU5eWtnSWZNZlplWmhyQVkwS2pyRFQyUDEwWEt1MlFqSGNfeFp3QTc0Q2JCczRrU3Z0ZmJRUHlSSExHRmJiUDV5bGhrOFBtVW51UGJqR29reVpRVGFlNHY0bDZnLW00ZEpWbVIybGVjMlgtU0VYdTh2MTU4TUh0aUtnZDBPTHQ1WTlLdkxLc1pmNERMb2lZM0lYTmtUaHJQVmd6R0dKNHdhakNwWm0yV3E0R1FUUU4wb1BycWNfY2VoR1F3cFRIZWhsV1ZjS3hjQi1oVndtYjZMaEJOV1ZsNUNmeEY3ejJ3U09KQUd3R3NaSUJpalFmVXZqNXFkNmtRQkFrcm04MlNKZ1V1Yzlzb2NVRjhpeFR6dw?oc=5",
-      "source": "Yahoo新聞",
-      "published": "2026-12-26T19:10+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "高階載板大缺貨！輝達攜手景碩、博通新加坡廠提前開幕 4台廠加速擴產",
-      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxQWmFzM2JFNHRjVGxHSUltYWdtd1JhM0lLbDJzZ1U4Wkh0WF9JZ2VpaTVUV2hCQTFUaDRHNG5CTnpzNWM4UXh5aFdiRC11U2poY3pOeWFUdElaM3VONnBzY0hFSmtGWTU3bEVUdEF0QUFRYnh6NXFJdEMwa3JpcmlaVzA0OGlNYzR0YmVXLWd6MHJzTDBuNTZmdjN6cmVuZXVIcTk1YlJCVkxKZTM5RWlGV1RBdmltT1lmUlZQT2I3ZG00d2dRY2FFcU9fWDE4UFl5ZHNGUnlJbUt4dy10UVlDSFVKNkJ4dEtxTjM2cnFEX0ExYjJ0Tmh6QW5mTXFJdUpTenhUTTEtenRBY1FLdUNrVWlWZW5pR2Y0NWhSZ1VDSmdIZnRaQm1xSUloblZkSG1yVDJIQWRaeldrRmd2a0NFUGZlRkl0S3RlZkxyeWNIbzZzM0ZmSTBaS2FJV3ZQeWNqeXlSOGZnN3ZXMjZpWS1xSXlxaXZVMGNXOUh4SnhUY1JfVjVCU2ZtY2xEa2xaR3NpbFZOUXlpUFB3eHlFRVBNVlhNU2NsS0p5Y2lKMTBiU0xpMkd5cnZ4TmJhQmw?oc=5",
-      "source": "Yahoo股市",
-      "published": "2026-12-26T18:50+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台股回血驚險守住38K 不敗教主點名封關前行情「看它」",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%9B%9E%E8%A1%80%E9%A9%9A%E9%9A%AA%E5%AE%88%E4%BD%8F38k-%E4%B8%8D%E6%95%97%E6%95%99%E4%B8%BB%E9%BB%9E%E5%90%8D%E5%B0%81%E9%97%9C%E5%89%8D%E8%A1%8C%E6%83%85-%E7%9C%8B%E5%AE%83-101300523.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-26T18:13+08:00",
-      "summary": "台股本週震盪，24日回彈收在38040.02點。達人陳重銘分析，外資買超後將進入聖誕長假，年底行情關鍵在於投信動向，若投信轉為買方則年底作帳行情有戲。此外，美國晶片管制法案將簽署恐令AI股波動，提醒投",
       "tags": []
     }
   ]
