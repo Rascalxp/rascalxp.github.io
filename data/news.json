@@ -1,9 +1,57 @@
 {
-  "updated": "2026-12-28T02:00:13+08:00",
+  "updated": "2026-12-28T07:11:03+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "6ebb8369d7e7ebe61d2f1bd13f9adf932b0a42c6",
+  "candidates_sig": "7f8fed7c20ca52bb51c3f8c2a55949c50fd439d7",
   "items": [
+    {
+      "title": "代理式AI擴張行動網路流量 進補台廠16檔",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MM3hwZjFJdjNlY2M1OFRfYWdQejdRX1EtcjYzRjY4c0pKYUV4SmRuRW9SVmc2RmdqV2pTME9nRkdUZHdTNkY5LW0zaw?oc=5",
+      "source": "三立新聞",
+      "published": "2026-12-28T06:47+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "CES展下月6日登場 聚焦五大技術 點亮鴻海、上銀等台廠",
+      "url": "https://tw.news.yahoo.com/ces%E5%B1%95%E4%B8%8B%E6%9C%886%E6%97%A5%E7%99%BB%E5%A0%B4-%E8%81%9A%E7%84%A6%E4%BA%94%E5%A4%A7%E6%8A%80%E8%A1%93-%E9%BB%9E%E4%BA%AE%E9%B4%BB%E6%B5%B7-%E4%B8%8A%E9%8A%80%E7%AD%89%E5%8F%B0%E5%BB%A0-223144058.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-28T06:31+08:00",
+      "summary": "2027年美國消費性電子展（CES 2027）將於美西時間2027年1月6日至9日在拉斯維加斯登場，主題為「Age of Intelligence（智慧時代）」，聚焦AI、機器人、數位健康、智慧移動和",
+      "tags": []
+    },
+    {
+      "title": "【盤前】川普傳將簽AI晶片管制法！台指期跌299點 台股反彈恐遇亂流",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E5%82%B3%E5%B0%87%E7%B0%BDai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95-%E5%8F%B0%E6%8C%87%E6%9C%9F%E8%B7%8C299%E9%BB%9E-%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E6%81%90%E9%81%87%E4%BA%82%E6%B5%81-222600687.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-28T06:26+08:00",
+      "summary": "在美中貿易休戰再延長六個月激勵下，美股三大指數周四（24日）同步收高，費半翻黑，台指期夜盤跌299點，外資買超253億元，台股開盤恐承壓。",
+      "tags": []
+    },
+    {
+      "title": "〈台股盤前要聞〉外資續買253億元連2買、技嘉董座葉培城：明年業績維持高成長",
+      "url": "https://news.cnyes.com/news/id/6705937",
+      "source": "鉅亨網",
+      "published": "2026-12-28T05:10+08:00",
+      "summary": "台股盤前要聞 1.台股24日反彈上漲768.89點，站回38000點關卡，其中，外資再買253億元、連2買，但 台指期 貨淨空單增加1467口，來到9.94萬口。現股方面，外資大買群益臺灣加權正2、元大台灣50正2共逾7.5萬張。 2.板卡",
+      "tags": []
+    },
+    {
+      "title": "美環保禁令元旦上路 台廠迎散熱新局",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfTWhLc0tPMDI3MVNmcmpjR0lTWm13WWxBWHdTcFJscVhTX0dwaHV2WVRoLUlkY21YcnZOb0RNVXd5bEIwbERNbEdyZUdBWlkydk94YnVrUUJXNXhPOEVhRUtYUU5kX1h0c3g0?oc=5",
+      "source": "中時新聞網",
+      "published": "2026-12-28T04:10+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "就市論勢／資安、太空算力概念股可留意| 股市要聞| 股市",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Da3BqLUZTQkVRcTFmZENLeWFfMktzd0RtQUV4LWM1OTNxRWlQdWRCT3ZmWFNIYWNXMDFMdHRsWFV2TFJFX3d5d3lueDhmS29t?oc=5",
+      "source": "UDN",
+      "published": "2026-12-28T00:58+08:00",
+      "summary": "",
+      "tags": []
+    },
     {
       "title": "川普將簽晶片法案、台股四萬年線難回！ 法人:CSP開始鬆動、中性看台股了",
       "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%B0%87%E7%B0%BD%E6%99%B6%E7%89%87%E6%B3%95%E6%A1%88-%E5%8F%B0%E8%82%A1%E5%9B%9B%E8%90%AC%E5%B9%B4%E7%B7%9A%E9%9B%A3%E5%9B%9E-%E6%B3%95%E4%BA%BA-csp%E9%96%8B%E5%A7%8B%E9%AC%86%E5%8B%95-%E4%B8%AD%E6%80%A7%E7%9C%8B%E5%8F%B0%E8%82%A1%E4%BA%86-163000214.html",
@@ -34,54 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-28T00:00+08:00",
       "summary": "台股2026年進入年底假期行情，隨著聖誕節、元旦及農曆春節接連到來，市場交易量能逐漸萎縮，指數短線也可能陷入震盪整理。不過，展望2027年，外資對台股後市仍相當樂觀。分析師蔡明翰在節目《股市先修班》中",
-      "tags": []
-    },
-    {
-      "title": "台股還能V轉？國安基金銀彈翻倍 郭哲榮點名飆股「五虎將」",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%82%84%E8%83%BDv%E8%BD%89-%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E9%8A%80%E5%BD%88%E7%BF%BB%E5%80%8D-%E9%83%AD%E5%93%B2%E6%A6%AE%E9%BB%9E%E5%90%8D%E9%A3%86%E8%82%A1-%E4%BA%94%E8%99%8E%E5%B0%87-150600155.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-27T23:06+08:00",
-      "summary": "分析師郭哲榮看好台股元旦連假後將迎來V型反轉，指出外資連兩天買超357億元，且國安基金修法擴大借款上限，利多支撐下預期將現紅包行情。全球狂搶AI算力，泡沫化疑慮純屬杞人憂天。他點名ASIC、被動元件、",
-      "tags": []
-    },
-    {
-      "title": "目標價300元！「半導體設備廠」EPS上看20元 台積電CoWoS加持訂單翻倍毛利率飆50%",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2d3RtTmNOMUNrYU9KbzdzZEtnMzByMkdwQWVOWVVrT2UzUVFtSWdzc05GbGU4QUo2bWhjOTNaRk5oMDloeTNZM2QtUQ?oc=5",
-      "source": "FTNN 新聞網",
-      "published": "2026-12-27T23:00+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "AI伺服器同步勁揚！「這檔」大漲8.41%、神達連7漲 國家隊3天卻砍3檔近8千張提領33.7億元",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPYVJEV2dLcVpERjVlVWtMQWgwMXhSZE5XaFJ0emp1ZkNXOE0wYk42dlg3THpmNXVXZUYwS2dUbmhZUDd3RTlnTmo0Rncxa3ZwRFpsSVFHN0NBRDlkYUVrN3RaV3BENjcxRFViRjgtRTBuLVZJY1p1WmkwbVNSRThWNWlNZU5pXzUyVXNTdkFwSEhCZmNEeF94c1pZeUc1NGtoa094cTBpQWVxVUtrazJJbElIRlkyUG5yTTQ0SlhHT1hjbjZNczhkY25aODRzU0dRTWREbVJSVkE4a3JpWmpkQ1oxdndfYktXVUhpdFpOT0ZrcXJfRm9zM21OMWVRRUtJVTB6c3lUckdOYjNjZV94SzBjRVRBcG1VY0d0Qw?oc=5",
-      "source": "Yahoo股市",
-      "published": "2026-12-27T22:20+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "美國擴大AI晶片管制法案 郭明錤示警台股2大未爆彈",
-      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E6%93%B4%E5%A4%A7ai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E9%83%AD%E6%98%8E%E9%8C%A4%E7%A4%BA%E8%AD%A6%E5%8F%B0%E8%82%A12%E5%A4%A7%E6%9C%AA%E7%88%86%E5%BD%88-134746670.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-27T21:47+08:00",
-      "summary": "美國國會通過《2026年出口管制現代化法案》（S.6088），進一步加強對AI晶片、半導體設備及雲端算力的管制，川普（Donald Trump）已表態將簽署此法案。知名分析師郭明錤指出，此舉象徵川普對",
-      "tags": []
-    },
-    {
-      "title": "盯緊IP與CoWoS就夠了？台積電穩坐王座下一輪這3檔誰最補- 財經",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5Uk9xY3BBSHlGTHV4LWtWVXRvWEhXaFlGSDZTajBFZnFkRjZtSHc4QUVjbFhWRmZfZXpINHdFcVN3S3d2Z2hpNVNabko1SmJ4a0Jval9mekMyTmpteHNNRkpoYWJqTUFMZU1mOUVn?oc=5",
-      "source": "中時新聞網",
-      "published": "2026-12-27T20:30+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "【首席分析師追蹤報告】暉盛-創(7730)：ABF乾式蝕刻切入AI載板，2027年同業綠地產能開出為主要變數",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oYkJrQTNOdGx4NkZySi12Znl6RjBrSFhKMGNzZm5JRDdzWXpOaE1NaE1keEpla0pXMjVBSDB6bUxiZjJfd2lJbHBZNmZiXzluWlpIZW44SnExUmpDOVHSAWNBVV95cUxOdVRSVHVQMVFaOFJTSVc1V0JKSGMwMDh3bmcwU3hnb3RZWkhsUnQyS1owVkFBd2YzS0R2VXhNUnB1U1NueXVSWVozMDNJLUhUaU90R2xiRERBSWZjeFo3T25JYkE?oc=5",
-      "source": "vocus.cc",
-      "published": "2026-12-27T19:38+08:00",
-      "summary": "",
       "tags": []
     }
   ]
