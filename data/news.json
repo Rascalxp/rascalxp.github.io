@@ -1,9 +1,65 @@
 {
-  "updated": "2026-12-27T07:10:58+08:00",
+  "updated": "2026-12-27T10:28:06+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "dd7f29169658b160684623ff8d45bad2a7caa033",
+  "candidates_sig": "9a86c6f9e7febc2f79d8337e090736d2cf6fd946",
   "items": [
+    {
+      "title": "奇鋐、雙鴻ASIC產品加速出貨 Q4與明年營運看增",
+      "url": "https://news.cnyes.com/news/id/6705010",
+      "source": "鉅亨網",
+      "published": "2026-12-27T10:10+08:00",
+      "summary": "奇鋐、雙鴻受GPU穩健出貨與ASIC出貨加速帶動，第四季營運看增。 奇鋐第四季營收季增雙位數，且明年ASIC營收貢獻將超越GPU。 雙鴻本月ASIC營收比重估20%至30%，明年新專案加入後ASIC將過半並超越GPU。",
+      "tags": []
+    },
+    {
+      "title": "AI股誰被錯殺？分析師點名8檔「骨折價」跨年潛力股欣興、高力、雙鴻等都入列- 證券",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uRnRscnlidWJhNzJOWWU1RnprRjAxZGZBUXoyaTVENFFGUXM4VGtwdjlaeHlJbEMwalc3UGJNU2EzMnFHWDlPMFlGTHNnYkc2S0Z5ZkV2SmFqNlhzYkkw?oc=5",
+      "source": "工商時報",
+      "published": "2026-12-27T09:35+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "AI需求引爆晶圓代工市場！Counterpoint：2026年營收估增37%、台積電包辦Q4近9成新增營收",
+      "url": "https://news.cnyes.com/news/id/6705457",
+      "source": "鉅亨網",
+      "published": "2026-12-27T09:10+08:00",
+      "summary": "Counterpoint預估2026年全球純晶圓代工市場營收達2,360億美元，年增37%，台積電貢獻近9成新增營收。 台積電第三季營收年增41%至467億美元，市占率達75%，CoWoS產能仍是AI出貨瓶頸。 AI帶動先進封裝、矽光子及設",
+      "tags": []
+    },
+    {
+      "title": "網通產業迎OCS全光交換器升級潮 智邦、啓碁搶先卡位",
+      "url": "https://news.cnyes.com/news/id/6704499",
+      "source": "鉅亨網",
+      "published": "2026-12-27T09:00+08:00",
+      "summary": "AI資料中心傳輸速率升至1.6T、3.2T，OCS接棒CPO與矽光子成網通新升級題材。 花旗估2030年全球商用OCS市場110億美元；Cignal AI、Lumentum也上修商用需求展望。 台廠智邦、啟碁積極布局全光交換；但放量仍待雲端",
+      "tags": []
+    },
+    {
+      "title": "不只CoWoS！台積電下一代封裝拚2028年量產 弘塑、萬潤等22檔概念股一次看",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLcV80LS1tM2FGYXhKOXZaeFF5MjNBRmwzeUY3M204MHpGVVJiRnFNd3pCMDMwdVpwUXFlQ2t1dGdaODhmQm5KR2IyYw?oc=5",
+      "source": "FTNN 新聞網",
+      "published": "2026-12-27T08:20+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "高息成長股跌出好價值！ETF大換股：聚焦AI伺服器、記憶體及電子通路族群| 雜誌",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sNjBwVWJaZVhjaDQ0YUl3LXhxMkJwWmlaWFR1R05ybjBGOEw0MExBZjgtbU9QQ2RwczA3c2JXa3VHN0lSdC14d1BzcHVDVV9Z?oc=5",
+      "source": "UDN",
+      "published": "2026-12-27T07:36+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "台積電CoWoS下一棒來了！群創、采鈺、弘塑…官股盤點22檔CoPoS概念股1次看",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBcowos%E4%B8%8B-%E6%A3%92%E4%BE%86%E4%BA%86-%E7%BE%A4%E5%89%B5-%E9%87%87%E9%88%BA-%E5%BC%98%E5%A1%91-224530219.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-27T06:45+08:00",
+      "summary": "隨著AI晶片運算效能不斷提升，單一封裝內整合的晶粒（Chiplet）及高頻寬記憶體（HBM）數量持續增加，現行CoWoS先進封裝技術面臨尺寸限制，促使台積電(2330)朝面板級先進封裝CoPoS（Ch",
+      "tags": []
+    },
     {
       "title": "十大投顧看2027台股 盤面五大族群躍主流",
       "url": "https://tw.news.yahoo.com/%E5%8D%81%E5%A4%A7%E6%8A%95%E9%A1%A7%E7%9C%8B2027%E5%8F%B0%E8%82%A1-%E7%9B%A4%E9%9D%A2%E4%BA%94%E5%A4%A7%E6%97%8F%E7%BE%A4%E8%BA%8D%E4%B8%BB%E6%B5%81-221730141.html",
@@ -26,62 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-27T06:05+08:00",
       "summary": "2027年將至，全球半導體產業正站上新一輪洗牌關口。在台積電先進製程擴產、聯發科與千金股客製化晶片（ASIC）放量，以及高頻寬記憶體（HBM）高檔續航3股動能帶動下，台灣半導體產值明年估首度跨過10兆",
-      "tags": []
-    },
-    {
-      "title": "AI錢荒》帳上現金逾3.6兆 權王台積電也是台股現金王",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OTXlmN241djBsWktvanJ6UzVLNllPRDMzX2Y4ek1NMHJaMVFZam4tczVCdWJORHpOV2NUS3Z0YlBUUHRiNXhkcTZuWDY?oc=5",
-      "source": "聚財網",
-      "published": "2026-12-27T05:39+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "AI錢荒》自由現金流轉負 台股逾30檔AI股借很大也賺很大",
-      "url": "https://tw.news.yahoo.com/ai%E9%8C%A2%E8%8D%92-%E8%87%AA%E7%94%B1%E7%8F%BE%E9%87%91%E6%B5%81%E8%BD%89%E8%B2%A0-%E5%8F%B0%E8%82%A1%E9%80%BE30%E6%AA%94ai%E8%82%A1%E5%80%9F%E5%BE%88%E5%A4%A7%E4%B9%9F%E8%B3%BA%E5%BE%88%E5%A4%A7-213000700.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-27T05:30+08:00",
-      "summary": "根據二〇二六年前三季台股上市財報，排除併購或金融資產進出造成的統計誤差後，上市電子股中營業現金流轉負或資本支出大於本業現金流入、自由現金流轉負的AI相關供應鏈廠商逾三十檔。但這波現金流缺口並非營運惡化",
-      "tags": []
-    },
-    {
-      "title": "【名師專欄】台股千點洗盤後迎年底封關！下週資金輪動聚焦防疫、金融支付與後量子資安",
-      "url": "https://tw.stock.yahoo.com/news/%E5%90%8D%E5%B8%AB%E5%B0%88%E6%AC%84-%E5%8F%B0%E8%82%A1%E5%8D%83%E9%BB%9E%E6%B4%97%E7%9B%A4%E5%BE%8C%E8%BF%8E%E5%B9%B4%E5%BA%95%E5%B0%81%E9%97%9C-%E4%B8%8B%E9%80%B1%E8%B3%87%E9%87%91%E8%BC%AA%E5%8B%95%E8%81%9A%E7%84%A6%E9%98%B2%E7%96%AB-%E9%87%91%E8%9E%8D%E6%94%AF%E4%BB%98%E8%88%87%E5%BE%8C%E9%87%8F%E5%AD%90%E8%B3%87%E5%AE%89-210530466.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-27T05:05+08:00",
-      "summary": "本周適逢行憲紀念日連假，台股僅有四個交易日，盤勢呈現先攻後震格局。周初大漲逾千點收復月線，惟受美國晶片出口管制升級及輝達信用評等遭調降衝擊，連續兩個交易日重挫逾 2,200 點，24 日則在科技股反彈",
-      "tags": []
-    },
-    {
-      "title": "下周封關倒數4天！別管外資放假 「這6檔題材股」誰能扛跨年？",
-      "url": "https://tw.stock.yahoo.com/news/%E4%B8%8B%E5%91%A8%E5%B0%81%E9%97%9C%E5%80%92%E6%95%B84%E5%A4%A9-%E5%88%A5%E7%AE%A1%E5%A4%96%E8%B3%87%E6%94%BE%E5%81%87-%E9%80%996%E6%AA%94%E9%A1%8C%E6%9D%90%E8%82%A1-%E8%AA%B0%E8%83%BD%E6%89%9B%E8%B7%A8%E5%B9%B4-210530439.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-27T05:05+08:00",
-      "summary": "本周適逢行憲紀念日連假，台股僅有四個交易日，盤勢呈現先攻後震格局。周初大漲逾千點收復月線，惟受美國晶片出口管制升級及輝達信用評等遭調降衝擊，連續兩個交易日重挫逾 2,200 點，24 日則在科技股反彈",
-      "tags": []
-    },
-    {
-      "title": "別只盯台積電！AI商機遍布各地 它掌握全球AI布局",
-      "url": "https://tw.news.yahoo.com/%E5%88%A5%E5%8F%AA%E7%9B%AF%E5%8F%B0%E7%A9%8D%E9%9B%BB-ai%E5%95%86%E6%A9%9F%E9%81%8D%E5%B8%83%E5%90%84%E5%9C%B0-%E5%AE%83%E6%8E%8C%E6%8F%A1%E5%85%A8%E7%90%83ai%E5%B8%83%E5%B1%80-202500237.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-27T04:25+08:00",
-      "summary": "儘管今年全球投資市場歷經不小波動，不過表現相對強勢的台股仍有逾3成的漲幅，以台股為投資範圍的ETF自然成了台灣投資人掌握投資成長機會的首選。截至10月底，在所有台灣ETF受益人當中，台股ETF以1,9",
-      "tags": []
-    },
-    {
-      "title": "陸反制打光通訊台廠 台股元月續低",
-      "url": "https://tw.news.yahoo.com/%E9%99%B8%E5%8F%8D%E5%88%B6%E6%89%93%E5%85%89%E9%80%9A%E8%A8%8A%E5%8F%B0%E5%BB%A0-%E5%8F%B0%E8%82%A1%E5%85%83%E6%9C%88%E7%BA%8C%E4%BD%8E-201000310.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-27T04:10+08:00",
-      "summary": "美國總統川普表態簽署AI晶片管制法案，引發美股英特爾、美光等半導體族群賣壓，台指期夜盤急轉直下，跌299點、38K失守；專家示警，大陸如果以管制稀土、磷化銦出口反制，光通訊供應鏈就要緊張了，最後連美國",
-      "tags": []
-    },
-    {
-      "title": "2027年算力變現+企業付費成關鍵降本提效4台廠有看頭| 財經焦點",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0ZUpMZDVpRGpkdGpaT2l1Tk1MZWtsVTV4NE5ZZzhRM29NV1IzZkUwcWREWDM4ek1oMmtndjRzSlZhYUpkRDdZbmN1VlMyVU9lSFQ2MUVHaHVIdnBl?oc=5",
-      "source": "太報 TaiSounds",
-      "published": "2026-12-27T00:30+08:00",
-      "summary": "",
       "tags": []
     }
   ]
