@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-28T20:57:31+08:00",
+  "updated": "2026-12-29T01:43:32+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "a1d6ddc7c29ed31054a25240157eb722a456d6ef",
+  "candidates_sig": "b8304e1f51448088216a7df047db6a5866802f79",
   "items": [
     {
-      "title": "台股跌破3萬8！郭哲榮拉單槓請罪 曝明年第一季行情喊話「逢低布局」",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E7%A0%B43%E8%90%AC8-%E9%83%AD%E5%93%B2%E6%A6%AE%E6%8B%89%E5%96%AE%E6%A7%93%E8%AB%8B%E7%BD%AA-%E6%9B%9D%E6%98%8E%E5%B9%B4%E7%AC%AC-%E5%AD%A3%E8%A1%8C%E6%83%85%E5%96%8A%E8%A9%B1-%E9%80%A2%E4%BD%8E%E5%B8%83%E5%B1%80-122100278.html",
+      "title": "台股失守3萬8！專家示警明年行情「大好大壞」 AI獲利爆發時間點曝光",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%B1%E5%AE%883%E8%90%AC8-%E5%B0%88%E5%AE%B6%E7%A4%BA%E8%AD%A6%E6%98%8E%E5%B9%B4%E8%A1%8C%E6%83%85-%E5%A4%A7%E5%A5%BD%E5%A4%A7%E5%A3%9E-ai%E7%8D%B2%E5%88%A9%E7%88%86%E7%99%BC%E6%99%82%E9%96%93%E9%BB%9E%E6%9B%9D%E5%85%89-163000641.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-28T20:21+08:00",
-      "summary": "台股今（28）日下跌169.68點、量縮至5,283.6億元創今年次低量。摩爾投顧投資長郭哲榮在節目開場拉單槓請罪，解析美軍打擊古巴與晶片管制法案影響，並引述孫正義AI理論及2000年來Q1高勝率，喊",
+      "published": "2026-12-29T00:30+08:00",
+      "summary": "今（28）日台股大盤盤中震盪達1012.55點；低檔買盤湧入收斂跌勢，終場下跌169點收在3萬7870點，3萬8關卡再度失守。對此，淡大財金系兼任副教授李魁榮今（28）日於節目《財經一路發》中表示，今",
       "tags": []
     },
     {
-      "title": "人形機器人估1.1年回本！缺工潮下，2間台廠走出不同商機-蔡誠圃",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNWItX2hoekVfZzRheXRqckcyeUhDN3loU3d0UFdEaEd1YmhEQWxuLVJsT1NSMFFzSVRPRDhxb1FPY0dvOHdxTlk4R3FlbVBXQ0JpXzE5RVR2bHhQa1p1UnV6eG4zOGw5WnFOdHkydlJPbUl5UU9BTFhXLUtTa200TQ?oc=5",
+      "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
+      "url": "https://news.cnyes.com/news/id/6707111",
+      "source": "鉅亨網",
+      "published": "2026-12-29T00:00+08:00",
+      "summary": "美國推 ECMA 限制中國AI晶片與設備，北京警告將反制，稀土供應恐成中方籌碼 ZeroHedge推演4種極端情境：稀土禁運、設備管制、貿易休戰破局與台海升級，恐衝擊供應鏈與市場",
+      "tags": []
+    },
+    {
+      "title": "輝達由賣轉租，台積電反而受惠？汎銓柳紀綸看Google、Apple自研ASIC，投片案有望增加",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E7%94%B1%E8%B3%A3%E8%BD%89%E7%A7%9F-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8F%8D%E8%80%8C%E5%8F%97%E6%83%A0-%E6%B1%8E%E9%8A%93%E6%9F%B3%E7%B4%80%E7%B6%B8%E7%9C%8Bgoogle-apple%E8%87%AA%E7%A0%94asic-%E6%8A%95%E7%89%87%E6%A1%88%E6%9C%89%E6%9C%9B%E5%A2%9E%E5%8A%A0-151856589.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-28T23:18+08:00",
+      "summary": "美國加強AI晶片出口及算力管制，輝達（NVIDIA）也準備調整對區域型雲端業者的商業模式，從出售AI系統轉向保留設備所有權。市場憂心相關變化可能衝擊台灣半導體供應鏈，汎銓（6830）董事長柳紀綸今（2",
+      "tags": []
+    },
+    {
+      "title": "CES 2027》鴻海旗下富智康秀L4自駕車通訊技術！多數據機跨電信商切換，搶攻新一代車用電子架構",
+      "url": "https://tw.news.yahoo.com/ces-2027-%E9%B4%BB%E6%B5%B7%E6%97%97%E4%B8%8B%E5%AF%8C%E6%99%BA%E5%BA%B7%E7%A7%80l4%E8%87%AA%E9%A7%95%E8%BB%8A%E9%80%9A%E8%A8%8A%E6%8A%80%E8%A1%93-%E5%A4%9A%E6%95%B8%E6%93%9A%E6%A9%9F%E8%B7%A8%E9%9B%BB%E4%BF%A1%E5%95%86%E5%88%87%E6%8F%9B-%E6%90%B6%E6%94%BB%E6%96%B0-151443377.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-28T23:14+08:00",
+      "summary": "當汽車邁向更高等級的自動駕駛，除了車載算力，如何維持車輛對外通訊的可靠性，也成為車用電子廠商的技術課題。鴻海（2317）旗下富智康（2038.HK）今（28）日宣布，將於2027年1月6日至9日參加美",
+      "tags": []
+    },
+    {
+      "title": "黃欽勇：台灣擁最佳生態系 在未來10年還是全世界最關鍵角色",
+      "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E6%AC%BD%E5%8B%87-%E5%8F%B0%E7%81%A3%E6%93%81%E6%9C%80%E4%BD%B3%E7%94%9F%E6%85%8B%E7%B3%BB-%E5%9C%A8%E6%9C%AA%E4%BE%8610%E5%B9%B4%E9%82%84%E6%98%AF%E5%85%A8%E4%B8%96%E7%95%8C%E6%9C%80%E9%97%9C%E9%8D%B5%E8%A7%92%E8%89%B2-150143278.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-28T23:01+08:00",
+      "summary": "（中央社記者張建中新竹2026年12月28日電）研調機構DIGITIMES董事長黃欽勇表示，在AI時代，誰能夠用最快的速度滿足客戶快速的需求，誰就可能是贏家，台灣正好擁有這樣的角色。台灣擁有最好的生態",
+      "tags": []
+    },
+    {
+      "title": "【股癌觀測】先進封裝大換代來了！台積電 (2330) CoPoS 多廠測試曝光，一表看懂台廠設備與材料突圍關鍵。",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Pc1BoamU0cU02U2lOblNTQTYtdVc1Y2tiYTVNbU1vT0o0UHM0MnlwdUxQT2xWaDFzMzBZRmpVQVJTV05vRVZKSTVxSkY0RUhzZ1FjUU9Ed0lxbWN2dlHSAWNBVV95cUxNeXhYQ0dtT21NQlFzUlU0RjVLUmJ0dk1PQklDeDJTRGRpUnRDT3REOVBUdXlvdmlpWUVwYkVNSE5RcS01TVpxRVVrWXR6eDR4WVBoLURPUzhYRXVnU1htM2ZhMWM?oc=5",
+      "source": "vocus.cc",
+      "published": "2026-12-28T22:57+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "快訊／美軍空襲古巴震撼美股！四大指數全開黑「費半跌1%、輝達挫2%」 台積電ADR、聯電ADR齊跌",
+      "url": "https://tw.stock.yahoo.com/news/%E5%BF%AB%E8%A8%8A-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4%E9%9C%87%E6%92%BC%E7%BE%8E%E8%82%A1-%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E9%96%8B%E9%BB%91-%E8%B2%BB%E5%8D%8A%E8%B7%8C1-%E8%BC%9D%E9%81%94%E6%8C%AB2-145100104.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-28T22:51+08:00",
+      "summary": "[FTNN新聞網]記者薛明峻／台北報導美國周一對古巴發動精確打擊，加劇了年底最後一個交易周的政治緊張局勢，布蘭特原油期貨漲幅回吐，比特幣與黃金期貨也同步...",
+      "tags": []
+    },
+    {
+      "title": "【即時新聞】微軟(MSFT)執行長示警AI支出狂潮，輝達(NVDA)等概念股面臨獲利考驗",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRlZ5VTFjODIyZGxFX2RIQnVaN2gxVlRhWFBGSzVPaUZETVgzVDVBR2ppZ1BnMkF5bDc5RFM5cGRQbnlRbmhsQlhyTGtZYWZZNnVlNnRZcTB1UGd1X0R3czNnZXQ2RXRoY2ZRdV9UaEhhVFNwbWNseGxCMHR2Q3BnNExVMk02aXRLNWx6cWo1aEU?oc=5",
       "source": "CMoney投資網誌",
-      "published": "2026-12-28T18:23+08:00",
+      "published": "2026-12-28T22:06+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "股價還能再衝？總經學家揭AI產業現狀：對輝達、台積電有信心",
-      "url": "https://tw.news.yahoo.com/%E8%82%A1%E5%83%B9%E9%82%84%E8%83%BD%E5%86%8D%E8%A1%9D-%E7%B8%BD%E7%B6%93%E5%AD%B8%E5%AE%B6%E6%8F%ADai%E7%94%A2%E6%A5%AD%E7%8F%BE%E7%8B%80-%E5%B0%8D%E8%BC%9D%E9%81%94-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%9C%89%E4%BF%A1%E5%BF%83-101900787.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-28T18:19+08:00",
-      "summary": "針對市場對AI產業前景的擔憂，經濟學家吳嘉隆撰文指出AI正處於產業革命第一階段，強調基礎建設投資與算力需求是基於未來想像。他以台積電股價為例，說明資產估值應看遠景而非眼前數字。隨著大企業與市場競爭加劇",
-      "tags": []
-    },
-    {
-      "title": "仁寶與台大成立聯合研發中心 深化量子關鍵技術布局",
-      "url": "https://news.cnyes.com/news/id/6706723",
-      "source": "鉅亨網",
-      "published": "2026-12-28T17:58+08:00",
-      "summary": "仁寶與台大電資學院成立「仁寶台大聯合研發中心」，聚焦量子計算、量子通訊、cryo-CMOS與HPC-AI-QPU異質混合運算。 中心採「科研-工程-量產」轉化機制，目標將原型導入企業級資料中心，強化台灣量子供應鏈地位。",
-      "tags": []
-    },
-    {
-      "title": "機器人走路是基本！ 馬斯克點名最難「是這關」 9台廠全力拚卡位",
-      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQRUMxRzliZHB4VGlBQkhjSDFWZmt2OHRCWjVLZGFpUlNPZ0dnNXdSRzNQNGZFZ1gxWEw3Mm1fell0OEtkN0UtRG5RM1llUnlDSXNQVjdHMmZ0ZEw2ekpBVlNoTGd5eDZicmQ1QnVVSERCT0g1c1lsWURUZnVCYUc5cmpIMWZuZEJSYk9tZUNpV0J6aGZrOXJwQUsyWW1sUUxPajVuMGN6RjAwQlVEN2w3ZkJSdGxGbDVzay1HeFNCc0RNT1hOVjV5RkV1Nnk0SkN2T0dyZWZpdUhzcjNKWnhEN2FlcTJEc1djT05NSEZYSElQT1YxNVAxNV9ORnhPdHM3UC00SE1GYmlBZm5NMkhHS1U2U3R4OTNPSjk3ZTJlUm5YRW5URWZ1aTMxMDY1MTZLMTdwcFdZYUFPUzNSR0JCOXpPODd0SldlS0hLQXk2RTkxZ2JkOG83d2VQZlNBOHhuU0twdF9mQ0lrRHY4Y2pHbVc5cGNTWFJIeVJ4RGF1ZWNCUWM2V085Y3hkR3c?oc=5",
+      "title": "獲利年增394%照砍！富喬股價近腰斬「連6天挫20%」淪弱勢股王 AI散熱、無人機概念股也慘跌",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNSlhCaVNNejMxUnNfS01XZWdUWkp4eTRLT2twN0FYZHduaE1NaDhEM2lzdTY2eVFoOEFpZms1VkZYQzJuMlFtdEwtNWhqTnJwTEN0dzljVHY4VTUyR0pYanI3M1E4SjdmX3p2ajZMOVlTek1OaklaS0RpUTc4RUZSNDAyUWVwOU1sYXoyd3F6OWt2VUtsbmNwcVZEVE5xVGVLSnZtZFpWZ3dfbkY3bjJjQ0FfRUFGOXRaNVFMYlVLZ2lLTXJxd1J3aUFOdmQ5VDZ3dFZZeTVUTS1CaG4tcmZBczRRcHdaTXhmVloyMno5Qk5NU25CQmtNSTZ4aGJJZzhGMmNKc1AxMjdKZG1MYWJXMjl5LXREWnY3SGl1U2l3N2ZBZkw4bGI2SV9zNVVEMldzN0ZsZmItbG12Sy11VEd6V3pRWlljSjEzdnpIMWlCdjUyQV9JV3U2Nk83ZEtiS0hYcnVBNg?oc=5",
       "source": "Yahoo股市",
-      "published": "2026-12-28T17:54+08:00",
+      "published": "2026-12-28T22:00+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "跨年封關倒數計時、資安漲多整理、網通及機器人接棒大漲",
-      "url": "https://news.cnyes.com/news/id/6706681",
-      "source": "鉅亨網",
-      "published": "2026-12-28T17:45+08:00",
-      "summary": "台股盤中一度跌831點、終場跌169點收37,870點，量縮震盪回檔但站回10日線，低檔承接力道浮現。 2027年AI仍是成長引擎，關注資安、機器人、網通與AI應用，市場將轉向獲利與產業升級輪動。",
-      "tags": []
-    },
-    {
-      "title": "Vera Rubin與客製化晶片 帶動台灣AI伺服器大廠2027年成長",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DQkdqYktkRTlQWE1mdWt1ZGttRVNSSS1xd2ZmMzR3MGVUejJCeHREUm9lSUF4TVNqcVladUg5dl9ua3hfNWZSSWRNVlpEQQ?oc=5",
-      "source": "TVBS新聞",
-      "published": "2026-12-28T17:26+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "川普不簽署AI法案利多卻下跌，台股何時止跌？ 觀察兩關鍵！!",
-      "url": "https://news.cnyes.com/news/id/6706657",
-      "source": "鉅亨網",
-      "published": "2026-12-28T17:11+08:00",
-      "summary": "川普對AI晶片法案未簽署也未否決，若國會休會滿10天法案將自動生效，但後續執行細則可降低管制力道。 台股盤中跌831點、收37,870點，成交5,283億元；觀察外資買超與期指空單回補，並待月線連3天站穩確認底部。",
-      "tags": []
-    },
-    {
-      "title": "封關倒數！台股千點震盪不怕？機器人股逆勢創高！202五大主流產業曝光！",
-      "url": "https://news.cnyes.com/news/id/6706654",
-      "source": "鉅亨網",
-      "published": "2026-12-28T17:11+08:00",
-      "summary": "台股開低走低收37870.34點，盤中震盪逾千點；外資連3買、三大法人合計買超26.31億元。 佳能再創高，與宏羚取得誠雲科技約32%股權跨足資安；台積電、鴻海、聯發科短線受政策與營運變數影響。",
-      "tags": []
-    },
-    {
-      "title": "台股跌出黃金坑？女股神出手了",
-      "url": "https://news.cnyes.com/news/id/6706592",
-      "source": "鉅亨網",
-      "published": "2026-12-28T16:25+08:00",
-      "summary": "台股封關倒數，28日盤中高低震幅逾千點；外資回補、融資未大增，籌碼結構改善，修正有望進入尾聲。 川普對美國晶片管制法案採不簽署也不否決，市場憂政策不確定；資金回補AI龍頭，伍德買進台積電ADR。",
+      "title": "台股V轉誰最棒？22檔強者恆強 17檔急起直追",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1v%E8%BD%89%E8%AA%B0%E6%9C%80%E6%A3%92-22%E6%AA%94%E5%BC%B7%E8%80%85%E6%81%86%E5%BC%B7-17%E6%AA%94%E6%80%A5%E8%B5%B7%E7%9B%B4%E8%BF%BD-133500023.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-28T21:35+08:00",
+      "summary": "台股28日開低走高V轉翻紅，盤面呈現強勢續強與落後補漲格局。網通、工業電腦、機器人及生技等22檔個股維持強勢表態；而前波修正較深的AI伺服器、散熱、半導體廠務等17檔則力圖追趕。封關前最後交易日的強弱",
       "tags": []
     }
   ]
