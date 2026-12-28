@@ -7,7 +7,7 @@
     "close": 37870.34,
     "change_pct": -0.45
   },
-  "total_value": 491748252802,
+  "total_value": 497764740778,
   "prev_total_value": 544929739653,
   "sectors": [
     {
@@ -16,8 +16,8 @@
       "change_pct": 1.58,
       "value": 13562773690,
       "prev_value": 10223113146,
-      "share": 2.76,
-      "share_change": 0.88,
+      "share": 2.72,
+      "share_change": 0.85,
       "count": 22,
       "up": 4,
       "down": 17,
@@ -126,10 +126,10 @@
       "name": "光電",
       "index_close": 51.89,
       "change_pct": 0.97,
-      "value": 19173066354,
+      "value": 19200061554,
       "prev_value": 16164463848,
-      "share": 3.9,
-      "share_change": 0.93,
+      "share": 3.86,
+      "share_change": 0.89,
       "count": 68,
       "up": 15,
       "down": 51,
@@ -220,7 +220,7 @@
           "close": 29.9,
           "change": -0.5,
           "change_pct": -1.64,
-          "value": 1341124843,
+          "value": 1368120043,
           "limit_up": false
         },
         {
@@ -350,10 +350,10 @@
       "name": "電子零組件",
       "index_close": 555.44,
       "change_pct": 0.27,
-      "value": 96823574146,
+      "value": 97667524146,
       "prev_value": 111221353448,
-      "share": 19.69,
-      "share_change": -0.72,
+      "share": 19.62,
+      "share_change": -0.79,
       "count": 105,
       "up": 28,
       "down": 75,
@@ -361,7 +361,7 @@
         "code": "3037",
         "name": "欣興",
         "change_pct": -1.43,
-        "value_share": 13.3
+        "value_share": 13.2
       },
       "top": [
         {
@@ -426,7 +426,7 @@
           "close": 3185.0,
           "change": -65.0,
           "change_pct": -2.0,
-          "value": 9594082075,
+          "value": 10438032075,
           "limit_up": false
         },
         {
@@ -462,10 +462,10 @@
       "name": "通信網路",
       "index_close": 230.79,
       "change_pct": 0.14,
-      "value": 36925678816,
+      "value": 37001998816,
       "prev_value": 44810762873,
-      "share": 7.51,
-      "share_change": -0.71,
+      "share": 7.43,
+      "share_change": -0.79,
       "count": 46,
       "up": 10,
       "down": 33,
@@ -518,7 +518,7 @@
           "close": 1635.0,
           "change": 45.0,
           "change_pct": 2.83,
-          "value": 6861220080,
+          "value": 6937540080,
           "limit_up": false
         }
       ],
@@ -538,7 +538,7 @@
           "close": 1635.0,
           "change": 45.0,
           "change_pct": 2.83,
-          "value": 6861220080,
+          "value": 6937540080,
           "limit_up": false
         },
         {
@@ -574,10 +574,10 @@
       "name": "電腦及週邊設備",
       "index_close": 376.83,
       "change_pct": -0.12,
-      "value": 42354270361,
+      "value": 42569912361,
       "prev_value": 45985239750,
-      "share": 8.61,
-      "share_change": 0.17,
+      "share": 8.55,
+      "share_change": 0.11,
       "count": 63,
       "up": 14,
       "down": 46,
@@ -585,7 +585,7 @@
         "code": "3017",
         "name": "奇鋐",
         "change_pct": 4.73,
-        "value_share": 24.2
+        "value_share": 24.1
       },
       "top": [
         {
@@ -621,7 +621,7 @@
           "close": 250.5,
           "change": 9.5,
           "change_pct": 3.94,
-          "value": 3229228902,
+          "value": 3254051902,
           "limit_up": false
         },
         {
@@ -650,7 +650,7 @@
           "close": 1585.0,
           "change": -90.0,
           "change_pct": -5.37,
-          "value": 4462654685,
+          "value": 4548079685,
           "limit_up": false
         },
         {
@@ -668,7 +668,7 @@
           "close": 215.5,
           "change": 0.5,
           "change_pct": 0.23,
-          "value": 3351212456,
+          "value": 3386472456,
           "limit_up": false
         },
         {
@@ -677,7 +677,7 @@
           "close": 250.5,
           "change": 9.5,
           "change_pct": 3.94,
-          "value": 3229228902,
+          "value": 3254051902,
           "limit_up": false
         }
       ]
@@ -800,7 +800,7 @@
       "change_pct": -0.13,
       "value": 1267007036,
       "prev_value": 1076027037,
-      "share": 0.26,
+      "share": 0.25,
       "share_change": 0.06,
       "count": 41,
       "up": 9,
@@ -910,10 +910,10 @@
       "name": "半導體",
       "index_close": 1301.71,
       "change_pct": -0.34,
-      "value": 144134681985,
+      "value": 148664458480,
       "prev_value": 151183598808,
-      "share": 29.31,
-      "share_change": 1.57,
+      "share": 29.87,
+      "share_change": 2.12,
       "count": 97,
       "up": 13,
       "down": 78,
@@ -921,7 +921,7 @@
         "code": "2330",
         "name": "台積電",
         "change_pct": 0.0,
-        "value_share": 27.1
+        "value_share": 27.5
       },
       "top": [
         {
@@ -977,7 +977,7 @@
           "close": 2120.0,
           "change": 0.0,
           "change_pct": 0.0,
-          "value": 39098177830,
+          "value": 40952143831,
           "limit_up": false
         },
         {
@@ -986,7 +986,7 @@
           "close": 3475.0,
           "change": -40.0,
           "change_pct": -1.14,
-          "value": 19745171140,
+          "value": 20181221634,
           "limit_up": false
         },
         {
@@ -1004,7 +1004,7 @@
           "close": 6025.0,
           "change": -420.0,
           "change_pct": -6.52,
-          "value": 10691494735,
+          "value": 10781724735,
           "limit_up": false
         },
         {
@@ -1100,7 +1100,7 @@
       "change_pct": -0.37,
       "value": 470916631,
       "prev_value": 666742042,
-      "share": 0.1,
+      "share": 0.09,
       "share_change": -0.03,
       "count": 7,
       "up": 2,
@@ -1306,8 +1306,8 @@
       "change_pct": -0.48,
       "value": 6063812127,
       "prev_value": 6050312791,
-      "share": 1.23,
-      "share_change": 0.12,
+      "share": 1.22,
+      "share_change": 0.11,
       "count": 28,
       "up": 4,
       "down": 24,
@@ -1418,8 +1418,8 @@
       "change_pct": -0.55,
       "value": 4489404707,
       "prev_value": 4462006300,
-      "share": 0.91,
-      "share_change": 0.09,
+      "share": 0.9,
+      "share_change": 0.08,
       "count": 5,
       "up": 2,
       "down": 3,
@@ -1615,8 +1615,8 @@
       "change_pct": -0.61,
       "value": 33737551362,
       "prev_value": 25262347022,
-      "share": 6.86,
-      "share_change": 2.22,
+      "share": 6.78,
+      "share_change": 2.14,
       "count": 47,
       "up": 16,
       "down": 27,
@@ -1821,8 +1821,8 @@
       "change_pct": -0.75,
       "value": 1417751589,
       "prev_value": 1481572488,
-      "share": 0.29,
-      "share_change": 0.02,
+      "share": 0.28,
+      "share_change": 0.01,
       "count": 31,
       "up": 7,
       "down": 20,
@@ -1931,9 +1931,9 @@
       "name": "其他",
       "index_close": 252.31,
       "change_pct": -0.79,
-      "value": 1894248807,
+      "value": 1905161488,
       "prev_value": 1884794035,
-      "share": 0.39,
+      "share": 0.38,
       "share_change": 0.04,
       "count": 51,
       "up": 12,
@@ -1942,7 +1942,7 @@
         "code": "8033",
         "name": "雷虎",
         "change_pct": -1.49,
-        "value_share": 31.8
+        "value_share": 31.6
       },
       "top": [
         {
@@ -2260,7 +2260,7 @@
       "change_pct": -0.99,
       "value": 1450867409,
       "prev_value": 1543392304,
-      "share": 0.3,
+      "share": 0.29,
       "share_change": 0.01,
       "count": 41,
       "up": 9,
@@ -2473,10 +2473,10 @@
       "name": "電機機械",
       "index_close": 455.09,
       "change_pct": -1.37,
-      "value": 21924908506,
+      "value": 21963388506,
       "prev_value": 25973328806,
-      "share": 4.46,
-      "share_change": -0.31,
+      "share": 4.41,
+      "share_change": -0.35,
       "count": 48,
       "up": 15,
       "down": 30,
@@ -2484,7 +2484,7 @@
         "code": "2049",
         "name": "上銀",
         "change_pct": -2.53,
-        "value_share": 27.9
+        "value_share": 27.8
       },
       "top": [
         {
@@ -2587,8 +2587,8 @@
       "change_pct": -1.38,
       "value": 9921192966,
       "prev_value": 18699024220,
-      "share": 2.02,
-      "share_change": -1.41,
+      "share": 1.99,
+      "share_change": -1.44,
       "count": 21,
       "up": 4,
       "down": 16,
@@ -2697,10 +2697,10 @@
       "name": "金融保險",
       "index_close": 2897.21,
       "change_pct": -1.49,
-      "value": 22916627205,
+      "value": 22933727205,
       "prev_value": 35689077914,
-      "share": 4.66,
-      "share_change": -1.89,
+      "share": 4.61,
+      "share_change": -1.94,
       "count": 31,
       "up": 3,
       "down": 27,
@@ -2708,7 +2708,7 @@
         "code": "2891",
         "name": "中信金",
         "change_pct": -1.24,
-        "value_share": 34.2
+        "value_share": 34.1
       },
       "top": [
         {
@@ -2812,7 +2812,7 @@
       "value": 288133674,
       "prev_value": 235614941,
       "share": 0.06,
-      "share_change": 0.02,
+      "share_change": 0.01,
       "count": 15,
       "up": 3,
       "down": 9,
@@ -2921,10 +2921,10 @@
       "name": "生技醫療",
       "index_close": 94.27,
       "change_pct": -1.74,
-      "value": 9750873287,
+      "value": 9990873287,
       "prev_value": 12319077129,
-      "share": 1.98,
-      "share_change": -0.28,
+      "share": 2.01,
+      "share_change": -0.25,
       "count": 61,
       "up": 22,
       "down": 37,
@@ -2932,7 +2932,7 @@
         "code": "6446",
         "name": "藥華藥",
         "change_pct": 0.35,
-        "value_share": 53.4
+        "value_share": 52.1
       },
       "top": [
         {
@@ -3001,21 +3001,21 @@
           "limit_up": false
         },
         {
+          "code": "6919",
+          "name": "康霈*",
+          "close": 73.9,
+          "change": -6.8,
+          "change_pct": -8.43,
+          "value": 787279559,
+          "limit_up": false
+        },
+        {
           "code": "6472",
           "name": "保瑞",
           "close": 372.0,
           "change": -8.5,
           "change_pct": -2.23,
           "value": 734552853,
-          "limit_up": false
-        },
-        {
-          "code": "6919",
-          "name": "康霈*",
-          "close": 73.9,
-          "change": -6.8,
-          "change_pct": -8.43,
-          "value": 547279559,
           "limit_up": false
         },
         {
@@ -3035,8 +3035,8 @@
       "change_pct": -3.64,
       "value": 863782080,
       "prev_value": 1523565816,
-      "share": 0.18,
-      "share_change": -0.1,
+      "share": 0.17,
+      "share_change": -0.11,
       "count": 11,
       "up": 2,
       "down": 9,
@@ -3118,7 +3118,7 @@
       "name": "油電燃氣",
       "index_close": 99.94,
       "change_pct": -3.66,
-      "value": 1606048630,
+      "value": 1623360230,
       "prev_value": 3335114805,
       "share": 0.33,
       "share_change": -0.29,
@@ -3129,7 +3129,7 @@
         "code": "6505",
         "name": "台塑化",
         "change_pct": -4.31,
-        "value_share": 55.0
+        "value_share": 55.5
       },
       "top": [
         {
@@ -3147,7 +3147,7 @@
           "close": 73.3,
           "change": -3.3,
           "change_pct": -4.31,
-          "value": 882895595,
+          "value": 900207195,
           "limit_up": false
         }
       ],
@@ -3158,7 +3158,7 @@
           "close": 73.3,
           "change": -3.3,
           "change_pct": -4.31,
-          "value": 882895595,
+          "value": 900207195,
           "limit_up": false
         },
         {
@@ -3205,8 +3205,8 @@
       "change_pct": -4.94,
       "value": 4205662460,
       "prev_value": 7599424919,
-      "share": 0.86,
-      "share_change": -0.54,
+      "share": 0.84,
+      "share_change": -0.55,
       "count": 11,
       "up": 1,
       "down": 10,
@@ -3317,8 +3317,8 @@
       "change_pct": -5.12,
       "value": 10192661968,
       "prev_value": 10829824551,
-      "share": 2.07,
-      "share_change": 0.09,
+      "share": 2.05,
+      "share_change": 0.06,
       "count": 13,
       "up": 4,
       "down": 9,
@@ -3424,5 +3424,5 @@
       ]
     }
   ],
-  "updated": "2026-12-28T15:01:18+08:00"
+  "updated": "2026-12-28T20:10:59+08:00"
 }
