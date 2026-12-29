@@ -1,9 +1,73 @@
 {
-  "updated": "2026-12-30T03:53:21+08:00",
+  "updated": "2026-12-30T07:10:56+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "a4ecc34e4d2042bd3323bd21f0352791f8d30893",
+  "candidates_sig": "77ba3852eee19c1ecb9e56ec56cd5ade8080cc06",
   "items": [
+    {
+      "title": "《紐時》：川普空襲古巴 向台灣釋出令人不安的訊號",
+      "url": "https://news.cnyes.com/news/id/6708524",
+      "source": "鉅亨網",
+      "published": "2026-12-30T06:50+08:00",
+      "summary": "川普稱台灣屬中國、推「唐羅主義」空襲古巴，遭指恐削弱美國協防台灣嚇阻力，讓習近平加大施壓空間 專家憂北京趁川普任內加強軍事威嚇、孤立台灣並施壓擱置140億美元軍售；賴清德強調台灣在AI供應鏈的重要性",
+      "tags": []
+    },
+    {
+      "title": "SK海力士封裝新單 台積電快到手",
+      "url": "https://tw.news.yahoo.com/sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E5%B0%81%E8%A3%9D%E6%96%B0%E5%96%AE-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BF%AB%E5%88%B0%E6%89%8B-224637127.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T06:46+08:00",
+      "summary": "SK海力士布局新一代sHBM技術，由於SK海力士並無先進邏輯晶圓代工產線，未來sHBM要將記憶體堆疊在高階GPU上時，須仰賴台積電進行異質整合封裝，業界看好台積電可望拿下封裝訂單。",
+      "tags": []
+    },
+    {
+      "title": "中華郵政要加碼台股300億 明年鎖定AI、高息股布局",
+      "url": "https://tw.news.yahoo.com/%E4%B8%AD%E8%8F%AF%E9%83%B5%E6%94%BF%E8%A6%81%E5%8A%A0%E7%A2%BC%E5%8F%B0%E8%82%A1300%E5%84%84-%E6%98%8E%E5%B9%B4%E9%8E%96%E5%AE%9Aai-%E9%AB%98%E6%81%AF%E8%82%A1%E5%B8%83%E5%B1%80-224128464.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T06:41+08:00",
+      "summary": "中華郵政昨（29）日指出，受惠AI熱潮，今年投資台股報酬率預估38%，史上新高。展望2027年，中華郵政規劃加碼台股300億元，同步增加債券投資約500億元，整體投資布局以國內市場為優先，台股持續鎖定",
+      "tags": []
+    },
+    {
+      "title": "台股開盤不妙？美股四大指數全收黑 台指期夜盤重挫",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E4%B8%8D%E5%A6%99-%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E6%94%B6%E9%BB%91-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E9%87%8D%E6%8C%AB-224014068.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T06:40+08:00",
+      "summary": "即時中心／陳奕劭報導市場對AI交易的擔憂拖累了科技巨頭股，加上美國國債殖利率上升與近期美國對古巴的軍事打擊，美股週二（29日）微幅走跌。受行情影響，台指期夜盤今（30）日下跌370點、收38,709點",
+      "tags": []
+    },
+    {
+      "title": "【盤前】資安風暴延燒費半跌近2%！台指夜盤跌370點 台股反彈遇逆風",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%B3%87%E5%AE%89%E9%A2%A8%E6%9A%B4%E5%BB%B6%E7%87%92%E8%B2%BB%E5%8D%8A%E8%B7%8C%E8%BF%912-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E8%B7%8C370%E9%BB%9E-%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E9%81%87%E9%80%86%E9%A2%A8-222700374.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T06:27+08:00",
+      "summary": "AI資安風暴、美債殖利率攀升，美股四大指數收黑，台指期夜盤跌370點，外資買超224億元，台股今（30）日力拚延續反彈。",
+      "tags": []
+    },
+    {
+      "title": "美晶片法將上路 經長龔明鑫：影響「中性」、廠商成本恐增加",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%99%B6%E7%89%87%E6%B3%95%E5%B0%87%E4%B8%8A%E8%B7%AF-%E7%B6%93%E9%95%B7%E9%BE%94%E6%98%8E%E9%91%AB-%E5%BD%B1%E9%9F%BF-%E4%B8%AD%E6%80%A7-%E5%BB%A0%E5%95%86%E6%88%90%E6%9C%AC%E6%81%90%E5%A2%9E%E5%8A%A0-221549533.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T06:15+08:00",
+      "summary": "經濟部長龔明鑫29日於廣播節目專訪中指出，美國晶片法案將於2027年1月2日生效，對台灣整體影響「中性」，且AI趨勢不減，訂單將會持續；但他也坦言，對廠商而言，可能會增加查證程序的成本。另外，龔明鑫表",
+      "tags": []
+    },
+    {
+      "title": "台積電傳明年漲價10%！輝達、超微、蘋果誰埋單？外媒點名真正苦主",
+      "url": "https://news.cnyes.com/news/id/6708504",
+      "source": "鉅亨網",
+      "published": "2026-12-30T06:10+08:00",
+      "summary": "台積電傳 2027年Q1 調漲先進製程5%至10%，HPC超出預訂產能將另收附加費 傳產能利用率達97%，漲價可望抵銷海外擴廠成本；輝達較能轉嫁，超微與蘋果壓力較大",
+      "tags": []
+    },
+    {
+      "title": "【即時新聞】AI概念股WhiteFiber(WYFI)單日重挫逾10%，轉型與融資風險浮現引發拋售潮！-川爺講美股",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdTQtVElYOTB4dkdoTFNzRzIwU0dLTlNjVndiZldsandRV2psVnJEd2ZYX3pWdkliWG14cmNqQWYwYVBRbkF0NklaOTZ3MllKSHBPZVFCcV9ySE5RNF9rcnJ1NmNrZ2VDcldIUE1WZGlhY1k5TDFQUEJMV25TdGNoNnNwaw?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-30T06:05+08:00",
+      "summary": "",
+      "tags": []
+    },
     {
       "title": "本益比剩12倍！台股評價回到疫情級低檔 它布局中小AI更有彈性",
       "url": "https://tw.news.yahoo.com/%E6%9C%AC%E7%9B%8A%E6%AF%94%E5%89%A912%E5%80%8D-%E5%8F%B0%E8%82%A1%E8%A9%95%E5%83%B9%E5%9B%9E%E5%88%B0%E7%96%AB%E6%83%85%E7%B4%9A%E4%BD%8E%E6%AA%94-%E5%AE%83%E5%B8%83%E5%B1%80%E4%B8%AD%E5%B0%8Fai%E6%9B%B4%E6%9C%89%E5%BD%88%E6%80%A7-193500349.html",
@@ -18,70 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2026-12-30T00:56+08:00",
       "summary": "受到人工智慧（AI）產業疑慮、美股下跌等因素影響，台股在第4季呈現大幅修正後震盪反彈的態勢，更跌破4萬點。面對年底行情，仲英財富分析師陳唯泰在接受節目《財經一路發》專訪時表示，雖然成交量沒有顯著變化，",
-      "tags": []
-    },
-    {
-      "title": "台股封關到數！兩大利空夾擊鈍化 目光請看明年CES和GTC",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%88%B0%E6%95%B8-%E5%85%A9%E5%A4%A7%E5%88%A9%E7%A9%BA%E5%A4%BE%E6%93%8A%E9%88%8D%E5%8C%96-%E7%9B%AE%E5%85%89%E8%AB%8B%E7%9C%8B%E6%98%8E%E5%B9%B4ces%E5%92%8Cgtc-163002633.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T00:30+08:00",
-      "summary": "2026年台股最後兩個交易日，美國古巴劍拔奴張，AI晶片新管制。國泰證期顧拆解兩大國際利空，古巴並非主要產油國，對全球能源供給衝擊有限，晶片管制的舊利空逐漸鈍化，年底量縮容易放大震盪，但不代表基本面反",
-      "tags": []
-    },
-    {
-      "title": "美國管制後ASIC出貨超車GPU 台廠3雄受惠",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44ejJMbHRRLWZjN2oyaGZESUhvUDlfX3U3ZTg3Nmt6d1BwYVpNa09zdmRSUzFFelhXM003OV9VNTFmdDEyMFRvRTRDRQ?oc=5",
-      "source": "三立新聞",
-      "published": "2026-12-30T00:07+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台積電被勒索集團點名「倒數10天」 超微、日月光同登名單",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%A2%AB%E5%8B%92%E7%B4%A2%E9%9B%86%E5%9C%98%E9%BB%9E%E5%90%8D-%E5%80%92%E6%95%B810%E5%A4%A9-%E8%B6%85%E5%BE%AE-%E6%97%A5%E6%9C%88%E5%85%89%E5%90%8C%E7%99%BB%E5%90%8D%E5%96%AE-160605873.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T00:06+08:00",
-      "summary": "晶圓代工龍頭台積電再傳資安警訊。國際勒索軟體組織「The Gentlemen」28日在其網站上將台積電列為受害者，並掛出約10天的倒數計時器，疑似暗示將公開手中資料。不過，該組織至今沒有提出任何入侵證",
-      "tags": []
-    },
-    {
-      "title": "快訊／美股開盤費半、那指、台積電ADR小跌 台指期夜盤39K拉鋸戰",
-      "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E7%BE%8E%E8%82%A1%E9%96%8B%E7%9B%A4%E8%B2%BB%E5%8D%8A-%E9%82%A3%E6%8C%87-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%B0%8F%E8%B7%8C-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A439k%E6%8B%89%E9%8B%B8%E6%88%B0-144500926.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-29T22:45+08:00",
-      "summary": "今日台股收漲，反彈續航力備受關注。國際與地緣政治方面，美古衝突升溫並宣布斷交，美國晶片出口管制法案預計2027年上路，中國動向引發關注。美國11月貿易逆差創歷史新高，主因AI基礎建設推升進口。個股方面",
-      "tags": []
-    },
-    {
-      "title": "2027 記憶體概念股有哪些？美光財報後為何重挫？DRAM、HBM、NAND、NOR產業鏈與投資重點一次看！",
-      "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxOYmRpeDlMM1NmV19VUTc5dTkxSGRrS0tTSmtrRnhpTDQyTGtIMThtb1EyRFRoSjE2eHBXajBUUVQtRC1uVmt1UzBXRnROZlUyekpmd1NQaHZJNzdkcmd5ZHVYQW9EYmFRdWdabFNCOGIwNjczak5QdDUyLUQ0UzhnTjRrUGZHWDNUUjdYRnFzUENtYWdnaFB4UFc5U2pvMEFRcTZzMFFib2tOSFhaeFI4ZFI4dnAtcnlfNnpJY2J4eUtHMVZNQ1EzNVBDZmRYcEJjd3pSenJaUkdDRlM0Rm1mUTBwbkZkTjFTYzd0d0s5ckloRHNzZnBnMlNLQm9xTk9wUG40YlJ2MUlxc2tOQU1FYkdsRnV3UEV5eUJtaHh4MGtuSmx6aWVOcGNscXlrM3dLWG14NFVwVjJKdTBmeklaQjVPOHdrcGRBRThDYzlsaVhwb3hWcjdkTHFZYmE2SXk1SGpyTW1vZ29OeS1xV0pUNU10WDJmR0gtV1NycDhLMzVjRnRVYVlWejRybTJCajIzZVNLYW84VFJzYmJXX0l6WUZkQ0VZNzBDUVdidU9VRFQ0cmlaY25EWHljWkVkNXA4VDRsSDY4LVAxQkZaRzFyUy0ybFVSbTBhRHJwaWU3b0EtX3BsOC0wM1I3cXdGNFlhc1NRZG5NcmR4dw?oc=5",
-      "source": "永豐金證券",
-      "published": "2026-12-29T22:03+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "台積電驚傳遭駭客鎖定！囂張放10天倒數計時器 超微、日月光也上榜",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A9%9A%E5%82%B3%E9%81%AD%E9%A7%AD%E5%AE%A2%E9%8E%96%E5%AE%9A-%E5%9B%82%E5%BC%B5%E6%94%BE10%E5%A4%A9%E5%80%92%E6%95%B8%E8%A8%88%E6%99%82%E5%99%A8-%E8%B6%85%E5%BE%AE-%E6%97%A5%E6%9C%88%E5%85%89%E4%B9%9F%E4%B8%8A%E6%A6%9C-121529163.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-29T20:15+08:00",
-      "summary": "全球半導體產業再傳資安警訊！晶圓代工龍頭台積電近日遭勒索軟體組織盯上，駭客不僅公開將台積電列入資料外洩名單，還在網站放上約10天的倒數計時器，疑似準備公開取得的資料。不過，該組織目前並未提出成功入侵的",
-      "tags": []
-    },
-    {
-      "title": "立端11月自結純益年增156% EPS 0.68元",
-      "url": "https://news.cnyes.com/news/id/6708207",
-      "source": "鉅亨網",
-      "published": "2026-12-29T19:54+08:00",
-      "summary": "網安設備廠立端(6245-TW)今(29)日公告11月自結損益，稅後純益1億元，年增156%，每股純益0.68元，也優於前一月自結每股純益0.55元；若加計前三季財報，累計立端前11月每股純益約4.83元。 近期駭客攻擊頻傳，帶動資安族群股",
-      "tags": []
-    },
-    {
-      "title": "AI晶片封裝邁向方形面板時代 台積電三星掀新競賽",
-      "url": "https://tw.stock.yahoo.com/news/ai%E6%99%B6%E7%89%87%E5%B0%81%E8%A3%9D%E9%82%81%E5%90%91%E6%96%B9%E5%BD%A2%E9%9D%A2%E6%9D%BF%E6%99%82%E4%BB%A3-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%89%E6%98%9F%E6%8E%80%E6%96%B0%E7%AB%B6%E8%B3%BD-110851962.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-29T19:08+08:00",
-      "summary": "圖／示意圖商傳媒｜何映辰／台北報導隨著人工智慧（AI）晶片尺寸持續放大，半導體製造商開始將目光投向方形基板。市場傳出，台積電正加速推進名為 CoPoS 的面板級先進封裝供應鏈，並已與多家設備與材料供應",
       "tags": []
     }
   ]
