@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-29T16:01:03+08:00",
+  "updated": "2026-12-29T16:30:55+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "18ebf0f9ed4d3214612b6a6ab2b5f015dd3a3bc1",
+  "candidates_sig": "a2cd39efd13edb7c1997bb9e6620eae80ee95f77",
   "items": [
+    {
+      "title": "CES 2027台廠亮點整理！鴻海秀機器人與電動車、華碩推代理式AI筆電",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNRHBCRmFEUmRyUmdIbTl3NTdoS1o1aG9YSEYwcHAxLWE1cm1vRm9DMDZnampqWVF1a2Zqd01xM254cU9IeVRLdEJjamRsZw?oc=5",
+      "source": "TVBS新聞",
+      "published": "2026-12-29T16:04+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "統一期貨：電子權值股走揚，千金股多檔漲停",
+      "url": "https://tw.stock.yahoo.com/news/%E7%B5%B1-%E6%9C%9F%E8%B2%A8-%E9%9B%BB%E5%AD%90%E6%AC%8A%E5%80%BC%E8%82%A1%E8%B5%B0%E6%8F%9A-%E5%8D%83%E9%87%91%E8%82%A1%E5%A4%9A%E6%AA%94%E6%BC%B2%E5%81%9C-075516981.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-29T15:55+08:00",
+      "summary": "【財訊快報／編輯部】美軍空襲古巴、美股收黑未擾亂台股，輝達首款CPO產品出貨、經濟部籌組矽光子國家隊，激勵矽光子、PCB、矽晶圓族群強彈，電子權值股走揚，千金股多檔漲停，同步收復5日線與月線。綜觀法人",
+      "tags": []
+    },
     {
       "title": "聖育AI應用比重66%，布局液冷散熱，搶攻AI資料中心商機，明年Q1上櫃",
       "url": "https://tw.stock.yahoo.com/news/%E8%81%96%E8%82%B2ai%E6%87%89%E7%94%A8%E6%AF%94%E9%87%8D66-%E5%B8%83%E5%B1%80%E6%B6%B2%E5%86%B7%E6%95%A3%E7%86%B1-%E6%90%B6%E6%94%BBai%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E5%95%86%E6%A9%9F-%E6%98%8E%E5%B9%B4q1%E4%B8%8A%E6%AB%83-075134403.html",
@@ -21,43 +37,11 @@
       "tags": []
     },
     {
-      "title": "全台工業區首例危老改建，「富創得AI新創園區」封頂上樑，銷售逼近5成",
-      "url": "https://tw.stock.yahoo.com/news/%E5%85%A8%E5%8F%B0%E5%B7%A5%E6%A5%AD%E5%8D%80%E9%A6%96%E4%BE%8B%E5%8D%B1%E8%80%81%E6%94%B9%E5%BB%BA-%E5%AF%8C%E5%89%B5%E5%BE%97ai%E6%96%B0%E5%89%B5%E5%9C%92%E5%8D%80-%E5%B0%81%E9%A0%82%E4%B8%8A%E6%A8%91-%E9%8A%B7%E5%94%AE%E9%80%BC%E8%BF%915%E6%88%90-073250156.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-29T15:32+08:00",
-      "summary": "【財訊快報／記者張家瑋報導】全台工業區首例危老改建案「富創得AI新創園區」今日正式上樑封頂。富創得科技董事長吳明發表示，目前該園區銷售已達三成多、快要五成，進駐買家不乏台灣最大AI資料中心CDU（冷卻",
-      "tags": []
-    },
-    {
-      "title": "創指、科創50週二收高0.23%和0.36%，網路安全概念股成盤面最大亮點",
-      "url": "https://tw.stock.yahoo.com/news/%E5%89%B5%E6%8C%87-%E7%A7%91%E5%89%B550%E9%80%B1%E4%BA%8C%E6%94%B6%E9%AB%980-23-%E5%92%8C0-36-073057373.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-29T15:30+08:00",
-      "summary": "【財訊快報／陳孟朔】費城半導體指數上日逆勢翻紅，加上人工智慧(AI)輔助網路攻擊事件頻傳，刺激網路安全、半導體及算力硬體概念股買盤進駐，滬深股市週二(29日)四大主要指數同步收紅，惟科技股午盤過後追價",
-      "tags": []
-    },
-    {
-      "title": "川普稱台灣是中國一部分 藍白憂台灣淪籌碼 綠籲看美國實際行動",
-      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%A8%B1%E5%8F%B0%E7%81%A3%E6%98%AF%E4%B8%AD%E5%9C%8B-%E9%83%A8%E5%88%86-%E8%97%8D%E7%99%BD%E6%86%82%E5%8F%B0%E7%81%A3%E6%B7%AA%E7%B1%8C%E7%A2%BC-%E7%B6%A0%E7%B1%B2%E7%9C%8B%E7%BE%8E%E5%9C%8B%E5%AF%A6%E9%9A%9B%E8%A1%8C%E5%8B%95-073001619.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-29T15:30+08:00",
-      "summary": "美國總統川普(Donald Trump)近日多次將台灣與中國混為一談，引發各界關注。在野黨立委今天(29日)受訪時均憂心台灣淪為美、中談判的籌碼，民眾黨更向美國在台協會(AIT)發出公開信，提出說明美",
-      "tags": []
-    },
-    {
-      "title": "台灣大賣庫藏股可望拿回逾百億現金，持續評估併購標的，擴大AIDC投資",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%81%A3%E5%A4%A7%E8%B3%A3%E5%BA%AB%E8%97%8F%E8%82%A1%E5%8F%AF%E6%9C%9B%E6%8B%BF%E5%9B%9E%E9%80%BE%E7%99%BE%E5%84%84%E7%8F%BE%E9%87%91-%E6%8C%81%E7%BA%8C%E8%A9%95%E4%BC%B0%E4%BD%B5%E8%B3%BC%E6%A8%99%E7%9A%84-%E6%93%B4%E5%A4%A7aidc%E6%8A%95%E8%B3%87-072634089.html",
+      "title": "台積電遭駭客點名倒數10天 日月光、矽品也上榜",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%81%AD%E9%A7%AD%E5%AE%A2%E9%BB%9E%E5%90%8D%E5%80%92%E6%95%B810%E5%A4%A9-%E6%97%A5%E6%9C%88%E5%85%89-%E7%9F%BD%E5%93%81%E4%B9%9F%E4%B8%8A%E6%A6%9C-072636497.html",
       "source": "Yahoo 股市",
       "published": "2026-12-29T15:26+08:00",
-      "summary": "【財訊快報／記者劉居全報導】台灣大哥大(3045)昨(28)日代子公司台信電訊及台灣固網公告，台信電訊已經處分台灣大股份案（帳列庫藏股）逾3.7萬張，交易金額42.88億元；台灣固網也將處分台灣大股份",
-      "tags": []
-    },
-    {
-      "title": "美晶片管制法元月上路 經長龔明鑫坦言台廠查證成本增加",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E5%85%83%E6%9C%88%E4%B8%8A%E8%B7%AF-%E7%B6%93%E9%95%B7%E9%BE%94%E6%98%8E%E9%91%AB%E5%9D%A6%E8%A8%80%E5%8F%B0%E5%BB%A0%E6%9F%A5%E8%AD%89%E6%88%90%E6%9C%AC%E5%A2%9E%E5%8A%A0-072452000.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-29T15:24+08:00",
-      "summary": "美國晶片口管制明年元月2日生效，經濟部長龔明鑫今(29日)表達看法，對台影響屬於中性，坦言台灣廠商程序上變得比較複雜一點，會增加查證上的一些成本，可是AI趨勢不會被逆轉，訂單還是會持續。",
+      "summary": "台積電遭駭客盯上，網頁掛出近10天的倒數計時器。台灣時間今（29日）凌晨，國際資安情資平台在短短25分鐘內，陸續偵測到台積電、日月光、矽品、超微（AMD）等全球8家科技大廠，遭同一勒索組織The Ge",
       "tags": []
     },
     {
@@ -82,6 +66,22 @@
       "source": "工商時報",
       "published": "2026-12-29T14:34+08:00",
       "summary": "",
+      "tags": []
+    },
+    {
+      "title": "美國FBI派專人駐台將滿10年！從查緝跨國走私、中國駭客到台積電，為何聯邦調查局與台灣合作越來越廣？",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8Bfbi%E6%B4%BE%E5%B0%88%E4%BA%BA%E9%A7%90%E5%8F%B0%E5%B0%87%E6%BB%BF10%E5%B9%B4-%E5%BE%9E%E6%9F%A5%E7%B7%9D%E8%B7%A8%E5%9C%8B%E8%B5%B0%E7%A7%81-%E4%B8%AD%E5%9C%8B%E9%A7%AD%E5%AE%A2%E5%88%B0%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E7%82%BA%E4%BD%95%E8%81%AF%E9%82%A6%E8%AA%BF%E6%9F%A5%E5%B1%80%E8%88%87%E5%8F%B0%E7%81%A3%E5%90%88%E4%BD%9C%E8%B6%8A%E4%BE%86%E8%B6%8A%E5%BB%A3-062623550.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-29T14:26+08:00",
+      "summary": "美國在台協會（AIT）發布消息，本月中聯邦調查局（FBI）洛杉磯辦事處五位教官來台，指導內政部警政署維安特勤隊的15位警員，以安全、專業方式處理車輛的緊急情況，例如高風險交通攔檢及公共道路上的威脅。根",
+      "tags": []
+    },
+    {
+      "title": "野村投信最新台股看法--【台股操盤人筆記】AI供應鏈去蕪存菁，2027年布局首重技術門檻與定價權",
+      "url": "https://news.cnyes.com/news/id/6703876",
+      "source": "鉅亨網",
+      "published": "2026-12-29T14:26+08:00",
+      "summary": "輝達擬放寬Meta、Amazon等雲端巨頭付款期限，被解讀為協助核心客戶平滑現金流、確保AI建置推進。 野村認為此舉有助強化客戶黏著度與生態系護城河，並在ASIC崛起下形成雙贏策略。 野村看好2027年AI供應鏈，偏好具技術門檻、定價權的先",
       "tags": []
     }
   ]
