@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-30T23:04:03+08:00",
+  "updated": "2026-12-30T23:31:41+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "21719d3d27e652ce987335938282c0a277bfacc3",
+  "candidates_sig": "e16ba83e7ac64d440b594064ffa937a3f43f73de",
   "items": [
+    {
+      "title": "美股開盤AI概念股普漲，CrowdStrike漲3.67%",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vX1UzT2xwM0piTm9sMnhSd0ZnZVBVTDFZeHlIbzZSWUYtcFhlZzE1eFFFQXVWdnhPYnVKZVFIX2l0VndmSGEzaG9wV0JkSDQ?oc=5",
+      "source": "鉅亨網",
+      "published": "2026-12-30T23:00+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "AI概念股回穩 美股三大指數開盤漲跌互見",
+      "url": "https://tw.stock.yahoo.com/news/ai%E6%A6%82%E5%BF%B5%E8%82%A1%E5%9B%9E%E7%A9%A9-%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B8%E9%96%8B%E7%9B%A4%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-145523325.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T22:55+08:00",
+      "summary": "即時中心／綜合報導今天是今年倒數第二個交易日。人工智慧概念股重新站穩腳步，但投資人對後續發展依舊謹慎，對地緣政治緊張的擔心揮之不去，美股今天開盤漲跌互見。",
+      "tags": []
+    },
     {
       "title": "美股開盤／4大指數漲跌互見！台積電ADR升1.64%、台指期夜盤守住39K",
       "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%96%8B%E7%9B%A4-4%E5%A4%A7%E6%8C%87%E6%95%B8%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%8D%871-64-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E5%AE%88%E4%BD%8F39k-144400682.html",
@@ -37,11 +53,11 @@
       "tags": []
     },
     {
-      "title": "輝達加碼台灣！投審會公布15億增資案過關",
-      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%8A%A0%E7%A2%BC%E5%8F%B0%E7%81%A3-%E6%8A%95%E5%AF%A9%E6%9C%83%E5%85%AC%E5%B8%8315%E5%84%84%E5%A2%9E%E8%B3%87%E6%A1%88%E9%81%8E%E9%97%9C-131004452.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T21:10+08:00",
-      "summary": "經濟部投資審議司（投審會）今（30）日公布最新投資審查結果，其中最受矚目的是美國科技巨頭輝達（NVIDIA）獲准以新台幣15億元增資台灣輝達經典股份有限公司，資金將用於商辦大樓土地地上權取得及後續開發",
+      "title": "AI 需求依舊火熱？亞馬遜 AWS 算力報價喊漲 台廠接單動能看旺 | 科技產業 | 產業",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VbUhfUnBfT0tkNkFQR09QblB0WFNtdTROU2VZRXlXZUdwZGRtWnVkbHVZYmlMSWdHOGYzbmxISl9jcU9tQklMa3RNZzdCN2UwNVN6cFh0bEdjZEk?oc=5",
+      "source": "經濟日報",
+      "published": "2026-12-30T20:37+08:00",
+      "summary": "",
       "tags": []
     },
     {
@@ -61,27 +77,11 @@
       "tags": []
     },
     {
-      "title": "台壽總座正式交接！莊中慶退休 葉栢宏接棒帶領80年老店邁向新里程",
-      "url": "https://news.cnyes.com/news/id/6709444",
-      "source": "鉅亨網",
-      "published": "2026-12-30T19:42+08:00",
-      "summary": "台灣人壽總經理莊中慶退休，董事會通過策略長葉栢宏接任，待主管機關核准生效。 葉栢宏具FSA、FAICT資歷，主導IFRS 17、TW-ICS接軌與商品創新，將帶台壽邁向新高峰。",
-      "tags": []
-    },
-    {
-      "title": "美對中晶片禁令將殃及台灣？北京警告半導體供應鏈難逃衝擊",
-      "url": "https://news.cnyes.com/news/id/6709437",
-      "source": "鉅亨網",
-      "published": "2026-12-30T19:38+08:00",
-      "summary": "美國通過限制中國取得先進AI晶片出口管制法案，國台辦警告恐衝擊台灣半導體供應鏈。 朱鳳蓮批民進黨迎合美方、出賣產業利益；北京稱將反制，台灣對華府政策轉變感疑慮。",
-      "tags": []
-    },
-    {
-      "title": "非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億",
-      "url": "https://news.cnyes.com/news/id/6709370",
-      "source": "鉅亨網",
-      "published": "2026-12-30T19:26+08:00",
-      "summary": "經濟部投審會核准11件重大投資案，對外投資8件近13億8800萬美元，鴻海、台達電、緯創等加碼美國AI與越南產能 NVIDIA增資台灣輝達15億元、鵬鼎科獲准增資20億元；巨大間接受讓大陸鼎鎂新材料股權",
+      "title": "美新國會傳喚AI五巨頭出席聽證會 AI概念股面臨新亂流 美股S#鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNbDB3ZUFRV2U4d1RsZXBWalZOR01Uc1ZGLWJySFpvNTh5WHhwNjBrR1EzbGxZMEd5YlJ6Uk9COGpVQ2swdFN2bHlzeER2YVRFV0l0V2xrWmFZM21HNUNBVnFubV9kRXhvR3ZjMlpRVV9naEE4X21iYzZLSDJHeGl5SjBWemx0SVhXMk9TcnZrLXFyemI1Y0ZlSXp4YmlkTF84TXNQVEc1anY3Z0c1cnUyTmtYWUpkOVdGQ1A4WkFLVzI1SEVHQ3dmaTBJUDZzeEw0aEd4NVB6b19maV9obkQzYlpMdncwbjdXeFJXTlNGcnc2ekFsUHU5SzZhc3NFU2hlZ09veWpYYnZjS2RlUDV6RkIzVER2NTc1N3R2OGNLOV8ybHBkam1EbTdRTGRlQno1b2kwaVBsR0Rta2w1SG9qazhVcmVXNk9JZlRRaVk5RWFaYjctNW5qOVBTNkcxU2Rua0RJQWU4N3RQbGpWaUVjOHB4MjJmcEZ6UlJFWGJTWTg1STZIV3lNc0YtM2FpRkZmYzFJV3BEeGdwdGZtTnNiV0d3?oc=5",
+      "source": "Yahoo新聞",
+      "published": "2026-12-30T20:03+08:00",
+      "summary": "",
       "tags": []
     }
   ]
