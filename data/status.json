@@ -1,26 +1,25 @@
 {
   "chips": {
-    "time": "2026-12-30T11:27:09+08:00",
-    "ok": false,
+    "time": "2026-12-30T12:10:32+08:00",
+    "ok": true,
     "errors": [
-      "三大法人抓取失敗：HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/fund/BFI82U?type=day&dayDate=20261230&response=json (Caused by NameResolutionError(\"HTTPSConnection(host='www.twse.com.tw', port=443): Failed to resolve 'www.twse.com.tw' ([Errno -2] Name or service not known)\"))",
       "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
       "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261229\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"2076\"', 'TradingValue(Long)(Thousands):\"16084432\"', 'TradingVolume(Short):\"3073\"', 'TradingValue(Short)(Thousands):\"23883925\"', 'TradingVolume(Net):\"-997\"', 'TradingValue(Net)(Thousands):\"-7799493\"', 'OpenInterest(Long):\"1467\"', 'ContractValueofOpenInterest(Long)(Thousands):\"11482527\"', 'OpenInterest(Short):\"5831\"', 'ContractValueofOpenInterest(Short)(Thousands):\"45589386\"', 'OpenInterest(Net):\"-4364\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-34106859\"}', '']",
       "散戶微台：找不到資料"
     ]
   },
   "news": {
-    "time": "2026-12-30T11:27:34+08:00",
+    "time": "2026-12-30T12:10:55+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-30T11:27:32+08:00",
+    "time": "2026-12-30T12:10:53+08:00",
     "ok": true,
     "errors": []
   },
   "sectors": {
-    "time": "2026-12-30T11:27:28+08:00",
+    "time": "2026-12-30T12:10:48+08:00",
     "ok": true,
     "errors": []
   }
