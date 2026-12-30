@@ -1,87 +1,87 @@
 {
-  "updated": "2026-12-30T07:10:56+08:00",
+  "updated": "2026-12-30T11:27:34+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "77ba3852eee19c1ecb9e56ec56cd5ade8080cc06",
+  "candidates_sig": "269bfe1e6c2cdd4cc91689c07a03fbe44dc9358c",
   "items": [
     {
-      "title": "《紐時》：川普空襲古巴 向台灣釋出令人不安的訊號",
-      "url": "https://news.cnyes.com/news/id/6708524",
+      "title": "台股年末量縮觀望，2027年聚焦AI落地、ASIC與光通訊",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B9%B4%E6%9C%AB%E9%87%8F%E7%B8%AE%E8%A7%80%E6%9C%9B-2027%E5%B9%B4%E8%81%9A%E7%84%A6ai%E8%90%BD%E5%9C%B0-asic%E8%88%87%E5%85%89%E9%80%9A%E8%A8%8A-031831593.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T11:18+08:00",
+      "summary": "【財訊快報／黃啟乙】台股進入2026年年末，早盤盤面仍以資安類股表現最為突出。不過，在大盤成交量持續萎縮的情況下，也反映出2026年年終假期效應格外明顯，甚至是近年來最為顯著的一次。這意味著市場目前仍",
+      "tags": []
+    },
+    {
+      "title": "達明機器人提前布局3層資安 因應半導體與關鍵產業需求",
+      "url": "https://tw.stock.yahoo.com/news/%E9%81%94%E6%98%8E%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%8F%90%E5%89%8D%E5%B8%83%E5%B1%803%E5%B1%A4%E8%B3%87%E5%AE%89-%E5%9B%A0%E6%87%89%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%88%87%E9%97%9C%E9%8D%B5%E7%94%A2%E6%A5%AD%E9%9C%80%E6%B1%82-031128305.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T11:11+08:00",
+      "summary": "（中央社記者鍾榮峰台北2026年12月30日電）資安議題成為產業關注焦點，達明機器人(4585)今天表示，近期已有半導體和高資安敏感度領域客戶提出資訊安全認證要求，已提前布局企業資訊安全管理、安全產品",
+      "tags": []
+    },
+    {
+      "title": "年度熱門台股、ETF揭曉！「唯一非電子股是它」 3檔主動式ETF殺入榜",
+      "url": "https://tw.news.yahoo.com/%E5%B9%B4%E5%BA%A6%E7%86%B1%E9%96%80%E5%8F%B0%E8%82%A1-etf%E6%8F%AD%E6%9B%89-%E5%94%AF-%E9%9D%9E%E9%9B%BB%E5%AD%90%E8%82%A1%E6%98%AF%E5%AE%83-3%E6%AA%94%E4%B8%BB%E5%8B%95%E5%BC%8Fetf%E6%AE%BA%E5%85%A5%E6%A6%9C-030400859.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T11:04+08:00",
+      "summary": "Yahoo股市公布2026年度十大熱門台股與五大熱門ETF榜單。在AI伺服器與記憶體熱潮帶動下，電子股包辦台股前9名，由台積電連續5年奪冠，群創與聯電分居二、三名，南亞則為唯一入榜的非電子股。ETF方",
+      "tags": []
+    },
+    {
+      "title": "千金股再度臉綠！33檔僅世芯-KY、群聯5檔力守紅盤 光聖一度漲5%拚回千元",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8D%83%E9%87%91%E8%82%A1%E5%86%8D%E5%BA%A6%E8%87%89%E7%B6%A0%EF%BC%8133%E6%AA%94%E5%83%85%E4%B8%96%E8%8A%AF-ky%E3%80%81%E7%BE%A4%E8%81%AF5%E6%AA%94%E5%8A%9B%E5%AE%88%E7%B4%85%E7%9B%A4-%E5%85%89%E8%81%96%E4%B8%80%E5%BA%A6%E6%BC%B25%E6%8B%9A%E5%9B%9E%E5%8D%83%E5%85%83-025716370.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T10:56+08:00",
+      "summary": "美國AI產業利空消息頻傳，加上美債殖利率攀升及地緣政治風險升溫，台股今（30）日盤中一度挫逾400點至38,373.31點。高價股再度臉綠，股王信驊（5274）重摔近7%，千金股中僅股后創意（3443",
+      "tags": []
+    },
+    {
+      "title": "Google傳AI程式碼遭竊危機！台股資安股引爆「這大廠」爆量飆7% 欣興最新目標價曝光也炸量上揚",
+      "url": "https://tw.stock.yahoo.com/news/google%E5%82%B3ai%E7%A8%8B%E5%BC%8F%E7%A2%BC%E9%81%AD%E7%AB%8A%E5%8D%B1%E6%A9%9F-%E5%8F%B0%E8%82%A1%E8%B3%87%E5%AE%89%E8%82%A1%E5%BC%95%E7%88%86-%E9%80%99%E5%A4%A7%E5%BB%A0-%E7%88%86%E9%87%8F%E9%A3%867-%E6%AC%A3%E8%88%88%E6%9C%80%E6%96%B0%E7%9B%AE%E6%A8%99%E5%83%B9%E6%9B%9D%E5%85%89%E4%B9%9F%E7%82%B8%E9%87%8F%E4%B8%8A%E6%8F%9A-025400009.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T10:54+08:00",
+      "summary": "[FTNN新聞網]記者何亞軒／綜合報導今（30）日台股加權指數盤中報38,663.15點，跌111.29點，跌幅0.29%，觀察今日盤中個股成交量前五名趨勢，Google母公司Alpha...",
+      "tags": []
+    },
+    {
+      "title": "創櫃板年底壓軸秀！威力先進、信得數位、錫盛、原來是洋蔥31日報到",
+      "url": "https://news.cnyes.com/news/id/6708818",
       "source": "鉅亨網",
-      "published": "2026-12-30T06:50+08:00",
-      "summary": "川普稱台灣屬中國、推「唐羅主義」空襲古巴，遭指恐削弱美國協防台灣嚇阻力，讓習近平加大施壓空間 專家憂北京趁川普任內加強軍事威嚇、孤立台灣並施壓擱置140億美元軍售；賴清德強調台灣在AI供應鏈的重要性",
+      "published": "2026-12-30T10:32+08:00",
+      "summary": "櫃買中心創櫃板明日新增威力先進、信得數位學習、錫盛事業、原來是洋蔥4家登錄。 4家公司橫跨AI健康晶片、長照數位學習、社區長照與高蛋白電商，為大健康與生活產業注入動能。",
       "tags": []
     },
     {
-      "title": "SK海力士封裝新單 台積電快到手",
-      "url": "https://tw.news.yahoo.com/sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E5%B0%81%E8%A3%9D%E6%96%B0%E5%96%AE-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BF%AB%E5%88%B0%E6%89%8B-224637127.html",
+      "title": "全球智慧製造採購門檻升級，達明三層資安布局強化全球市場競爭力",
+      "url": "https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83%E6%99%BA%E6%85%A7%E8%A3%BD%E9%80%A0%E6%8E%A1%E8%B3%BC%E9%96%80%E6%AA%BB%E5%8D%87%E7%B4%9A-%E9%81%94%E6%98%8E%E4%B8%89%E5%B1%A4%E8%B3%87%E5%AE%89%E5%B8%83%E5%B1%80%E5%BC%B7%E5%8C%96%E5%85%A8%E7%90%83%E5%B8%82%E5%A0%B4%E7%AB%B6%E7%88%AD%E5%8A%9B-023150934.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-30T06:46+08:00",
-      "summary": "SK海力士布局新一代sHBM技術，由於SK海力士並無先進邏輯晶圓代工產線，未來sHBM要將記憶體堆疊在高階GPU上時，須仰賴台積電進行異質整合封裝，業界看好台積電可望拿下封裝訂單。",
+      "published": "2026-12-30T10:31+08:00",
+      "summary": "【財訊快報／記者戴海茜報導】達明機器人(4585)指出，近期已有半導體領域客戶提出IEC 62443工業資安認證需求，亦有國防領域客戶提出ISO 27001資訊安全管理認證要求。不同產業對資安的要求雖",
       "tags": []
     },
     {
-      "title": "中華郵政要加碼台股300億 明年鎖定AI、高息股布局",
-      "url": "https://tw.news.yahoo.com/%E4%B8%AD%E8%8F%AF%E9%83%B5%E6%94%BF%E8%A6%81%E5%8A%A0%E7%A2%BC%E5%8F%B0%E8%82%A1300%E5%84%84-%E6%98%8E%E5%B9%B4%E9%8E%96%E5%AE%9Aai-%E9%AB%98%E6%81%AF%E8%82%A1%E5%B8%83%E5%B1%80-224128464.html",
+      "title": "Yahoo股市App公布2026年第四季「十大爆紅台股榜」與「五大爆紅ETF榜」",
+      "url": "https://tw.stock.yahoo.com/news/yahoo%E8%82%A1%E5%B8%82app%E5%85%AC%E5%B8%832026%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E3%80%8C%E5%8D%81%E5%A4%A7%E7%88%86%E7%B4%85%E5%8F%B0%E8%82%A1%E6%A6%9C%E3%80%8D%E8%88%87%E3%80%8C%E4%BA%94%E5%A4%A7%E7%88%86%E7%B4%85etf%E6%A6%9C%E3%80%8D-023332189.html",
       "source": "Yahoo 股市",
-      "published": "2026-12-30T06:41+08:00",
-      "summary": "中華郵政昨（29）日指出，受惠AI熱潮，今年投資台股報酬率預估38%，史上新高。展望2027年，中華郵政規劃加碼台股300億元，同步增加債券投資約500億元，整體投資布局以國內市場為優先，台股持續鎖定",
+      "published": "2026-12-30T10:31+08:00",
+      "summary": "Yahoo股市 App 今（30）日公布第四季「十大爆紅台股榜」與「五大爆紅 ETF 榜」，剖析本季最受網友關注的投資標的，以及市場快速變化下的投資現象。第四季在 AI 題材帶動下，關鍵材料供需、光通",
       "tags": []
     },
     {
-      "title": "台股開盤不妙？美股四大指數全收黑 台指期夜盤重挫",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E4%B8%8D%E5%A6%99-%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E6%94%B6%E9%BB%91-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E9%87%8D%E6%8C%AB-224014068.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T06:40+08:00",
-      "summary": "即時中心／陳奕劭報導市場對AI交易的擔憂拖累了科技巨頭股，加上美國國債殖利率上升與近期美國對古巴的軍事打擊，美股週二（29日）微幅走跌。受行情影響，台指期夜盤今（30）日下跌370點、收38,709點",
-      "tags": []
-    },
-    {
-      "title": "【盤前】資安風暴延燒費半跌近2%！台指夜盤跌370點 台股反彈遇逆風",
-      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%B3%87%E5%AE%89%E9%A2%A8%E6%9A%B4%E5%BB%B6%E7%87%92%E8%B2%BB%E5%8D%8A%E8%B7%8C%E8%BF%912-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E8%B7%8C370%E9%BB%9E-%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E9%81%87%E9%80%86%E9%A2%A8-222700374.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T06:27+08:00",
-      "summary": "AI資安風暴、美債殖利率攀升，美股四大指數收黑，台指期夜盤跌370點，外資買超224億元，台股今（30）日力拚延續反彈。",
-      "tags": []
-    },
-    {
-      "title": "美晶片法將上路 經長龔明鑫：影響「中性」、廠商成本恐增加",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%99%B6%E7%89%87%E6%B3%95%E5%B0%87%E4%B8%8A%E8%B7%AF-%E7%B6%93%E9%95%B7%E9%BE%94%E6%98%8E%E9%91%AB-%E5%BD%B1%E9%9F%BF-%E4%B8%AD%E6%80%A7-%E5%BB%A0%E5%95%86%E6%88%90%E6%9C%AC%E6%81%90%E5%A2%9E%E5%8A%A0-221549533.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T06:15+08:00",
-      "summary": "經濟部長龔明鑫29日於廣播節目專訪中指出，美國晶片法案將於2027年1月2日生效，對台灣整體影響「中性」，且AI趨勢不減，訂單將會持續；但他也坦言，對廠商而言，可能會增加查證程序的成本。另外，龔明鑫表",
-      "tags": []
-    },
-    {
-      "title": "台積電傳明年漲價10%！輝達、超微、蘋果誰埋單？外媒點名真正苦主",
-      "url": "https://news.cnyes.com/news/id/6708504",
-      "source": "鉅亨網",
-      "published": "2026-12-30T06:10+08:00",
-      "summary": "台積電傳 2027年Q1 調漲先進製程5%至10%，HPC超出預訂產能將另收附加費 傳產能利用率達97%，漲價可望抵銷海外擴廠成本；輝達較能轉嫁，超微與蘋果壓力較大",
-      "tags": []
-    },
-    {
-      "title": "【即時新聞】AI概念股WhiteFiber(WYFI)單日重挫逾10%，轉型與融資風險浮現引發拋售潮！-川爺講美股",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdTQtVElYOTB4dkdoTFNzRzIwU0dLTlNjVndiZldsandRV2psVnJEd2ZYX3pWdkliWG14cmNqQWYwYVBRbkF0NklaOTZ3MllKSHBPZVFCcV9ySE5RNF9rcnJ1NmNrZ2VDcldIUE1WZGlhY1k5TDFQUEJMV25TdGNoNnNwaw?oc=5",
-      "source": "CMoney投資網誌",
-      "published": "2026-12-30T06:05+08:00",
+      "title": "機器人秀肌肉 台廠迎轉單",
+      "url": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxQMHVjTEdyZWp5ZDQ4RU1pLUd5cWJ0WXZ5MThINVUzbWpiRXhaVk80SVFhWnNTdkktMEpRbUtYQXFxRnR4NV9YWWVCc1BjNEZVYXo0M0lxdFRiY25fdmtZMHp5TGlucUFMVzZkY3RtdGNkMTh0a0NpWEVIVlI1ZFRsTXFWNVlqVXU3b3lXTDVwN3RPNTBvOFpzd2FZNmh0WTZjalFSYkRTNXRXMk1hVHdYd2RXWVhoeEV0Slg3Z2V1THFTSUlycDg4WVFidExFemZFcW11RldNNm9CYldpR1drcDhEa2sxWS1JcEZnSThIcE1tNG8yQWpNNm9Qdm9na2JhbGlDNjE2WWhsLXo3VXdMSGpONWtYTnUxV3FnbEZLN2s0ZUVpeUJ5Zkl0Mi1ySGtmVU9BVFJkZU53ekpNbF8xVXMya192RnJ0LXVEdDk0dkhaZU1nRnFEX1ZIdWlzWC1iZWdLczRqaUk4OWF4YnpZTUYzYmtSbWRBTHVBZDhhVlRmR01fR2NVNFNza1JQY2dUbUNtWGczMzRmTVBmUDRoMWZnSFZVZXE4TDNMbXY2S0RmaHIyMWF6eGRpVTNJbDRxQWg2MkxXOXBOTWNqUUpHbmNTekg1TjFyWW5FOTNUbDlubS11X08tWWpIS1lEbWdLQnVBSTVHa1lpcUJpTWdFQVZaTHd6Z0ktM3VWMXJCcHZoQ0dXclhxZDIxQjFzdHlUa1lwc0hOT3BWcmJmOUluWkUtNUhwYzFDUDdnb1MxMFd5ZGtJXy1OSC1oNTAwd29ROVNZZ25meHVhVDFNNTV4eDRHNHVFeWRLSEJMRmxGV2V4S1hLMm5EYXdCZ3JER1pnekpyVVZsZHVCSVNsVGhaTG5ab3VzaVNJUEFwclRCazJhUzJZamZYcFUxREhBTDJwX2IxaW05ZHlEVXNzTkVTbW5IY0F3YnpoZGlicmxZS2QxYzZka1hMRXRLbWlsSC15WDNQY0lCc2F2Tl96dzdKcU1ZX2d0TUlwcHRQSFg0cUNkSFVEVVhLMVhlRjJ2YkJOX0lNM0JHS3BXZS1ZQ19NR3h2SnNvbUNraG9fazk0ZW9Dd0NuWnRvTHdtY0htM2FPanN4M0tLNFlRWWQ0MzJDQzR2eWdKLU1TaTNvR0VOZENnb1p4UGoyVVNIb1RrZG5MMFM0dzR3RVZYQ1NFSWh3ZGFBOFAwRjAybGRKNlBlWi1BZ0ItdHRJT1JSOFpJVkx3WmY4M3REVE84a2dhTkZmamVyUlFXY0E2TjdrT2ZobUk0MllqTUhxNVdnVzNVRGlob2RjWXNSSWlXTVFpdkNJekQ0ZWRkY0JiaDQxbl83RFI4WkQyVkx1c2xlYVNwS1A4RWx2ajBRdGg?oc=5",
+      "source": "理財周刊",
+      "published": "2026-12-30T10:27+08:00",
       "summary": "",
       "tags": []
     },
     {
-      "title": "本益比剩12倍！台股評價回到疫情級低檔 它布局中小AI更有彈性",
-      "url": "https://tw.news.yahoo.com/%E6%9C%AC%E7%9B%8A%E6%AF%94%E5%89%A912%E5%80%8D-%E5%8F%B0%E8%82%A1%E8%A9%95%E5%83%B9%E5%9B%9E%E5%88%B0%E7%96%AB%E6%83%85%E7%B4%9A%E4%BD%8E%E6%AA%94-%E5%AE%83%E5%B8%83%E5%B1%80%E4%B8%AD%E5%B0%8Fai%E6%9B%B4%E6%9C%89%E5%BD%88%E6%80%A7-193500349.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T03:35+08:00",
-      "summary": "統計過去3次台股的大波段修正，包括2020年新冠疫情、2022年烏俄戰爭、2025年川普對等關稅等，台股指數波段跌幅分別為30.1%、32.2%、27.7%；台新臺灣中小主動式ETF基金（00416A",
-      "tags": []
-    },
-    {
-      "title": "台股大漲904點卻像「匍匐前進」！陳唯泰揭1訊號：漲停家數半天從9家暴增到31家",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2904%E9%BB%9E%E5%8D%BB%E5%83%8F-%E5%8C%8D%E5%8C%90%E5%89%8D%E9%80%B2-%E9%99%B3%E5%94%AF%E6%B3%B0%E6%8F%AD1%E8%A8%8A%E8%99%9F-%E6%BC%B2%E5%81%9C%E5%AE%B6%E6%95%B8%E5%8D%8A%E5%A4%A9%E5%BE%9E9%E5%AE%B6%E6%9A%B4%E5%A2%9E%E5%88%B031%E5%AE%B6-165635439.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T00:56+08:00",
-      "summary": "受到人工智慧（AI）產業疑慮、美股下跌等因素影響，台股在第4季呈現大幅修正後震盪反彈的態勢，更跌破4萬點。面對年底行情，仲英財富分析師陳唯泰在接受節目《財經一路發》專訪時表示，雖然成交量沒有顯著變化，",
+      "title": "〈台股開盤〉地緣政治+AI資安危機攪局 台股開盤下跌逾400點失守月線",
+      "url": "https://news.cnyes.com/news/id/6708742",
+      "source": "鉅亨網",
+      "published": "2026-12-30T10:22+08:00",
+      "summary": "台股今開低走低，早盤一度跌401點失守月線，盤中暫報38,543點，下跌212點、成交量估5,314億元 資安軟體、矽光子概念股走強，Alphabet重大資安漏洞帶動中華資安等多檔漲停；航運、金融權值股逆勢撐盤",
       "tags": []
     }
   ]
