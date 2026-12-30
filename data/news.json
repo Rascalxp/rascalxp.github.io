@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-31T00:24:11+08:00",
+  "updated": "2026-12-31T03:26:11+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "6078f84b12e7272b276085b5d0c307022b8246c1",
+  "candidates_sig": "ed161699001025863ee2e50d313578fc2ef7abf4",
   "items": [
+    {
+      "title": "Google遭駭AI廠陷信任危機台系相關概念股全面走強| 股市要聞| 股市",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2ZWE4ZV9XcE5qTmdxUTdEUV9oakc0NHUwdUc4RDJ2S3hPNVBRNTNwUHB4ZUQ0T1ZPWDFEWFZzV3JrWXRVekR5ckNfa01uZEg0?oc=5",
+      "source": "udn",
+      "published": "2026-12-31T03:18+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "2027投資不單押 國泰投信：「2股債基金＋2台股ETF」",
+      "url": "https://tw.news.yahoo.com/2027%E6%8A%95%E8%B3%87%E4%B8%8D%E5%96%AE%E6%8A%BC-%E5%9C%8B%E6%B3%B0%E6%8A%95%E4%BF%A1-2%E8%82%A1%E5%82%B5%E5%9F%BA%E9%87%91-2%E5%8F%B0%E8%82%A1etf-190526178.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-31T03:05+08:00",
+      "summary": "【記者柯安聰台北報導】2026年台股行情大起大落，AI相關投資成為台美經濟重要推動力，但市場仍受到通膨、利率政策及AI資本支出疑慮影響，呈現劇烈震盪格局。截至12月11日，台股今年累計上漲27.11%",
+      "tags": []
+    },
+    {
+      "title": "台股收復3萬9！ABF載板3雄僅它逆勢漲 外資揭「這2大關鍵」",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A93%E8%90%AC9-abf%E8%BC%89%E6%9D%BF3%E9%9B%84%E5%83%85%E5%AE%83%E9%80%86%E5%8B%A2%E6%BC%B2-%E5%A4%96%E8%B3%87%E6%8F%AD-%E9%80%992%E5%A4%A7%E9%97%9C%E9%8D%B5-190500383.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-31T03:05+08:00",
+      "summary": "台股30日大漲301.47點收復39,000點，但ABF載板3雄走勢分歧，景碩、南電走跌，唯獨欣興（3037）逆風走揚。美系外資小摩最新報告力挺欣興，揭露GPU載板市占可望衝破50%、客戶同意明年Q1",
+      "tags": []
+    },
     {
       "title": "外資狂賣3.4兆台股仍漲31%！杜金龍喊明年衝5萬3000點 點名2檔潛力股",
       "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E7%8B%82%E8%B3%A33-4%E5%85%86%E5%8F%B0%E8%82%A1%E4%BB%8D%E6%BC%B231-%E6%9D%9C%E9%87%91%E9%BE%8D%E5%96%8A%E6%98%8E%E5%B9%B4%E8%A1%9D5%E8%90%AC3000%E9%BB%9E-%E9%BB%9E%E5%90%8D2%E6%AA%94%E6%BD%9B%E5%8A%9B%E8%82%A1-155541772.html",
@@ -58,30 +82,6 @@
       "source": "鉅亨網",
       "published": "2026-12-30T21:24+08:00",
       "summary": "Essaye警告，2027年初生效的美國晶片出口管制若讓中國難取得先進晶片，恐升高攻台風險，影響輝達、蘋果與台積電供應鏈。 若台灣晶片供應中斷，美國GDP恐減6.6%，並可能引發成長放緩、裁員增加、標普500獲利下滑與股價重挫。",
-      "tags": []
-    },
-    {
-      "title": "AI 需求依舊火熱？亞馬遜 AWS 算力報價喊漲 台廠接單動能看旺 | 科技產業 | 產業",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VbUhfUnBfT0tkNkFQR09QblB0WFNtdTROU2VZRXlXZUdwZGRtWnVkbHVZYmlMSWdHOGYzbmxISl9jcU9tQklMa3RNZzdCN2UwNVN6cFh0bEdjZEk?oc=5",
-      "source": "經濟日報",
-      "published": "2026-12-30T20:37+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "〈智慧能源週〉2027年智慧能源週徵展中 強化AIDC及微電網方案展示",
-      "url": "https://news.cnyes.com/news/id/6709474",
-      "source": "鉅亨網",
-      "published": "2026-12-30T20:31+08:00",
-      "summary": "由外貿協會與SEMI旗下綠能暨永續發展聯盟(GESA共同主辦的「台灣國際淨零永續展」與「台灣國際智慧能源週」，將於明(2027)年10月27日-29日在南港展覽館登場。 貿協表示，為因應企業對綠電採購與多元能源布局的需求，2027年台灣國際",
-      "tags": []
-    },
-    {
-      "title": "迎戰2027年CES展與財報周！台股基金12月急殺14.26% 全年仍漲逾2成冠全球",
-      "url": "https://tw.stock.yahoo.com/news/%E8%BF%8E%E6%88%B02027%E5%B9%B4ces%E5%B1%95%E8%88%87%E8%B2%A1%E5%A0%B1%E5%91%A8-%E5%8F%B0%E8%82%A1%E5%9F%BA%E9%87%9112%E6%9C%88%E6%80%A5%E6%AE%BA14-26-%E5%85%A8%E5%B9%B4%E4%BB%8D%E6%BC%B2%E9%80%BE2%E6%88%90%E7%A8%B1%E9%9C%B8%E5%85%A8%E7%90%83-121025764.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T20:10+08:00",
-      "summary": "台灣股票型基金12月以來跌14.26%，但全年平均報酬21.25%居全球主要區域之冠 科技基金12月漲3.98%；市場關注2027年1月CES與財報周，AI政策衝擊若可控，跌深台股與科技股有望續彈",
       "tags": []
     }
   ]
