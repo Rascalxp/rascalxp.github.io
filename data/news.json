@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-30T16:30:56+08:00",
+  "updated": "2026-12-30T16:45:50+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "5e35c29c6cb5ac8d55ed7c14eecc2bad50f2754e",
+  "candidates_sig": "d50a33b4b8d74b6b92119e036364cd812fa39ef4",
   "items": [
+    {
+      "title": "【即時新聞】和益受惠人工智慧關鍵材料缺貨潮，入選第4季爆紅台股榜第十名！",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOVBwbXMwZ0ZERk5VbXZQSU82MHl0Mjh2NjBvMWdlakNDbnZEdXJmaDNCc1dSSEppbXBBNU4taExRaHdZb2VJd0RkbFhnYjV2WGhkbzRCREpOTnhHVEtGNU0zZ2RKZ1ZuSFVaRGpiZ19wSHdHUlZuX3FuMnctbW8xTnc4Tlh3NzhYT3c1US1zU08?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-30T16:42+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "佳邦搶進AI、低軌衛星等四大應用，2027年相關營收貢獻有望倍增",
+      "url": "https://tw.stock.yahoo.com/news/%E4%BD%B3%E9%82%A6%E6%90%B6%E9%80%B2ai-%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F%E7%AD%89%E5%9B%9B%E5%A4%A7%E6%87%89%E7%94%A8-2027%E5%B9%B4%E7%9B%B8%E9%97%9C%E7%87%9F%E6%94%B6%E8%B2%A2%E7%8D%BB%E6%9C%89%E6%9C%9B%E5%80%8D%E5%A2%9E-083655178.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T16:36+08:00",
+      "summary": "【財訊快報／記者陳浩寧報導】佳邦(6284)積極佈局AI伺服器與記憶體、低軌衛星、車用及無人機四大應用，公司表示，2027年將以高毛利產品及自動化為主要發展方向，其中AI及低軌衛星相關業務規模可望較今",
+      "tags": []
+    },
+    {
+      "title": "Google TPU明年挑戰千萬顆！Meta搶先卡位算力 小摩估聯發科出貨增逾5倍",
+      "url": "https://tw.news.yahoo.com/google-tpu%E6%98%8E%E5%B9%B4%E6%8C%91%E6%88%B0%E5%8D%83%E8%90%AC%E9%A1%86-meta%E6%90%B6%E5%85%88%E5%8D%A1%E4%BD%8D%E7%AE%97%E5%8A%9B-%E5%B0%8F%E6%91%A9%E4%BC%B0%E8%81%AF%E7%99%BC%E7%A7%91%E5%87%BA%E8%B2%A8%E5%A2%9E%E9%80%BE5%E5%80%8D-083016939.html",
+      "source": "Yahoo 股市",
+      "published": "2026-12-30T16:30+08:00",
+      "summary": "[Newtalk新聞] 輝達（NVIDIA）執行長黃仁勳回任逾一個月，政治風波尚未平息，如今幾家大客戶也開始另尋 AI 晶片供應來源，甚至成為自家競爭對手。 《路透》29 日披露，Google 預估明",
+      "tags": []
+    },
     {
       "title": "友勁PQC交換器估明年問世 400G光交換器少量出貨拚2027年大幅成長",
       "url": "https://news.cnyes.com/news/id/6709189",
@@ -58,30 +82,6 @@
       "source": "Yahoo股市",
       "published": "2026-12-30T15:43+08:00",
       "summary": "",
-      "tags": []
-    },
-    {
-      "title": "聖誕節後漲率飆8成？ 台股基金行情可期！",
-      "url": "https://tw.stock.yahoo.com/news/%E8%81%96%E8%AA%95%E7%AF%80%E5%BE%8C%E6%BC%B2%E7%8E%87%E9%A3%868%E6%88%90-%E5%8F%B0%E8%82%A1%E5%9F%BA%E9%87%91%E8%A1%8C%E6%83%85%E5%8F%AF%E6%9C%9F-073940514.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T15:39+08:00",
-      "summary": "財經中心／綜合報導時序進入年底，市場目光逐漸轉向跨年及元月行情。回顧近15年台股加權指數表現，聖誕節後10日及20日的上漲機率均逾七成。統一投信指出，短線市場雖受AI產業發展、國際政策及經濟數據等因素",
-      "tags": []
-    },
-    {
-      "title": "鴻海11月營收狂飆49％、前11月突破10兆！緯創砸逾百億擴產又獲ETF青睞 外資卻示警1風險",
-      "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B711%E6%9C%88%E7%87%9F%E6%94%B6%E7%8B%82%E9%A3%8649-%E5%89%8D11%E6%9C%88%E7%AA%81%E7%A0%B410%E5%85%86-%E7%B7%AF%E5%89%B5%E7%A0%B8%E9%80%BE%E7%99%BE%E5%84%84%E6%93%B4%E7%94%A2%E5%8F%88%E7%8D%B2etf%E9%9D%92%E7%9D%9E-%E5%A4%96%E8%B3%87%E5%8D%BB%E7%A4%BA%E8%AD%A61%E9%A2%A8%E9%9A%AA-073700388.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T15:37+08:00",
-      "summary": "[FTNN新聞網]記者莊蕙如／綜合報導AI伺服器雙雄各擁營運及籌碼利多！鴻海（2317）11月營收衝上1.26兆元，年增49.3％，累計前11月營收更突破10兆元大關；緯創...",
-      "tags": []
-    },
-    {
-      "title": "台股今年高低震盪逾2萬點！2027還能投資嗎？專家看好AI、曝市值型ETF致勝策略",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%BB%8A%E5%B9%B4%E9%AB%98%E4%BD%8E%E9%9C%87%E7%9B%AA%E9%80%BE2%E8%90%AC%E9%BB%9E-2027%E9%82%84%E8%83%BD%E6%8A%95%E8%B3%87%E5%97%8E-%E5%B0%88%E5%AE%B6%E7%9C%8B%E5%A5%BDai-%E6%9B%9D%E5%B8%82%E5%80%BC%E5%9E%8Betf%E8%87%B4%E5%8B%9D%E7%AD%96%E7%95%A5-073200737.html",
-      "source": "Yahoo 股市",
-      "published": "2026-12-30T15:32+08:00",
-      "summary": "[FTNN新聞網]財經中心／綜合報導台股年內衝高回落，市場高度關注，AI是否能再投資?總體經濟學家吳嘉隆讓認為，AI前景不變，台灣供應鏈仍可獲利；政大教授周冠...",
       "tags": []
     }
   ]
