@@ -1,21 +1,28 @@
 {
   "chips": {
-    "time": "2026-12-31T23:15:25+08:00",
+    "time": "2026-12-31T23:41:24+08:00",
     "ok": true,
     "errors": []
   },
   "news": {
-    "time": "2026-12-31T23:15:45+08:00",
+    "time": "2026-12-31T23:41:40+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-31T23:15:43+08:00",
+    "time": "2026-12-31T23:41:38+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "影片 o4aGdwyrgLc 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Do4aGdwyrgLc&q=EgQDKp2oGK_v2dkGIjDeew_OW1xrGLcTcPyx1rPlZwRySalMe1XIq_GlArZvXcM44tx9kPa9xNKla2GRBYAyAnJSWgFDYN-9gqGYvYTRSg",
+      "影片 vipN7ar7nik 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DvipN7ar7nik&q=EgQDKp2oGLDv2dkGIjCq2FF6kvrq-0lB8U1CrziDsZ-x6ekakH-xTBBN7EyoSFwwIB2B0_rbyXls-bx1V20yAnJSWgFDYIeprsrNuOzFeA",
+      "影片 s6T-Rpr1G1s 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Ds6T-Rpr1G1s&q=EgQDKp2oGLDv2dkGIjApUsKnG9MciTlixxiXJrcNKwF9_3K3QaT01-jDYIziYcfGu1HdrU8b4rYbATlNNysyAnJSWgFDYKC9_dPro5KGUA",
+      "影片 Ba-Xph7i2u4 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DBa-Xph7i2u4&q=EgQDKp2oGLHv2dkGIjCdjcU27GhUaW_eV2EkTFs0ipoxR_uHsR43bGqGB0FwvJ2H9887hB9fAxiCq4D208kyAnJSWgFDYNX335nRouC_fQ",
+      "影片 rtpnkphVsMM 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DrtpnkphVsMM&q=EgQDKp2oGLHv2dkGIjArdeDezIe_Qu5cYrR7GHRiFN56Ad8gl-PyZ7eFi0aBKqA3BR5jV4budKCIQ4pd0ZIyAnJSWgFDYLHTyvru0rKi6AE",
+      "影片 OhlJPj68dlw 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DOhlJPj68dlw&q=EgQDKp2oGLHv2dkGIjCHRWsMKRPzKcRGQnWC0v-xhWyqdkEsZ29KUWJ1GKWNZVrp7BhHzSG8UFg8cal7orgyAnJSWgFDYNbkprb50fDz6AE"
+    ]
   },
   "sectors": {
-    "time": "2026-12-31T23:15:38+08:00",
+    "time": "2026-12-31T23:41:35+08:00",
     "ok": true,
     "errors": []
   }
