@@ -1,28 +1,25 @@
 {
   "chips": {
-    "time": "2026-12-31T23:41:24+08:00",
+    "time": "2027-01-01T00:16:32+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "tmf_from_taifex 失敗：期交所欄位和預期不同：['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']",
+      "tmf_from_openapi 失敗：期交所欄位和預期不同：['[{\"Date\":\"20261230\"', 'ContractCode:\"臺股期貨\"', 'Item:\"自營商\"', 'TradingVolume(Long):\"3061\"', 'TradingValue(Long)(Thousands):\"23890362\"', 'TradingVolume(Short):\"2067\"', 'TradingValue(Short)(Thousands):\"16141816\"', 'TradingVolume(Net):\"994\"', 'TradingValue(Net)(Thousands):\"7748546\"', 'OpenInterest(Long):\"1715\"', 'ContractValueofOpenInterest(Long)(Thousands):\"13461540\"', 'OpenInterest(Short):\"5131\"', 'ContractValueofOpenInterest(Short)(Thousands):\"40233111\"', 'OpenInterest(Net):\"-3416\"', 'ContractValueofOpenInterest(Net)(Thousands):\"-26771571\"}', '']",
+      "散戶微台：找不到資料"
+    ]
   },
   "news": {
-    "time": "2026-12-31T23:41:40+08:00",
+    "time": "2027-01-01T00:16:56+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2026-12-31T23:41:38+08:00",
+    "time": "2027-01-01T00:16:53+08:00",
     "ok": true,
-    "errors": [
-      "影片 o4aGdwyrgLc 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Do4aGdwyrgLc&q=EgQDKp2oGK_v2dkGIjDeew_OW1xrGLcTcPyx1rPlZwRySalMe1XIq_GlArZvXcM44tx9kPa9xNKla2GRBYAyAnJSWgFDYN-9gqGYvYTRSg",
-      "影片 vipN7ar7nik 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DvipN7ar7nik&q=EgQDKp2oGLDv2dkGIjCq2FF6kvrq-0lB8U1CrziDsZ-x6ekakH-xTBBN7EyoSFwwIB2B0_rbyXls-bx1V20yAnJSWgFDYIeprsrNuOzFeA",
-      "影片 s6T-Rpr1G1s 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Ds6T-Rpr1G1s&q=EgQDKp2oGLDv2dkGIjApUsKnG9MciTlixxiXJrcNKwF9_3K3QaT01-jDYIziYcfGu1HdrU8b4rYbATlNNysyAnJSWgFDYKC9_dPro5KGUA",
-      "影片 Ba-Xph7i2u4 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DBa-Xph7i2u4&q=EgQDKp2oGLHv2dkGIjCdjcU27GhUaW_eV2EkTFs0ipoxR_uHsR43bGqGB0FwvJ2H9887hB9fAxiCq4D208kyAnJSWgFDYNX335nRouC_fQ",
-      "影片 rtpnkphVsMM 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DrtpnkphVsMM&q=EgQDKp2oGLHv2dkGIjArdeDezIe_Qu5cYrR7GHRiFN56Ad8gl-PyZ7eFi0aBKqA3BR5jV4budKCIQ4pd0ZIyAnJSWgFDYLHTyvru0rKi6AE",
-      "影片 OhlJPj68dlw 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DOhlJPj68dlw&q=EgQDKp2oGLHv2dkGIjCHRWsMKRPzKcRGQnWC0v-xhWyqdkEsZ29KUWJ1GKWNZVrp7BhHzSG8UFg8cal7orgyAnJSWgFDYNbkprb50fDz6AE"
-    ]
+    "errors": []
   },
   "sectors": {
-    "time": "2026-12-31T23:41:35+08:00",
+    "time": "2027-01-01T00:16:49+08:00",
     "ok": true,
     "errors": []
   }
