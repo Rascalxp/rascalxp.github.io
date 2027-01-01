@@ -1,9 +1,17 @@
 {
-  "updated": "2027-01-01T15:01:17+08:00",
+  "updated": "2027-01-01T15:30:57+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "9b83b1ac7239267274de0bce28b78a249f013f6c",
+  "candidates_sig": "6696a2f1a71f2eb8902d1141c94c293488114d65",
   "items": [
+    {
+      "title": "台積電勁敵現身？AI大廠拋震撼彈：不排除自建晶圓廠",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8B%81%E6%95%B5%E7%8F%BE%E8%BA%AB-ai%E5%A4%A7%E5%BB%A0%E6%8B%8B%E9%9C%87%E6%92%BC%E5%BD%88-%E4%B8%8D%E6%8E%92%E9%99%A4%E8%87%AA%E5%BB%BA%E6%99%B6%E5%9C%93%E5%BB%A0-071400514.html",
+      "source": "Yahoo 股市",
+      "published": "2027-01-01T15:14+08:00",
+      "summary": "【李威翰／綜合報導】台積電出現強勁對手？OpenAI高層表示，隨著AI設計晶片能力進化，公司不排除未來走向垂直整合，自行建廠生產晶片。",
+      "tags": []
+    },
     {
       "title": "工商團體盼傳產共享AI商機 能源與兩岸局勢成投資關鍵",
       "url": "https://tw.news.yahoo.com/%E5%B7%A5%E5%95%86%E5%9C%98%E9%AB%94%E7%9B%BC%E5%82%B3%E7%94%A2%E5%85%B1%E4%BA%ABai%E5%95%86%E6%A9%9F-%E8%83%BD%E6%BA%90%E8%88%87%E5%85%A9%E5%B2%B8%E5%B1%80%E5%8B%A2%E6%88%90%E6%8A%95%E8%B3%87%E9%97%9C%E9%8D%B5-063656333.html",
@@ -18,14 +26,6 @@
       "source": "Yahoo 股市",
       "published": "2027-01-01T14:05+08:00",
       "summary": "[FTNN新聞網]記者林欣愉／綜合報導回顧2026年台股走勢，上半年在AI及半導體產業帶動下，加權指數一路走高，10月6日盤中更寫下49968.92點歷史新高。隨後市場出...",
-      "tags": []
-    },
-    {
-      "title": "2027 台股還能買 AI 股嗎？台積電、AI 伺服器與六大供應鏈獲利分析",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IcEFiTmlaZTBhYnhlakIzNjhxcV93ak9hUno1eHpuNWtCYVV5UC1vS0t0UkFqSEdBbXNtcFVBbmtQdjRGU096ZXNCcWducGZuWnl3alFGbmNJZ1M4MmfSAWNBVV95cUxNMWJmTnVURUctaHVuQXZzTnhMWEwyMU9hVktxUjh4MnlFbmFvbjVVQXdieHdJc1R2N1dCcGx2eDNIZVhtWjBXcnZKSUdXWjhwRnk1SnNHYTZwRDRzOVNSS0ZNUzA?oc=5",
-      "source": "vocus.cc",
-      "published": "2027-01-01T13:34+08:00",
-      "summary": "",
       "tags": []
     },
     {
@@ -45,27 +45,11 @@
       "tags": []
     },
     {
-      "title": "鴻海砸 139 億元擴張美越 AI 伺服器產能 獲經濟部核准",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQby13Y2tTaWI3YXJ0Z1JCSkNtMlJIcnp3cGlfRnVhTkRzNWl6MzQ3aWNia3BjT1ZxbnJJWnF5bXp0ejQ0T1czQi0zdzlFWmc?oc=5",
-      "source": "品傳媒",
-      "published": "2027-01-01T11:37+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
       "title": "台積電法說會1/14登場 聚焦營運展望與資本支出",
       "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E6%9C%831-14%E7%99%BB%E5%A0%B4-%E8%81%9A%E7%84%A6%E7%87%9F%E9%81%8B%E5%B1%95%E6%9C%9B%E8%88%87%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA-023227385.html",
       "source": "Yahoo 股市",
       "published": "2027-01-01T10:32+08:00",
       "summary": "（中央社記者張建中新竹1日電）美國「現代化出口管制法案」即將於1月2日生效，美國第120屆國會也將在美東時間1月3日就任，對AI發展影響備受關注。台積電預計1月14日召開法人說明會，今年營運展望與資本",
-      "tags": []
-    },
-    {
-      "title": "鴻海AI伺服器2027拚Vera Rubin出貨！CPO交換器衝數倍，224.5元能漲嗎？",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52TXZUSy15NmV6bXBWUnM5U3NmSGF4OFYxUWVXc1kxTkt6b0hhRlZnYm9uZmVCOGFZT0dyZHlsZExQeXZIc1J6ckhCUXpRa2VqOEJSYm9FeXdsUXZaNGfSAWNBVV95cUxOazNRUjdydDlfeS1TWkgySFNoNEZKbldaZktuMkd0dWp1eWhqVGpYWUVuSVpNZnMwX2pUSnhsWEl3dDl4cW9lcktvcWRNeUJyNmFuZHpYWnR0QmM3Vk5DWmhDbFU?oc=5",
-      "source": "vocus.cc",
-      "published": "2027-01-01T10:04+08:00",
-      "summary": "",
       "tags": []
     },
     {
@@ -82,6 +66,22 @@
       "source": "鉅亨網",
       "published": "2027-01-01T09:10+08:00",
       "summary": "和碩(4938-TW)積極布局伺服器業務，目標今年打入Hyperscale CSP，相關業績可望倍數成長。此外，近日歐盟汽車技術委員會(TCMV)已批准於歐洲使用特斯拉(TSLA-US)自動輔助駕駛系統(FSD)，和碩有望受惠，激勵和碩本周",
+      "tags": []
+    },
+    {
+      "title": "2027年度8檔具有潛力的資安概念股",
+      "url": "https://news.cnyes.com/news/id/6710239",
+      "source": "鉅亨網",
+      "published": "2027-01-01T09:10+08:00",
+      "summary": "看好2027台股資安四題材：AI資安、PQC、硬體安全、AI伺服器安全晶片，優先研究力旺、信驊、群聯、中華資安、安碁資訊。 提醒部分資安股10月底至12月漲幅逾100%甚至200%，策略是避追高，瑞昱、立端、奧義賽博先觀察拉回。",
+      "tags": []
+    },
+    {
+      "title": "台股修正AI夢碎？大都會投信：「這類股」有價值",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%BF%AE%E6%AD%A3ai%E5%A4%A2%E7%A2%8E-%E5%A4%A7%E9%83%BD%E6%9C%83%E6%8A%95%E4%BF%A1-%E9%80%99%E9%A1%9E%E8%82%A1-%E6%9C%89%E5%83%B9%E5%80%BC-000500537.html",
+      "source": "Yahoo 股市",
+      "published": "2027-01-01T08:05+08:00",
+      "summary": "大都會投信指出全球AI投資為放緩而非減弱，雲端大廠持續上修資本支出，預估台股2027年企業獲利將成長近三成，AI族群更可望成長33%。隨著AI從訓練走向推論，技術升級與規格提升成獲利關鍵。近期台股震盪",
       "tags": []
     }
   ]
