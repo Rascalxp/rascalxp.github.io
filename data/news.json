@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T15:30:57+08:00",
+  "updated": "2027-01-01T15:45:53+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "6696a2f1a71f2eb8902d1141c94c293488114d65",
+  "candidates_sig": "80d2c36b655ec561de869c87346fcf74a8f0785f",
   "items": [
     {
       "title": "台積電勁敵現身？AI大廠拋震撼彈：不排除自建晶圓廠",
@@ -29,6 +29,14 @@
       "tags": []
     },
     {
+      "title": "2027 台股還能買 AI 股嗎？台積電、AI 伺服器與六大供應鏈獲利分析",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IcEFiTmlaZTBhYnhlakIzNjhxcV93ak9hUno1eHpuNWtCYVV5UC1vS0t0UkFqSEdBbXNtcFVBbmtQdjRGU096ZXNCcWducGZuWnl3alFGbmNJZ1M4MmfSAWNBVV95cUxNMWJmTnVURUctaHVuQXZzTnhMWEwyMU9hVktxUjh4MnlFbmFvbjVVQXdieHdJc1R2N1dCcGx2eDNIZVhtWjBXcnZKSUdXWjhwRnk1SnNHYTZwRDRzOVNSS0ZNUzA?oc=5",
+      "source": "vocus.cc",
+      "published": "2027-01-01T13:34+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "〈熱門股〉川湖本週強彈逾一成重振千金氣勢 拚2027上半年新平台放量",
       "url": "https://news.cnyes.com/news/id/6711135",
       "source": "鉅亨網",
@@ -45,6 +53,14 @@
       "tags": []
     },
     {
+      "title": "鴻海砸 139 億元擴張美越 AI 伺服器產能 獲經濟部核准",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQby13Y2tTaWI3YXJ0Z1JCSkNtMlJIcnp3cGlfRnVhTkRzNWl6MzQ3aWNia3BjT1ZxbnJJWnF5bXp0ejQ0T1czQi0zdzlFWmc?oc=5",
+      "source": "品傳媒",
+      "published": "2027-01-01T11:37+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "台積電法說會1/14登場 聚焦營運展望與資本支出",
       "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E6%9C%831-14%E7%99%BB%E5%A0%B4-%E8%81%9A%E7%84%A6%E7%87%9F%E9%81%8B%E5%B1%95%E6%9C%9B%E8%88%87%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA-023227385.html",
       "source": "Yahoo 股市",
@@ -53,35 +69,19 @@
       "tags": []
     },
     {
+      "title": "鴻海AI伺服器2027拚Vera Rubin出貨！CPO交換器衝數倍，224.5元能漲嗎？",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52TXZUSy15NmV6bXBWUnM5U3NmSGF4OFYxUWVXc1kxTkt6b0hhRlZnYm9uZmVCOGFZT0dyZHlsZExQeXZIc1J6ckhCUXpRa2VqOEJSYm9FeXdsUXZaNGfSAWNBVV95cUxOazNRUjdydDlfeS1TWkgySFNoNEZKbldaZktuMkd0dWp1eWhqVGpYWUVuSVpNZnMwX2pUSnhsWEl3dDl4cW9lcktvcWRNeUJyNmFuZHpYWnR0QmM3Vk5DWmhDbFU?oc=5",
+      "source": "vocus.cc",
+      "published": "2027-01-01T10:04+08:00",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "台股近4年飆漲近175％！杜金龍看5萬3卻揭AI股1隱憂 CES倒數、聯發科迎新戰場",
       "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E8%BF%914%E5%B9%B4%E9%A3%86%E6%BC%B2%E8%BF%91175-%E6%9D%9C%E9%87%91%E9%BE%8D%E7%9C%8B5%E8%90%AC3%E5%8D%BB%E6%8F%ADai%E8%82%A11%E9%9A%B1%E6%86%82-ces%E5%80%92%E6%95%B8-%E8%81%AF%E7%99%BC%E7%A7%91%E8%BF%8E%E6%96%B0%E6%88%B0%E5%A0%B4-020030949.html",
       "source": "Yahoo 股市",
       "published": "2027-01-01T10:00+08:00",
       "summary": "迎接2027年，台股能否延續近4年多頭行情，成為投資人關注焦點。杜金龍近期維持台股今年上看5萬3000點的預測，但他引用1988年至1990年的台股歷史提醒，部分AI股的股價高點可能早在去年出現，即使",
-      "tags": []
-    },
-    {
-      "title": "〈熱門股〉和碩伺服器、車用電子業務正面 周漲逾1成重返90元關卡",
-      "url": "https://news.cnyes.com/news/id/6710737",
-      "source": "鉅亨網",
-      "published": "2027-01-01T09:10+08:00",
-      "summary": "和碩(4938-TW)積極布局伺服器業務，目標今年打入Hyperscale CSP，相關業績可望倍數成長。此外，近日歐盟汽車技術委員會(TCMV)已批准於歐洲使用特斯拉(TSLA-US)自動輔助駕駛系統(FSD)，和碩有望受惠，激勵和碩本周",
-      "tags": []
-    },
-    {
-      "title": "2027年度8檔具有潛力的資安概念股",
-      "url": "https://news.cnyes.com/news/id/6710239",
-      "source": "鉅亨網",
-      "published": "2027-01-01T09:10+08:00",
-      "summary": "看好2027台股資安四題材：AI資安、PQC、硬體安全、AI伺服器安全晶片，優先研究力旺、信驊、群聯、中華資安、安碁資訊。 提醒部分資安股10月底至12月漲幅逾100%甚至200%，策略是避追高，瑞昱、立端、奧義賽博先觀察拉回。",
-      "tags": []
-    },
-    {
-      "title": "台股修正AI夢碎？大都會投信：「這類股」有價值",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%BF%AE%E6%AD%A3ai%E5%A4%A2%E7%A2%8E-%E5%A4%A7%E9%83%BD%E6%9C%83%E6%8A%95%E4%BF%A1-%E9%80%99%E9%A1%9E%E8%82%A1-%E6%9C%89%E5%83%B9%E5%80%BC-000500537.html",
-      "source": "Yahoo 股市",
-      "published": "2027-01-01T08:05+08:00",
-      "summary": "大都會投信指出全球AI投資為放緩而非減弱，雲端大廠持續上修資本支出，預估台股2027年企業獲利將成長近三成，AI族群更可望成長33%。隨著AI從訓練走向推論，技術升級與規格提升成獲利關鍵。近期台股震盪",
       "tags": []
     }
   ]
