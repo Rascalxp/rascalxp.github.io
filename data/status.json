@@ -1,6 +1,6 @@
 {
   "chips": {
-    "time": "2027-01-01T23:47:40+08:00",
+    "time": "2027-01-02T00:00:26+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown",
@@ -9,17 +9,26 @@
     ]
   },
   "news": {
-    "time": "2027-01-01T23:48:04+08:00",
+    "time": "2027-01-02T00:00:50+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "from_google 失敗：503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+AI%E6%A6%82%E5%BF%B5%E8%82%A1+when%3A2d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+    ]
   },
   "media": {
-    "time": "2027-01-01T23:48:01+08:00",
+    "time": "2027-01-02T00:00:43+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "影片 nQZIm4px5uk 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DnQZIm4px5uk&q=EgQDKp2NGKib39kGIjBH8QooqgHWdTAaxABZ8hVIIB0K0QWx0WZcM5Vu9dzZRmiIs8EQ15QXAUjIO03bq24yAnJSWgFDYIfBpPj2-5PowgE",
+      "影片 vipN7ar7nik 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DvipN7ar7nik&q=EgQDKp2NGKmb39kGIjCCiDlrKcQthi5rKz3As0khZ7T7wXrxF_EfOEXOzq4RVib1sxL3gYdb0DxKwQb5C0EyAnJSWgFDYJ_uloa759KN4AE",
+      "影片 s6T-Rpr1G1s 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Ds6T-Rpr1G1s&q=EgQDKp2NGKmb39kGIjDGqHTdu2CTl4JyIja8VM7VgeSPxIbjzthCSHr_7DI2lBGLAJTizTXc1G7u9U2XxMoyAnJSWgFDYIXDn9Huk4aqQw",
+      "影片 MRZ-5WFxIMc 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DMRZ-5WFxIMc&q=EgQDKp2NGKqb39kGIjDOfLMbzSHdTkP5SausWAtjk8j-4imIyNwtdx9DfmHNPWqvXHz0HLNUf9i7atuqhXAyAnJSWgFDYNHN9PL7nNGa8gE",
+      "影片 Ba-Xph7i2u4 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DBa-Xph7i2u4&q=EgQDKp2NGKqb39kGIjB2yfo9YKL6DvVQCErbaZybcQYNzN5ai7_vCxuFTawaCf9NdkjVZQMz8GMUkX6Xn5gyAnJSWgFDYN-0j6jk7ZWd2AE",
+      "影片 rtpnkphVsMM 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DrtpnkphVsMM&q=EgQDKp2NGKub39kGIjBm-14vAttHplCIq4Tc0W6l79PcsR_w2KghKgYf4rB9gAcGDQbMUdfdS2MGf82nYHMyAnJSWgFDYL3DqIn3-r_85QE"
+    ]
   },
   "sectors": {
-    "time": "2027-01-01T23:47:57+08:00",
+    "time": "2027-01-02T00:00:40+08:00",
     "ok": true,
     "errors": []
   }
