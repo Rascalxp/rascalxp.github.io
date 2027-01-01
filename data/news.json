@@ -1,9 +1,33 @@
 {
-  "updated": "2027-01-02T03:45:50+08:00",
+  "updated": "2027-01-02T07:10:53+08:00",
   "ai_summary": false,
   "model": null,
-  "candidates_sig": "3e89a5d4193231d1ad0e213c255618a867c7783e",
+  "candidates_sig": "f953fbf042b6c4320fa30f28ec1e0be99519a16f",
   "items": [
+    {
+      "title": "2027年AI股怎麼選？晨星欽點12檔「估值偏低」名單 台積電、輝達全上榜",
+      "url": "https://tw.stock.yahoo.com/news/2027%E5%B9%B4ai%E8%82%A1%E6%80%8E%E9%BA%BC%E9%81%B8-%E6%99%A8%E6%98%9F%E6%AC%BD%E9%BB%9E12%E6%AA%94-%E4%BC%B0%E5%80%BC%E5%81%8F%E4%BD%8E-%E5%90%8D%E5%96%AE-%E5%8F%B0%E7%A9%8D%E9%9B%BB-230000737.html",
+      "source": "Yahoo 股市",
+      "published": "2027-01-02T07:00+08:00",
+      "summary": "【財經中心／台北報導】晨星基金（Morningstar）網站發表現階段最值得布局的AI股票，2027年，AI個股對投資人而言具備不錯的估值吸引力，經歷起伏的1年之後，投資人在新年來臨之際對AI族群依舊",
+      "tags": []
+    },
+    {
+      "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E6%B3%95%E8%AA%AA%E6%9C%83%E6%B3%95%E4%BA%BA%E6%8E%A8%E6%BC%94%E4%B8%89%E6%83%85%E5%A2%83-%E5%8F%B0%E8%82%A1%E6%9C%80%E4%BD%B3%E6%94%BB44k-%E6%9C%80%E5%B7%AE%E6%81%90%E4%B8%8B%E6%8E%A235k-222954472.html",
+      "source": "Yahoo 股市",
+      "published": "2027-01-02T06:29+08:00",
+      "summary": "台積電法人說明會14日登場，將成為檢驗人工智慧（AI）中長期景氣多空關鍵分水嶺。法人推演三情境，若財報、展望及資本支出規模優於預期，並對後市看法更加樂觀，將有利提振多頭信心，台股可望蓄勢挑戰半年線甚至",
+      "tags": []
+    },
+    {
+      "title": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%94%A8305%E7%A8%AE%E8%A3%BD%E7%A8%8B%E6%8A%80%E8%A1%93%E6%BB%BF%E8%B6%B3%E5%AE%A2%E6%88%B6-%E7%BE%8E%E5%AA%92-%E8%82%A1%E5%83%B9%E8%B7%8C3%E6%88%90%E5%BE%8C%E6%9B%B4%E5%85%B7%E5%90%B8%E5%BC%95%E5%8A%9B-221208746.html",
+      "source": "Yahoo 股市",
+      "published": "2027-01-02T06:12+08:00",
+      "summary": "人工智慧（AI）市場的競爭正變得越來越激烈，時序進入2027年後，要投資哪家AI概念股才能繼續在這股AI熱潮中獲利？美國投資媒體《The Motley Fool》指出，全球最大晶圓代工廠，客戶包括輝達",
+      "tags": []
+    },
     {
       "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴",
       "url": "https://tw.stock.yahoo.com/news/%E4%BB%A5%E8%89%B2%E5%88%97%E7%A0%B8%E9%80%BE%E5%84%84%E8%A8%AD%E5%85%89%E5%AD%90%E6%99%B6%E7%89%87%E4%B8%AD%E5%BF%83-%E4%BB%8D%E9%9B%A3%E8%A7%A3ai%E7%94%A2%E6%A5%AD%E5%B0%8D%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BE%9D%E8%B3%B4-153149147.html",
@@ -58,30 +82,6 @@
       "source": "Yahoo 股市",
       "published": "2027-01-01T14:05+08:00",
       "summary": "[FTNN新聞網]記者林欣愉／綜合報導回顧2026年台股走勢，上半年在AI及半導體產業帶動下，加權指數一路走高，10月6日盤中更寫下49968.92點歷史新高。隨後市場出...",
-      "tags": []
-    },
-    {
-      "title": "2027 台股還能買 AI 股嗎？台積電、AI 伺服器與六大供應鏈獲利分析",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IcEFiTmlaZTBhYnhlakIzNjhxcV93ak9hUno1eHpuNWtCYVV5UC1vS0t0UkFqSEdBbXNtcFVBbmtQdjRGU096ZXNCcWducGZuWnl3alFGbmNJZ1M4MmfSAWNBVV95cUxNMWJmTnVURUctaHVuQXZzTnhMWEwyMU9hVktxUjh4MnlFbmFvbjVVQXdieHdJc1R2N1dCcGx2eDNIZVhtWjBXcnZKSUdXWjhwRnk1SnNHYTZwRDRzOVNSS0ZNUzA?oc=5",
-      "source": "vocus.cc",
-      "published": "2027-01-01T13:34+08:00",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "〈熱門股〉川湖本週強彈逾一成重振千金氣勢 拚2027上半年新平台放量",
-      "url": "https://news.cnyes.com/news/id/6711135",
-      "source": "鉅亨網",
-      "published": "2027-01-01T13:23+08:00",
-      "summary": "川湖本周股價強彈12.22%至6200元，因AI伺服器滑軌需求提前布局GPU、ASIC新廠，投資達197.12億元。 川益三廠、五廠建置提前1.5至2年；川湖擬發可轉債募資100億元，並申請展延募集期間3個月。",
-      "tags": []
-    },
-    {
-      "title": "台積電傳調漲先進製程價格 手機晶片廠壓力恐加劇",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%82%B3%E8%AA%BF%E6%BC%B2%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E5%83%B9%E6%A0%BC-%E6%89%8B%E6%A9%9F%E6%99%B6%E7%89%87%E5%BB%A0%E5%A3%93%E5%8A%9B%E6%81%90%E5%8A%A0%E5%8A%87-045133828.html",
-      "source": "Yahoo 股市",
-      "published": "2027-01-01T12:51+08:00",
-      "summary": "（中央社記者張建中新竹2027年01月1日電）晶圓代工龍頭廠台積電(2330)傳出今年第1季先進製程價格將調漲5%至10%，半導體產業專家表示，手機晶片廠面臨利潤壓縮的壓力恐將進一步加劇，對於人工智慧",
       "tags": []
     }
   ]
