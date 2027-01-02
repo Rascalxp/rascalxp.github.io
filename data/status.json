@@ -1,6 +1,6 @@
 {
   "chips": {
-    "time": "2027-01-02T11:19:32+08:00",
+    "time": "2027-01-02T12:10:29+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown",
@@ -9,24 +9,17 @@
     ]
   },
   "news": {
-    "time": "2027-01-02T11:19:51+08:00",
+    "time": "2027-01-02T12:10:51+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2027-01-02T11:19:48+08:00",
+    "time": "2027-01-02T12:10:49+08:00",
     "ok": true,
-    "errors": [
-      "影片 nQZIm4px5uk 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DnQZIm4px5uk&q=EgQDKdJJGNLZ4dkGIjAeUQT97iQSOffrfEuIDi-mGva61sdVNeZtCIhrdTphgUVnnwVBR6RZwtnIxoxYfDgyAnJSWgFDYJ3S6O7xgY63lAE",
-      "影片 vipN7ar7nik 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DvipN7ar7nik&q=EgQDKdJJGNPZ4dkGIjBJ2zm7vF1KHrvYZ1Ti7uogag-5ruhFlLn1UPsX3FNhqsQ6-nB2JVJkU6_5LSQ1BsMyAnJSWgFDYMDltZWV3frrtgE",
-      "影片 s6T-Rpr1G1s 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Ds6T-Rpr1G1s&q=EgQDKdJJGNPZ4dkGIjA1YyQVesj3jVreTjqoiUOEuadmk9birQooP-qF5E0TbgTKTIfKilP8ypJUeFwSkcsyAnJSWgFDYJ_vgavyiIm52QE",
-      "影片 MRZ-5WFxIMc 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DMRZ-5WFxIMc&q=EgQDKdJJGNPZ4dkGIjA9ypdQZUTbfzHMlxecOufBgkdusbpmDY-ujS8b11gtBQipEnN7QcbSFj00qctjC8wyAnJSWgFDYJqI5vPqg9-gogE",
-      "影片 Ba-Xph7i2u4 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DBa-Xph7i2u4&q=EgQDKdJJGNTZ4dkGIjBVzhhwdJ2VaDqblZj9ZlchEe2qdRwY58j263iUh1iX80xh9C2qCeOKplJ_GVcFDRoyAnJSWgFDYNWIgLfa56LGPg",
-      "影片 rtpnkphVsMM 詳細資料讀取失敗：429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DrtpnkphVsMM&q=EgQDKdJJGNTZ4dkGIjDEeEnjGuYQE7iAmcnNLnRjokw62RHFEg9L814m4HP78sZJgbFNI96LtUvT8Jaeq_IyAnJSWgFDYLOu17SmxrGsKw"
-    ]
+    "errors": []
   },
   "sectors": {
-    "time": "2027-01-02T11:19:46+08:00",
+    "time": "2027-01-02T12:10:44+08:00",
     "ok": true,
     "errors": []
   }
