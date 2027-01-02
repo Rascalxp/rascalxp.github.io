@@ -1,6 +1,6 @@
 {
   "chips": {
-    "time": "2027-01-02T12:10:29+08:00",
+    "time": "2027-01-02T19:18:34+08:00",
     "ok": true,
     "errors": [
       "tmf_from_taifex 失敗：403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown",
@@ -9,17 +9,20 @@
     ]
   },
   "news": {
-    "time": "2027-01-02T12:10:51+08:00",
+    "time": "2027-01-02T19:18:52+08:00",
     "ok": true,
     "errors": []
   },
   "media": {
-    "time": "2027-01-02T12:10:49+08:00",
+    "time": "2027-01-02T19:18:50+08:00",
     "ok": true,
-    "errors": []
+    "errors": [
+      "理財達人秀 抓取失敗：影片分頁讀不到資料",
+      "錢線百分百 抓取失敗：影片分頁讀不到資料"
+    ]
   },
   "sectors": {
-    "time": "2027-01-02T12:10:44+08:00",
+    "time": "2027-01-02T19:18:49+08:00",
     "ok": true,
     "errors": []
   }
